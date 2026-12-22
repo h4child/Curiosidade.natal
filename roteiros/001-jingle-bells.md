@@ -1,48 +1,32 @@
-# 001 — A brincadeira de Papai Noel no espaço (Jingle Bells)
+# 001 — O "OVNI" de Natal dos astronautas
 
-Versão 3D (StickViral), com narração. 34 s. Aprovado em 22/12; vídeo final pronto.
-Voz: Kokoro-82M (gratuita, licença Apache-2.0), sem ElevenLabs.
+Versão do roteiro-mestre (22/12). Aguardando aprovação. Narração: `pf_dora`; falas de Stafford: `pm_alex`.
 
-## Narração
-1. Você está no espaço, prestes a voltar para a Terra, e avisa: tem um objeto ali fora!
-2. Na base, todo mundo para. Um satélite? Uma batida?
-3. Você continua: ele vai do norte para o sul. Está muito baixo!
-4. Seu colega nem pisca. Ele está escondendo uma coisa na mão.
-5. Espera! Ele está tentando mandar um sinal!
-6. A base prende a respiração.
-7. E aí chega o som: uma gaita... e sininhos!
-8. Era brincadeira de Papai Noel! Dezembro de 1965, missão Gemini 6.
-9. Jingle Bells virou a primeira música tocada no espaço. E a letra nem fala de Natal!
-10. Então, quando essa música tocar, lembre que
+## Narração e cenas
+| # | Narração | Cena |
+|---|----------|------|
+| 1 | Astronautas avisaram a NASA: havia um objeto estranho no espaço. | Capa: título central, objeto na janela, dois astronautas na cabine |
+| 2 | Dezembro de 1965. Um dia depois do primeiro encontro de duas naves com astronautas, | Janela: duas naves se encontrando; "Dezembro de 1965" |
+| 3 | Tom Stafford chamou o controle da missão. | Aproximação em Stafford; nome na tela |
+| 4 | (Stafford, fala documentada) Temos um objeto. Parece um satélite, indo do norte para o sul. | Stafford transmite; seta norte-sul na janela |
+| 5 | Segundo ele, o objeto estava muito baixo, e ia entrar na atmosfera em breve. | Controle da missão ouvindo |
+| 6 | A nave dele, a Gemini 6, também se preparava para voltar. | Cabine; "Gemini 6" |
+| 7 | (Stafford, fala documentada) Parece que ele está tentando mandar um sinal! | Stafford transmite de novo |
+| 8 | Só que o colega dele, Wally Schirra, escondia uma coisa: | Aproximação em Schirra; mistério na mão |
+| 9 | uma gaita! E Stafford, sininhos. | Revelação da gaita e dos sininhos; começa a música |
+| 10 | O sinal era Jingle Bells! E o objeto era uma brincadeira sobre o Papai Noel. | Trenó na janela; "Era brincadeira" |
+| 11 | Os dois ensaiaram antes do voo, e prenderam os instrumentos na nave com fio dental e velcro. | Close na gaita; "Fio dental + velcro" |
+| 12 | Foi a primeira vez que instrumentos musicais tocaram no espaço. | Os dois tocando |
+| 13 | E tem mais: a letra de Jingle Bells nem fala de Natal! | 1857 e título original |
+| 14 | Quem você conhece que canta essa música todo ano? Manda esse vídeo pra essa pessoa! | Chamada para compartilhar |
 
-A última frase emenda na primeira, para o vídeo repetir em loop. Sem pedido de "siga".
-As falas da base e a reação do colega são dramatização.
+As falas de Stafford são traduções do registro citado pelo Smithsonian. A voz é sintética, não é o áudio original. As expressões e a cena visual são reconstrução ilustrativa.
 
-## Legenda sugerida
-Disseram que viram um objeto no céu… e era uma gaita 🎅🚀
-#natal #curiosidades #curiosidadesdenatal #jinglebells
+## Legenda
+O "objeto estranho" que astronautas avisaram à NASA em 1965 tinha uma gaita e sininhos 🛸🔔 Quem você conhece que canta Jingle Bells todo ano? Manda pra essa pessoa!
+#natal #curiosidades #curiosidadesdenatal #jinglebells #espaco
 
 ## Fontes
-- A mensagem de Stafford, a data e a brincadeira: https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/
-- Gaita e sininhos: https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica
-- Título original e ano de Jingle Bells: https://www.history.com/articles/8-things-you-may-not-know-about-jingle-bells
-
-## Versão viral (22/12, aguardando aprovação)
-
-Duas vozes: narradora (`pf_dora`) e base no rádio (`pm_alex`). Cerca de 33 s. As falas da base e a reação do colega são dramatização.
-
-1. Você está no espaço, e grita: tem um objeto lá fora!
-2. (base) O quê? Isso é impossível!
-3. Ele vai do norte para o sul, e está muito baixo!
-4. E o tempo está acabando: sua nave já vai voltar para a Terra.
-5. (base) É um satélite? Vai bater? Responde!
-6. Seu colega nem pisca. Ele esconde alguma coisa na mão.
-7. Espera! O objeto está mandando um sinal!
-8. A base inteira prende a respiração.
-9. E o sinal é... uma gaita e sininhos!
-10. Era o Papai Noel! Uma brincadeira de astronautas, em 1965.
-11. Foi a primeira música tocada no espaço.
-12. E o mais louco: a letra de Jingle Bells nem fala de Natal!
-13. Então, quando ela tocar de novo, lembre que
-
-Legenda: Os astronautas disseram que viram um objeto no céu… 🛸 Quem você conhece que canta Jingle Bells sem saber disso? #natal #curiosidades #curiosidadesdenatal #jinglebells #espaco
+- Mensagem de Stafford, data, ensaio, fio dental e velcro: https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/
+- Gaita e sininhos (Gemini 6): https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica
+- Título original e ano: https://www.history.com/articles/8-things-you-may-not-know-about-jingle-bells

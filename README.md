@@ -13,4 +13,4 @@ Padrão obrigatório de produção: [ROTEIRO-MESTRE.md](ROTEIRO-MESTRE.md).
 ## Roteiros
 | Nº | Tema | Situação |
 |----|------|----------|
-| 001 | [A brincadeira de Papai Noel no espaço](roteiros/001-jingle-bells.md) | aprovado, vídeo final pronto |
+| 001 | [O "OVNI" de Natal dos astronautas](roteiros/001-jingle-bells.md) | aguardando aprovação |
