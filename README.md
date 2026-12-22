@@ -11,4 +11,4 @@ Informações do canal **curiosidade.natal**: reels com curiosidades de Natal.
 ## Roteiros
 | Nº | Tema | Situação |
 |----|------|----------|
-| 001 | [A brincadeira de Papai Noel no espaço](roteiros/001-jingle-bells.md) | aguardando aprovação |
+| 001 | [A brincadeira de Papai Noel no espaço](roteiros/001-jingle-bells.md) | aprovado, vídeo final pronto |

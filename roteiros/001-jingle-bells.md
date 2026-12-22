@@ -1,6 +1,6 @@
 # 001 — A brincadeira de Papai Noel no espaço (Jingle Bells)
 
-Versão 3D (StickViral), com narração. Cerca de 35 s. Aguardando aprovação do texto e do visual.
+Versão 3D (StickViral), com narração. 34 s. Aprovado em 22/12; vídeo final pronto.
 Voz: Kokoro-82M (gratuita, licença Apache-2.0), sem ElevenLabs.
 
 ## Narração
