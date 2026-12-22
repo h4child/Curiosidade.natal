@@ -1,0 +1,17 @@
+# Arquivos da skill StickViral (licença: não distribuir). Nunca versionar.
+*.zip
+*.license
+engine/
+engine_*/
+tools/
+look_pack/
+packs/
+episodes/
+STICKVIRAL*
+.claude/skills/
+# Gerados
+node_modules/
+.venv/
+qc/
+out/
+*.mp4
