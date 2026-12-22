@@ -5,7 +5,7 @@ Informações do canal **curiosidade.natal**: reels com curiosidades de Natal.
 ## Formato
 - Vertical 9:16 (1080x1920), 20 a 30 segundos.
 - Uma curiosidade por vídeo, com gancho nos primeiros 3 segundos.
-- Texto grande na tela e música de domínio público. Sem narração por enquanto.
+- Texto grande na tela e música de domínio público. Com narração em português.
 - Todo fato tem fonte anotada no roteiro.
 
 ## Roteiros
