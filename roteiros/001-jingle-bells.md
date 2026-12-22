@@ -26,3 +26,23 @@ Disseram que viram um objeto no céu… e era uma gaita 🎅🚀
 - A mensagem de Stafford, a data e a brincadeira: https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/
 - Gaita e sininhos: https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica
 - Título original e ano de Jingle Bells: https://www.history.com/articles/8-things-you-may-not-know-about-jingle-bells
+
+## Versão viral (22/12, aguardando aprovação)
+
+Duas vozes: narradora (`pf_dora`) e base no rádio (`pm_alex`). Cerca de 33 s. As falas da base e a reação do colega são dramatização.
+
+1. Você está no espaço, e grita: tem um objeto lá fora!
+2. (base) O quê? Isso é impossível!
+3. Ele vai do norte para o sul, e está muito baixo!
+4. E o tempo está acabando: sua nave já vai voltar para a Terra.
+5. (base) É um satélite? Vai bater? Responde!
+6. Seu colega nem pisca. Ele esconde alguma coisa na mão.
+7. Espera! O objeto está mandando um sinal!
+8. A base inteira prende a respiração.
+9. E o sinal é... uma gaita e sininhos!
+10. Era o Papai Noel! Uma brincadeira de astronautas, em 1965.
+11. Foi a primeira música tocada no espaço.
+12. E o mais louco: a letra de Jingle Bells nem fala de Natal!
+13. Então, quando ela tocar de novo, lembre que
+
+Legenda: Os astronautas disseram que viram um objeto no céu… 🛸 Quem você conhece que canta Jingle Bells sem saber disso? #natal #curiosidades #curiosidadesdenatal #jinglebells #espaco
