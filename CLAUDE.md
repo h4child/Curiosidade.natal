@@ -4,6 +4,7 @@ Reels/Shorts de curiosidades de Natal. Responder em português.
 
 ## Padrão permanente (obrigatório)
 - Todo vídeo segue o `ROTEIRO-MESTRE.md`: ler antes de começar e conferir o checklist (seção 12) antes de entregar.
+- O perfil do Instagram é `curiosidade.natal` (onde o roteiro-mestre diz "Curiosidade.min", vale este). Não publicar sem pedido.
 - Vence `CHANNEL.md`, a skill e as regras v2.1 em caso de conflito (ex.: exige chamada para participação no final e proíbe inventar diálogos).
 
 ## Começo de toda sessão de vídeo
