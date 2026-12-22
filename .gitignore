@@ -15,3 +15,5 @@ node_modules/
 qc/
 out/
 *.mp4
+# vídeos aprovados ficam no repositório
+!videos/**/*.mp4
