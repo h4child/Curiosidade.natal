@@ -9,7 +9,7 @@
 
 ## Nicho e formato
 - Curiosidades de Natal, em português. Vertical 9:16, 3D no estilo StickViral, 35 a 60 s.
-- Uma curiosidade por vídeo, gancho nos primeiros 3 s, final que emenda no começo, sem pedir para seguir.
+- Uma curiosidade por vídeo, gancho nos primeiros 3 s, final com chamada para participação relacionada ao tema (ver `ROTEIRO-MESTRE.md`, que vence este arquivo).
 - Todo fato tem fonte anotada no roteiro (`roteiros/`).
 
 ## Ainda não definido

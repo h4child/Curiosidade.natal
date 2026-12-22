@@ -2,6 +2,8 @@
 
 Informações do canal **curiosidade.natal**: reels com curiosidades de Natal.
 
+Padrão obrigatório de produção: [ROTEIRO-MESTRE.md](ROTEIRO-MESTRE.md).
+
 ## Formato
 - Vertical 9:16 (1080x1920), 3D no estilo StickViral, 35 a 60 segundos.
 - Uma curiosidade por vídeo, com gancho nos primeiros 3 segundos.
