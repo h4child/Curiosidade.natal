@@ -10,3 +10,6 @@ Reels/Shorts de curiosidades de Natal. Responder em português.
 - Licença: nunca commitar nem publicar arquivos da skill (o repositório é público).
 - `episodes/` não vai para o git: ao fim de cada trabalho, copiar para `/mnt/project-files/stickviral/episodes/`.
 - Este ambiente não tem GPU: renderização é lenta. Fazer prévias em baixa resolução.
+
+## Git
+- Commitar e enviar direto na `main`, com o usuário `h4child <5325562+h4child@users.noreply.github.com>` como autor e committer, sem linhas de coautoria.
