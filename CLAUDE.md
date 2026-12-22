@@ -2,14 +2,21 @@
 
 Reels/Shorts de curiosidades de Natal. Responder em português.
 
+## Começo de toda sessão de vídeo
+1. Rodar `scripts/setup.sh` (threads de projeto não executam o hook do repositório).
+2. Ler `CHANNEL.md`, `LESSONS.md` e o `STATUS.md` do episódio.
+3. Episódios não vão para o git: copiar de `/mnt/project-files/stickviral/episodes/` para `episodes/` antes, e de volta ao terminar.
+
 ## Skill StickViral
-- Preparar o ambiente: `scripts/setup.sh` (log do hook: `/tmp/stickviral-setup.log`).
 - Skills em `~/.claude/skills/sz-*`. Começar por `sz-start`. Se não aparecerem na lista, ler o `SKILL.md` direto.
-- Em todo episódio, seguir também `STICKVIRAL_UPDATE_v2.1_RULES.md` (vence a skill em caso de conflito; onde diz `sv-*`, ler `sz-*`).
+- Seguir também `STICKVIRAL_UPDATE_v2.1_RULES.md` (vence a skill em caso de conflito; onde diz `sv-*`, ler `sz-*`).
 - A raiz do repositório é o workspace do canal.
 - Licença: nunca commitar nem publicar arquivos da skill (o repositório é público).
-- `episodes/` não vai para o git: ao fim de cada trabalho, copiar para `/mnt/project-files/stickviral/episodes/`.
-- Este ambiente não tem GPU: renderização é lenta. Fazer prévias em baixa resolução.
+
+## Adaptações deste ambiente (vencem a skill)
+- Voz: `.venv/bin/python3 scripts/voz.py roteiro.txt pasta` (Kokoro `pf_dora`). Não usar ElevenLabs nem etiquetas de emoção.
+- Sem GPU: fazer prévias em baixa resolução. Renders longos em segundo plano com timeout 7200000, divididos em partes.
+- Sempre informar a previsão de término.
 
 ## Git
 - Commitar e enviar direto na `main`, com o usuário `h4child <5325562+h4child@users.noreply.github.com>` como autor e committer, sem linhas de coautoria.
