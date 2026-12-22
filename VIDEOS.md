@@ -1,0 +1,22 @@
+# Vídeos já feitos
+
+Atualizar esta lista sempre que um vídeo for aprovado, substituído ou publicado. Antes de escolher um tema novo, conferir aqui para não repetir.
+
+| Nº | Título | Tema | Duração | Aprovado | Publicado no Instagram |
+|----|--------|------|---------|----------|------------------------|
+| 001 | O "OVNI" de Natal dos astronautas | Gemini 6 (1965), brincadeira do Papai Noel e Jingle Bells | 54,6 s | 22/12/2026 | Não |
+
+## 001 — O "OVNI" de Natal dos astronautas
+- **Vídeo:** [videos/001-ovni-de-natal/reel-001.mp4](videos/001-ovni-de-natal/reel-001.mp4)
+- **Capa:** [videos/001-ovni-de-natal/capa.jpg](videos/001-ovni-de-natal/capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/001-jingle-bells.md](roteiros/001-jingle-bells.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Vozes:** narração `pf_dora`, falas de Stafford `pm_alex` (Kokoro).
+- **Som:** música e efeitos feitos por código; os últimos 5 s são os dois rindo, com Jingle Bells no nível da voz.
+- **Mixagem aprovada:** voz 1,0; efeitos 0,82; música 0,38; fator do Jingle Bells 0,285.
+- **Legenda para postar:**
+
+> O "objeto estranho" que astronautas avisaram à NASA em 1965 tinha uma gaita e sininhos 🛸🔔 Quem você conhece que canta Jingle Bells todo ano? Manda pra essa pessoa!
+> #natal #curiosidades #curiosidadesdenatal #jinglebells #espaco
+
+- **Versões anteriores (substituídas, não postar):** piloto com texto e música; cabine 3D sem título; versão com diálogos dramatizados.
