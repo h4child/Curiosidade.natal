@@ -86,6 +86,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 081 | Por que bacalhau no Natal? | O bacalhau na ceia e o jejum da véspera | 43,4 s | Revisado (sem aprovação) | Não |
 | 082 | Por que o tender se chama tender? | Origem do nome do tender (Wilson Tender-Made) | 50,1 s | Revisado (sem aprovação) | Não |
 | 083 | Torta de Natal com carne de verdade? | A mince pie inglesa, que levava carne | 47,2 s | Revisado (sem aprovação) | Não |
+| 094 | Uma bandeira que bate na sua porta? | A Folia de Reis no Brasil | 54,0 s | Revisado (sem aprovação) | Não |
+| 095 | Velas acesas na cabeça no Natal? | Dia de Santa Luzia na Suécia (13/12) | 56,2 s | Revisado (sem aprovação) | Não |
+| 096 | O primeiro show de Natal no rádio? | A transmissão de Fessenden na véspera de Natal de 1906 e as dúvidas sobre ela | 55,9 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1062,3 +1065,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Essa tortinha doce de Natal já levou carne de verdade 🥧🎄 Você provaria? Conta nos comentários, curte e segue para mais curiosidades de Natal!
 > #natal #curiosidades #curiosidadesdenatal #mincepie #inglaterra
+
+## 094 — Uma bandeira que bate na sua porta?
+- **Vídeo:** [videos/094-uma-bandeira-que-bate-na-sua-porta/094-uma-bandeira-que-bate-na-sua-porta.mp4](videos/094-uma-bandeira-que-bate-na-sua-porta/094-uma-bandeira-que-bate-na-sua-porta.mp4)
+- **Capa:** [videos/094-uma-bandeira-que-bate-na-sua-porta/094-uma-bandeira-que-bate-na-sua-porta-capa.jpg](videos/094-uma-bandeira-que-bate-na-sua-porta/094-uma-bandeira-que-bate-na-sua-porta-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/094-uma-bandeira-que-bate-na-sua-porta.md](roteiros/094-uma-bandeira-que-bate-na-sua-porta.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Noite Feliz" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma bandeira enfeitada, viola e sanfona de porta em porta 🎶👑 Já passou uma Folia de Reis na sua rua? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #foliadereis #brasil
+
+## 095 — Velas acesas na cabeça no Natal?
+- **Vídeo:** [videos/095-velas-acesas-na-cabeca-no-natal/095-velas-acesas-na-cabeca-no-natal.mp4](videos/095-velas-acesas-na-cabeca-no-natal/095-velas-acesas-na-cabeca-no-natal.mp4)
+- **Capa:** [videos/095-velas-acesas-na-cabeca-no-natal/095-velas-acesas-na-cabeca-no-natal-capa.jpg](videos/095-velas-acesas-na-cabeca-no-natal/095-velas-acesas-na-cabeca-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/095-velas-acesas-na-cabeca-no-natal.md](roteiros/095-velas-acesas-na-cabeca-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Santa Lucia" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Suécia, a manhã de 13 de dezembro chega com uma coroa de velas 🕯️👑 Você usaria uma? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #santaluzia #suecia
+
+## 096 — O primeiro show de Natal no rádio?
+- **Vídeo:** [videos/096-o-primeiro-show-de-natal-no-radio/096-o-primeiro-show-de-natal-no-radio.mp4](videos/096-o-primeiro-show-de-natal-no-radio/096-o-primeiro-show-de-natal-no-radio.mp4)
+- **Capa:** [videos/096-o-primeiro-show-de-natal-no-radio/096-o-primeiro-show-de-natal-no-radio-capa.jpg](videos/096-o-primeiro-show-de-natal-no-radio/096-o-primeiro-show-de-natal-no-radio-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/096-o-primeiro-show-de-natal-no-radio.md](roteiros/096-o-primeiro-show-de-natal-no-radio.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Largo, de Händel" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Em 1906, um inventor diz ter feito um show de Natal pelo rádio 📻🎻 Mas quase não há prova. Você acha que aconteceu? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #radio #historia
