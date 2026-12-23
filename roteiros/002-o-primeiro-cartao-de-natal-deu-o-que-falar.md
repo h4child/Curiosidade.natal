@@ -1,6 +1,6 @@
 # 002 — O 1º cartão de Natal deu o que falar
 
-Versão do roteiro-mestre, aprovada em 22/12. Vídeo e capa em [videos/002-primeiro-cartao](../videos/002-primeiro-cartao/). Duração 51,4 s. Narração: `pf_dora` (Kokoro). Visual 3D no estilo StickViral.
+Versão do roteiro-mestre, aprovada em 22/12. Vídeo e capa em [videos/002-primeiro-cartao](../videos/002-o-primeiro-cartao-de-natal-deu-o-que-falar/). Duração 51,4 s. Narração: `pf_dora` (Kokoro). Visual 3D no estilo StickViral.
 Capa: quadro 0 (título central "O 1º CARTÃO DE NATAL / DEU O QUE FALAR", cartão acima, família à mesa).
 
 ## Narração e cenas

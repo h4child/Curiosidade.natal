@@ -1,6 +1,6 @@
 # 001 — O "OVNI" de Natal dos astronautas
 
-Versão do roteiro-mestre. Aprovada em 22/12. Vídeo e capa em [videos/001-ovni-de-natal](../videos/001-ovni-de-natal/). Duração 54,6 s; os últimos 5 s são os dois rindo com Jingle Bells. Narração: `pf_dora`; falas de Stafford: `pm_alex`.
+Versão do roteiro-mestre. Aprovada em 22/12. Vídeo e capa em [videos/001-ovni-de-natal](../videos/001-o-ovni-de-natal-dos-astronautas/). Duração 54,6 s; os últimos 5 s são os dois rindo com Jingle Bells. Narração: `pf_dora`; falas de Stafford: `pm_alex`.
 
 ## Narração e cenas
 | # | Narração | Cena |
