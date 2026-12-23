@@ -52,6 +52,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 044 | Quem deu nome às renas? | Nomes das renas (poema de 1823) | 44,8 s | Revisado (sem aprovação) | Não |
 | 045 | A menina que perguntou pelo Papai Noel | "Sim, Virginia, existe um Papai Noel" (The Sun, 1897) | 53,2 s | Revisado (sem aprovação) | Não |
 | 046 | O X de Xmas apaga Cristo? | Origem da abreviação Xmas | 46,8 s | Revisado (sem aprovação) | Não |
+| 047 | Jingle Bells não era de Natal? | Jingle Bells não nasceu como música de Natal (1857) | 50,3 s | Revisado (sem aprovação) | Não |
+| 048 | Na Islândia são 13 Papais Noéis? | Os 13 Rapazes do Natal (Yule Lads) da Islândia | 53,8 s | Revisado (sem aprovação) | Não |
+| 049 | A árvore que a Noruega dá a Londres | A árvore de Natal de Trafalgar Square, presente de Oslo desde 1947 | 54,1 s | Revisado (sem aprovação) | Não |
 | 050 | A cidade que ganhou o nome do Natal? | Fundação de Natal (RN), 25/12/1599 | 48,3 s | Revisado (sem aprovação) | Não |
 | 051 | Você já viu um Chester vivo? | A ave Chester da ceia brasileira | 44,7 s | Revisado (sem aprovação) | Não |
 | 052 | O presente de Natal que estoura | Christmas cracker e Tom Smith | 44,4 s | Revisado (sem aprovação) | Não |
@@ -788,3 +791,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Existe uma ilha chamada Natal onde milhões de caranguejos vermelhos tomam as ruas 🦀🎄 Você teria coragem de andar no meio deles? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #christmasisland #natureza
+
+## 047 — Jingle Bells não era de Natal?
+- **Vídeo:** [videos/047-jingle-bells-nao-era-de-natal/047-jingle-bells-nao-era-de-natal.mp4](videos/047-jingle-bells-nao-era-de-natal/047-jingle-bells-nao-era-de-natal.mp4)
+- **Capa:** [videos/047-jingle-bells-nao-era-de-natal/047-jingle-bells-nao-era-de-natal-capa.jpg](videos/047-jingle-bells-nao-era-de-natal/047-jingle-bells-nao-era-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/047-jingle-bells-nao-era-de-natal.md](roteiros/047-jingle-bells-nao-era-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Jingle Bells não fala de Natal nenhuma vez 🔔🛷 Manda para quem canta essa todo ano!
+> #natal #curiosidades #curiosidadesdenatal #jinglebells #historia
+
+## 048 — Na Islândia são 13 Papais Noéis?
+- **Vídeo:** [videos/048-na-islandia-sao-13-papais-noeis/048-na-islandia-sao-13-papais-noeis.mp4](videos/048-na-islandia-sao-13-papais-noeis/048-na-islandia-sao-13-papais-noeis.mp4)
+- **Capa:** [videos/048-na-islandia-sao-13-papais-noeis/048-na-islandia-sao-13-papais-noeis-capa.jpg](videos/048-na-islandia-sao-13-papais-noeis/048-na-islandia-sao-13-papais-noeis-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/048-na-islandia-sao-13-papais-noeis.md](roteiros/048-na-islandia-sao-13-papais-noeis.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "God Rest Ye Merry, Gentlemen" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Islândia são TREZE visitantes de Natal 🎅 Um sapato na janela pode render presente… ou batata podre 🥔 Você arriscaria? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #islandia #tradicao
+
+## 049 — A árvore que a Noruega dá a Londres
+- **Vídeo:** [videos/049-a-arvore-que-a-noruega-da-a-londres/049-a-arvore-que-a-noruega-da-a-londres.mp4](videos/049-a-arvore-que-a-noruega-da-a-londres/049-a-arvore-que-a-noruega-da-a-londres.mp4)
+- **Capa:** [videos/049-a-arvore-que-a-noruega-da-a-londres/049-a-arvore-que-a-noruega-da-a-londres-capa.jpg](videos/049-a-arvore-que-a-noruega-da-a-londres/049-a-arvore-que-a-noruega-da-a-londres-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/049-a-arvore-que-a-noruega-da-a-londres.md](roteiros/049-a-arvore-que-a-noruega-da-a-londres.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "O Tannenbaum" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Todo ano Londres ganha uma árvore de Natal da Noruega 🌲🇳🇴 É um obrigado que dura desde 1947. A quem você agradeceria neste Natal?
+> #natal #curiosidades #curiosidadesdenatal #londres #noruega
