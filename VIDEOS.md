@@ -74,6 +74,10 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 063 | Um picles escondido na árvore? | O enfeite de picles (Christmas pickle) | 48,8 s | Revisado (sem aprovação) | Não |
 | 064 | Aranha na árvore de Natal dá sorte? | Teias de aranha na árvore (Ucrânia) e o pavuk de palha | 44,1 s | Revisado (sem aprovação) | Não |
 | 065 | Missa de Natal de patins? | Patinatas e missas de aguinaldo (Caracas, Venezuela) | 44,0 s | Revisado (sem aprovação) | Não |
+| 071 | O Natal com enxurrada de livros? | Jólabókaflóð, a enxurrada de livros de Natal da Islândia | 41,2 s | Revisado (sem aprovação) | Não |
+| 072 | Árvore de Natal de escova de banheiro? | Origem da árvore de Natal artificial e a história das escovas | 54,7 s | Revisado (sem aprovação) | Não |
+| 073 | A Suécia para pra ver o Pato Donald? | O especial de Natal da Disney na TV sueca (Kalle Anka) | 48,0 s | Revisado (sem aprovação) | Não |
+| 074 | Um peixe vivo na banheira no Natal? | A carpa de Natal da República Tcheca | 48,7 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -906,3 +910,51 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Na Venezuela, teve gente indo para a missa de Natal de patins ⛸️🎄 Você iria? Marca quem toparia!
 > #natal #curiosidades #curiosidadesdenatal #venezuela #tradicoes
+
+## 071 — O Natal com enxurrada de livros?
+- **Vídeo:** [videos/071-o-natal-com-enxurrada-de-livros/071-o-natal-com-enxurrada-de-livros.mp4](videos/071-o-natal-com-enxurrada-de-livros/071-o-natal-com-enxurrada-de-livros.mp4)
+- **Capa:** [videos/071-o-natal-com-enxurrada-de-livros/071-o-natal-com-enxurrada-de-livros-capa.jpg](videos/071-o-natal-com-enxurrada-de-livros/071-o-natal-com-enxurrada-de-livros-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/071-o-natal-com-enxurrada-de-livros.md](roteiros/071-o-natal-com-enxurrada-de-livros.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Islândia, o Natal tem enxurrada... de livros 📚❄️ Que livro você daria neste Natal? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #islandia #livros
+
+## 072 — Árvore de Natal de escova de banheiro?
+- **Vídeo:** [videos/072-arvore-de-natal-de-escova-de-banheiro/072-arvore-de-natal-de-escova-de-banheiro.mp4](videos/072-arvore-de-natal-de-escova-de-banheiro/072-arvore-de-natal-de-escova-de-banheiro.mp4)
+- **Capa:** [videos/072-arvore-de-natal-de-escova-de-banheiro/072-arvore-de-natal-de-escova-de-banheiro-capa.jpg](videos/072-arvore-de-natal-de-escova-de-banheiro/072-arvore-de-natal-de-escova-de-banheiro-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/072-arvore-de-natal-de-escova-de-banheiro.md](roteiros/072-arvore-de-natal-de-escova-de-banheiro.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "O Tannenbaum" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> A árvore artificial veio de uma escova de banheiro? 🎄🪥 A história é mais curiosa que a lenda. Na sua casa é natural ou artificial? Comenta!
+> #natal #curiosidades #curiosidadesdenatal #arvoredenatal #historia
+
+## 073 — A Suécia para pra ver o Pato Donald?
+- **Vídeo:** [videos/073-a-suecia-para-pra-ver-o-pato-donald/073-a-suecia-para-pra-ver-o-pato-donald.mp4](videos/073-a-suecia-para-pra-ver-o-pato-donald/073-a-suecia-para-pra-ver-o-pato-donald.mp4)
+- **Capa:** [videos/073-a-suecia-para-pra-ver-o-pato-donald/073-a-suecia-para-pra-ver-o-pato-donald-capa.jpg](videos/073-a-suecia-para-pra-ver-o-pato-donald/073-a-suecia-para-pra-ver-o-pato-donald-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/073-a-suecia-para-pra-ver-o-pato-donald.md](roteiros/073-a-suecia-para-pra-ver-o-pato-donald.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Suécia, a véspera de Natal tem hora marcada com o Pato Donald 📺🇸🇪 Qual programa não pode faltar no seu Natal? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #suecia #tradicao
+
+## 074 — Um peixe vivo na banheira no Natal?
+- **Vídeo:** [videos/074-um-peixe-vivo-na-banheira-no-natal/074-um-peixe-vivo-na-banheira-no-natal.mp4](videos/074-um-peixe-vivo-na-banheira-no-natal/074-um-peixe-vivo-na-banheira-no-natal.mp4)
+- **Capa:** [videos/074-um-peixe-vivo-na-banheira-no-natal/074-um-peixe-vivo-na-banheira-no-natal-capa.jpg](videos/074-um-peixe-vivo-na-banheira-no-natal/074-um-peixe-vivo-na-banheira-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/074-um-peixe-vivo-na-banheira-no-natal.md](roteiros/074-um-peixe-vivo-na-banheira-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Deck the Halls" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Tem família que guarda a ceia de Natal nadando na banheira 🐟🛁 Você teria coragem de comer? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #republicatcheca #tradicao
