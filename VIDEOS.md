@@ -42,6 +42,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 034 | Natal de chinelo na praia? | Natal no verão da Austrália | 55,9 s | Revisado (sem aprovação) | Não |
 | 035 | Frango frito na ceia de Natal? | Natal no Japão e o frango frito (KFC, 1974) | 53,4 s | Revisado (sem aprovação) | Não |
 | 036 | A cabra que tentam queimar | A cabra de Natal de Gävle (Suécia) | 57,2 s | Revisado (sem aprovação) | Não |
+| 037 | O tronco que solta presentes? | O Tió de Nadal da Catalunha | 46,9 s | Revisado (sem aprovação) | Não |
 | 038 | 24 portinhas até o Natal | O calendário do Advento | 57,7 s | — | Não |
 | 039 | Por que damos presentes? | Origem da troca de presentes no Natal | 59,0 s | — | Não |
 | 040 | Um tronco que vira bolo? | O tronco de Natal (Yule log e bûche de Noël) | 52,5 s | — | Não |
@@ -501,6 +502,18 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Uma cabra gigante de palha, cercas, vigias e uma câmera ao vivo 🐐🔥 Será que a deste ano chega inteira? Deixe seu palpite!
 > #natal #curiosidades #curiosidadesdenatal #suecia #natalpelomundo
+
+## 037 — O tronco que solta presentes?
+- **Vídeo:** [videos/037-o-tronco-que-solta-presentes/037-o-tronco-que-solta-presentes.mp4](videos/037-o-tronco-que-solta-presentes/037-o-tronco-que-solta-presentes.mp4)
+- **Capa:** [videos/037-o-tronco-que-solta-presentes/037-o-tronco-que-solta-presentes-capa.jpg](videos/037-o-tronco-que-solta-presentes/037-o-tronco-que-solta-presentes-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/037-o-tronco-que-solta-presentes.md](roteiros/037-o-tronco-que-solta-presentes.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Joy to the World" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Catalunha, um tronco sorridente é cuidado por dias e depois "solta" doces 🪵🎁 Marque quem ia adorar bater nele!
+> #natal #curiosidades #curiosidadesdenatal #catalunha #natalpelomundo
 
 ## 038 — 24 portinhas até o Natal
 - **Vídeo:** [videos/038-24-portinhas-ate-o-natal/038-24-portinhas-ate-o-natal.mp4](videos/038-24-portinhas-ate-o-natal/038-24-portinhas-ate-o-natal.mp4)
