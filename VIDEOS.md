@@ -13,7 +13,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 005 | Por que 25 de dezembro? | Por que o Natal é em 25 de dezembro | 61,3 s | 23/12/2026 | Sim, 23/12/2026 15:43 |
 | 006 | A árvore de Natal tinha maçãs? | Origem da árvore de Natal | 57,7 s | 23/12/2026 | Sim, 23/12/2026 16:13 |
 | 007 | O bispo que virou Papai Noel | São Nicolau de Mira (século 4) | 54,2 s | 23/12/2026 | Sim, 23/12/2026 16:43 |
-| 008 | O 1º presépio não tinha estátuas | Primeiro presépio (Greccio, 1223) | 50,5 s | 23/12/2026 | Não |
+| 008 | O 1º presépio não tinha estátuas | Primeiro presépio (Greccio, 1223) | 50,5 s | 23/12/2026 | Sim, 23/12/2026 17:13 |
 | 009 | O Natal proibido | Natal proibido na Inglaterra puritana e em Boston | 55,4 s | 23/12/2026 | Não |
 | 010 | Noite Feliz: foi culpa dos ratos? | Como nasceu Noite Feliz (Áustria, 1818) | 53,7 s | 23/12/2026 | Não |
 | 011 | Número errado: Papai Noel no radar | NORAD rastreia o Papai Noel (1955) | 63,9 s | 23/12/2026 | Não |
