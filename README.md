@@ -60,6 +60,10 @@ Lista dos vídeos já feitos: [VIDEOS.md](VIDEOS.md).
 | 044 | [Quem deu nome às renas?](roteiros/044-quem-deu-nome-as-renas.md) | revisado (sem aprovação); [vídeo](videos/044-quem-deu-nome-as-renas/044-quem-deu-nome-as-renas.mp4) |
 | 045 | [A menina que perguntou pelo Papai Noel](roteiros/045-a-menina-que-perguntou-pelo-papai-noel.md) | revisado (sem aprovação); [vídeo](videos/045-a-menina-que-perguntou-pelo-papai-noel/045-a-menina-que-perguntou-pelo-papai-noel.mp4) |
 | 046 | [O X de Xmas apaga Cristo?](roteiros/046-o-x-de-xmas-apaga-cristo.md) | revisado (sem aprovação); [vídeo](videos/046-o-x-de-xmas-apaga-cristo/046-o-x-de-xmas-apaga-cristo.mp4) |
+| 050 | [A cidade que ganhou o nome do Natal?](roteiros/050-a-cidade-que-ganhou-o-nome-do-natal.md) | revisado (sem aprovação); [vídeo](videos/050-a-cidade-que-ganhou-o-nome-do-natal/050-a-cidade-que-ganhou-o-nome-do-natal.mp4) |
+| 051 | [Você já viu um Chester vivo?](roteiros/051-voce-ja-viu-um-chester-vivo.md) | revisado (sem aprovação); [vídeo](videos/051-voce-ja-viu-um-chester-vivo/051-voce-ja-viu-um-chester-vivo.mp4) |
+| 052 | [O presente de Natal que estoura](roteiros/052-o-presente-de-natal-que-estoura.md) | revisado (sem aprovação); [vídeo](videos/052-o-presente-de-natal-que-estoura/052-o-presente-de-natal-que-estoura.mp4) |
+| 053 | [O selo que construiu um hospital?](roteiros/053-o-selo-que-construiu-um-hospital.md) | revisado (sem aprovação); [vídeo](videos/053-o-selo-que-construiu-um-hospital/053-o-selo-que-construiu-um-hospital.mp4) |
 | 057 | [Papai Noel mora no Polo Norte?](roteiros/057-papai-noel-mora-no-polo-norte.md) | revisado (sem aprovação); [vídeo](videos/057-papai-noel-mora-no-polo-norte/057-papai-noel-mora-no-polo-norte.mp4) |
 | 058 | [A chuva de prata já foi perigosa?](roteiros/058-a-chuva-de-prata-ja-foi-perigosa.md) | revisado (sem aprovação); [vídeo](videos/058-a-chuva-de-prata-ja-foi-perigosa/058-a-chuva-de-prata-ja-foi-perigosa.mp4) |
 | 059 | [Por que o Natal é vermelho e verde?](roteiros/059-por-que-o-natal-e-vermelho-e-verde.md) | revisado (sem aprovação); [vídeo](videos/059-por-que-o-natal-e-vermelho-e-verde/059-por-que-o-natal-e-vermelho-e-verde.mp4) |

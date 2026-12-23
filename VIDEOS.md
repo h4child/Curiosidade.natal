@@ -52,6 +52,10 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 044 | Quem deu nome às renas? | Nomes das renas (poema de 1823) | 44,8 s | Revisado (sem aprovação) | Não |
 | 045 | A menina que perguntou pelo Papai Noel | "Sim, Virginia, existe um Papai Noel" (The Sun, 1897) | 53,2 s | Revisado (sem aprovação) | Não |
 | 046 | O X de Xmas apaga Cristo? | Origem da abreviação Xmas | 46,8 s | Revisado (sem aprovação) | Não |
+| 050 | A cidade que ganhou o nome do Natal? | Fundação de Natal (RN), 25/12/1599 | 48,3 s | Revisado (sem aprovação) | Não |
+| 051 | Você já viu um Chester vivo? | A ave Chester da ceia brasileira | 44,7 s | Revisado (sem aprovação) | Não |
+| 052 | O presente de Natal que estoura | Christmas cracker e Tom Smith | 44,4 s | Revisado (sem aprovação) | Não |
+| 053 | O selo que construiu um hospital? | Selo de Natal contra a tuberculose (Dinamarca, 1904) | 51,0 s | Revisado (sem aprovação) | Não |
 | 054 | O Aleluia do Natal é de Páscoa? | O "Aleluia" de Händel (estreia em Dublin, 1742) | 51,7 s | Revisado (sem aprovação) | Não |
 | 055 | Um presépio feito de rabanete? | Noite dos Rabanetes (Oaxaca, México, 23/12) | 48,7 s | Revisado (sem aprovação) | Não |
 | 056 | Boxing Day: o dia das caixas? | Boxing Day, o 26 de dezembro | 51,8 s | Revisado (sem aprovação) | Não |
@@ -625,6 +629,54 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > O X de Xmas vem do grego, e é a primeira letra da palavra Cristo ✖️🎄 Você já sabia? Manda pra quem escreve Xmas!
 > #natal #curiosidades #curiosidadesdenatal #xmas #historia
+
+## 050 — A cidade que ganhou o nome do Natal?
+- **Vídeo:** [videos/050-a-cidade-que-ganhou-o-nome-do-natal/050-a-cidade-que-ganhou-o-nome-do-natal.mp4](videos/050-a-cidade-que-ganhou-o-nome-do-natal/050-a-cidade-que-ganhou-o-nome-do-natal.mp4)
+- **Capa:** [videos/050-a-cidade-que-ganhou-o-nome-do-natal/050-a-cidade-que-ganhou-o-nome-do-natal-capa.jpg](videos/050-a-cidade-que-ganhou-o-nome-do-natal/050-a-cidade-que-ganhou-o-nome-do-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/050-a-cidade-que-ganhou-o-nome-do-natal.md](roteiros/050-a-cidade-que-ganhou-o-nome-do-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Noite Feliz" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma capital brasileira leva o nome do Natal, e a data explica 🎄🌴 Você sabia? Manda pra alguém que mora em Natal ou ama o Natal!
+> #natal #curiosidades #curiosidadesdenatal #natalrn #historia
+
+## 051 — Você já viu um Chester vivo?
+- **Vídeo:** [videos/051-voce-ja-viu-um-chester-vivo/051-voce-ja-viu-um-chester-vivo.mp4](videos/051-voce-ja-viu-um-chester-vivo/051-voce-ja-viu-um-chester-vivo.mp4)
+- **Capa:** [videos/051-voce-ja-viu-um-chester-vivo/051-voce-ja-viu-um-chester-vivo-capa.jpg](videos/051-voce-ja-viu-um-chester-vivo/051-voce-ja-viu-um-chester-vivo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/051-voce-ja-viu-um-chester-vivo.md](roteiros/051-voce-ja-viu-um-chester-vivo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Muita gente come, quase ninguém viu vivo 🐔🎄 Na sua ceia vai Chester, peru ou nenhum dos dois? Comenta aqui!
+> #natal #curiosidades #curiosidadesdenatal #chester #ceiadenatal
+
+## 052 — O presente de Natal que estoura
+- **Vídeo:** [videos/052-o-presente-de-natal-que-estoura/052-o-presente-de-natal-que-estoura.mp4](videos/052-o-presente-de-natal-que-estoura/052-o-presente-de-natal-que-estoura.mp4)
+- **Capa:** [videos/052-o-presente-de-natal-que-estoura/052-o-presente-de-natal-que-estoura-capa.jpg](videos/052-o-presente-de-natal-que-estoura/052-o-presente-de-natal-que-estoura-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/052-o-presente-de-natal-que-estoura.md](roteiros/052-o-presente-de-natal-que-estoura.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Inglaterra tem presente que estoura na mesa de Natal 🎉🎄 Você ia querer esse costume na sua ceia? Marque quem puxaria com você!
+> #natal #curiosidades #curiosidadesdenatal #christmascracker #historia
+
+## 053 — O selo que construiu um hospital?
+- **Vídeo:** [videos/053-o-selo-que-construiu-um-hospital/053-o-selo-que-construiu-um-hospital.mp4](videos/053-o-selo-que-construiu-um-hospital/053-o-selo-que-construiu-um-hospital.mp4)
+- **Capa:** [videos/053-o-selo-que-construiu-um-hospital/053-o-selo-que-construiu-um-hospital-capa.jpg](videos/053-o-selo-que-construiu-um-hospital/053-o-selo-que-construiu-um-hospital-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/053-o-selo-que-construiu-um-hospital.md](roteiros/053-o-selo-que-construiu-um-hospital.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Deck the Halls" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Um selinho de Natal ajudou a levantar um sanatório para crianças ✉️🎄 Você colaria um nas suas mensagens? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #selodenatal #historia
 
 ## 054 — O Aleluia do Natal é de Páscoa?
 - **Vídeo:** [videos/054-o-aleluia-do-natal-e-de-pascoa/054-o-aleluia-do-natal-e-de-pascoa.mp4](videos/054-o-aleluia-do-natal-e-de-pascoa/054-o-aleluia-do-natal-e-de-pascoa.mp4)
