@@ -19,6 +19,26 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 011 | Número errado: Papai Noel no radar | NORAD rastreia o Papai Noel (1955) | 63,9 s | 23/12/2026 | Não |
 | 012 | A árvore que girava | Primeiras luzes elétricas numa árvore de Natal (1882) | 60 s | 23/12/2026 | Não |
 | 013 | A rena nasceu numa loja? | Rena Rudolph (1939) | 56,9 s | 23/12/2026 | Não |
+| 014 | Por que meia na lareira? | Origem da meia de Natal (lenda de São Nicolau) | 49,2 s | 23/12/2026 | Não |
+| 015 | Bengala doce: inventada na igreja? | Origem da bengala doce | 53,2 s | 23/12/2026 | Não |
+| 016 | Uma guirlanda com mais de 20 velas? | Coroa do Advento (Wichern, Hamburgo, 1839) | 47,7 s | 23/12/2026 | Não |
+| 017 | Beijo debaixo de uma planta parasita? | O beijo sob o visco | 53 s | 23/12/2026 | Não |
+| 018 | Eram 3 reis? A Bíblia não diz isso | Os Reis Magos | 49,2 s | 23/12/2026 | Não |
+| 019 | A estrela de Belém: o que era? | Hipóteses sobre a estrela de Belém | 51,4 s | 23/12/2026 | Não |
+| 020 | Por que Missa do Galo? | Nome da Missa do Galo | 48,4 s | 23/12/2026 | Não |
+| 021 | A velhinha que voa no Natal italiano | La Befana | 49,2 s | 23/12/2026 | Não |
+| 022 | O panetone nasceu de um erro? | Origem do panetone | 59,6 s | 23/12/2026 | Não |
+| 023 | Por que peru no Natal? | O peru na ceia | 52,6 s | 23/12/2026 | Não |
+| 024 | Rabanada: comida de resguardo? | A rabanada e o resguardo | 47,7 s | 23/12/2026 | Não |
+| 025 | Biscoitos com a cara dos convidados? | Biscoito de gengibre | 54,6 s | 23/12/2026 | Não |
+| 026 | Para onde vai a carta ao Papai Noel? | Cartas ao Papai Noel (Correios) | 52,1 s | 23/12/2026 | Não |
+| 027 | Quem inventou o amigo secreto? | Origem do amigo secreto | 56,4 s | 23/12/2026 | Não |
+| 028 | Quem inventou a bola de Natal? | Bolas de vidro da árvore (Lauscha) | 57,2 s | 23/12/2026 | Não |
+| 029 | A flor do Natal não é flor? | A poinsétia | 55,5 s | 23/12/2026 | Não |
+| 030 | O livro que mudou o Natal? | Um Conto de Natal, de Dickens (1843) | 63,4 s | 23/12/2026 | Não |
+| 031 | O balé de Natal que não fez sucesso? | O Quebra-Nozes | 58,6 s | 23/12/2026 | Não |
+| 032 | O companheiro sombrio de São Nicolau | Krampus | 53,8 s | 23/12/2026 | Não |
+| 033 | O Natal mais longe da Terra | Apollo 8 em órbita da Lua (1968) | 56,9 s | 23/12/2026 | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -190,3 +210,243 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > A rena mais famosa do Natal começou num livrinho de loja, em 1939 🦌🔴 O que já te fez sentir diferente e depois virou sua força? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #rudolph #rena
+
+## 014 — Por que meia na lareira?
+- **Vídeo:** [videos/014-por-que-meia-na-lareira/014-por-que-meia-na-lareira.mp4](videos/014-por-que-meia-na-lareira/014-por-que-meia-na-lareira.mp4)
+- **Capa:** [videos/014-por-que-meia-na-lareira/014-por-que-meia-na-lareira-capa.jpg](videos/014-por-que-meia-na-lareira/014-por-que-meia-na-lareira-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/014-por-que-meia-na-lareira.md](roteiros/014-por-que-meia-na-lareira.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma meia vazia na lareira, justo no Natal 🧦🔥 A explicação mais contada é uma lenda sobre São Nicolau. O que você gostaria de encontrar na sua? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #meiadenatal #historia
+
+## 015 — Bengala doce: inventada na igreja?
+- **Vídeo:** [videos/015-bengala-doce-inventada-na-igreja/015-bengala-doce-inventada-na-igreja.mp4](videos/015-bengala-doce-inventada-na-igreja/015-bengala-doce-inventada-na-igreja.mp4)
+- **Capa:** [videos/015-bengala-doce-inventada-na-igreja/015-bengala-doce-inventada-na-igreja-capa.jpg](videos/015-bengala-doce-inventada-na-igreja/015-bengala-doce-inventada-na-igreja-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/015-bengala-doce-inventada-na-igreja.md](roteiros/015-bengala-doce-inventada-na-igreja.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> A bengala doce foi inventada para calar crianças na igreja? 🍬 A história famosa diz que sim, os documentos contam outra coisa. Você come ou só usa de enfeite? Comenta aqui!
+> #natal #curiosidades #curiosidadesdenatal #bengaladoce #historia
+
+## 016 — Uma guirlanda com mais de 20 velas?
+- **Vídeo:** [videos/016-uma-guirlanda-com-mais-de-20-velas/016-uma-guirlanda-com-mais-de-20-velas.mp4](videos/016-uma-guirlanda-com-mais-de-20-velas/016-uma-guirlanda-com-mais-de-20-velas.mp4)
+- **Capa:** [videos/016-uma-guirlanda-com-mais-de-20-velas/016-uma-guirlanda-com-mais-de-20-velas-capa.jpg](videos/016-uma-guirlanda-com-mais-de-20-velas/016-uma-guirlanda-com-mais-de-20-velas-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/016-uma-guirlanda-com-mais-de-20-velas.md](roteiros/016-uma-guirlanda-com-mais-de-20-velas.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Noite Feliz" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma guirlanda com mais de 20 velas 🕯️ Em 1839, ela ajudava crianças a contar os dias para o Natal. Quem na sua casa mais pergunta se o Natal está chegando? Marque essa pessoa!
+> #natal #curiosidades #curiosidadesdenatal #guirlanda #advento
+
+## 017 — Beijo debaixo de uma planta parasita?
+- **Vídeo:** [videos/017-beijo-debaixo-de-uma-planta-parasita/017-beijo-debaixo-de-uma-planta-parasita.mp4](videos/017-beijo-debaixo-de-uma-planta-parasita/017-beijo-debaixo-de-uma-planta-parasita.mp4)
+- **Capa:** [videos/017-beijo-debaixo-de-uma-planta-parasita/017-beijo-debaixo-de-uma-planta-parasita-capa.jpg](videos/017-beijo-debaixo-de-uma-planta-parasita/017-beijo-debaixo-de-uma-planta-parasita-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/017-beijo-debaixo-de-uma-planta-parasita.md](roteiros/017-beijo-debaixo-de-uma-planta-parasita.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Deck the Halls" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Beijo debaixo de uma planta parasita? 🌿💋 A tradição tem regra até para as frutinhas (que são tóxicas, não coma!). Você manteria esse costume na sua festa? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #visco #historia
+
+## 018 — Eram 3 reis? A Bíblia não diz isso
+- **Vídeo:** [videos/018-eram-3-reis-a-biblia-nao-diz-isso/018-eram-3-reis-a-biblia-nao-diz-isso.mp4](videos/018-eram-3-reis-a-biblia-nao-diz-isso/018-eram-3-reis-a-biblia-nao-diz-isso.mp4)
+- **Capa:** [videos/018-eram-3-reis-a-biblia-nao-diz-isso/018-eram-3-reis-a-biblia-nao-diz-isso-capa.jpg](videos/018-eram-3-reis-a-biblia-nao-diz-isso/018-eram-3-reis-a-biblia-nao-diz-isso-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/018-eram-3-reis-a-biblia-nao-diz-isso.md](roteiros/018-eram-3-reis-a-biblia-nao-diz-isso.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Three Kings" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Os três Reis Magos eram três mesmo? E eram reis? 👑⭐ No seu presépio eles já chegaram? Comente e mande para quem ama o Natal!
+> #natal #curiosidades #curiosidadesdenatal #reismagos #historia
+
+## 019 — A estrela de Belém: o que era?
+- **Vídeo:** [videos/019-a-estrela-de-belem-o-que-era/019-a-estrela-de-belem-o-que-era.mp4](videos/019-a-estrela-de-belem-o-que-era/019-a-estrela-de-belem-o-que-era.mp4)
+- **Capa:** [videos/019-a-estrela-de-belem-o-que-era/019-a-estrela-de-belem-o-que-era-capa.jpg](videos/019-a-estrela-de-belem-o-que-era/019-a-estrela-de-belem-o-que-era-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/019-a-estrela-de-belem-o-que-era.md](roteiros/019-a-estrela-de-belem-o-que-era.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "The First Noel" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Cometa, planetas ou milagre? ⭐ O que você acha que era a estrela de Belém? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #estreladebelem #astronomia
+
+## 020 — Por que Missa do Galo?
+- **Vídeo:** [videos/020-por-que-missa-do-galo/020-por-que-missa-do-galo.mp4](videos/020-por-que-missa-do-galo/020-por-que-missa-do-galo.mp4)
+- **Capa:** [videos/020-por-que-missa-do-galo/020-por-que-missa-do-galo-capa.jpg](videos/020-por-que-missa-do-galo/020-por-que-missa-do-galo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/020-por-que-missa-do-galo.md](roteiros/020-por-que-missa-do-galo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Adeste Fideles" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Por que Missa do GALO? 🐓⛪ Na sua família alguém vai? Marque essa pessoa e conte nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #missadogalo #tradicao
+
+## 021 — A velhinha que voa no Natal italiano
+- **Vídeo:** [videos/021-a-velhinha-que-voa-no-natal-italiano/021-a-velhinha-que-voa-no-natal-italiano.mp4](videos/021-a-velhinha-que-voa-no-natal-italiano/021-a-velhinha-que-voa-no-natal-italiano.mp4)
+- **Capa:** [videos/021-a-velhinha-que-voa-no-natal-italiano/021-a-velhinha-que-voa-no-natal-italiano-capa.jpg](videos/021-a-velhinha-que-voa-no-natal-italiano/021-a-velhinha-que-voa-no-natal-italiano-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/021-a-velhinha-que-voa-no-natal-italiano.md](roteiros/021-a-velhinha-que-voa-no-natal-italiano.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Itália tem uma velhinha que voa de vassoura e deixa doces 🧹🍬 Você merecia doce ou carvão este ano? Conta nos comentários e mande para quem merece carvão!
+> #natal #curiosidades #curiosidadesdenatal #befana #italia
+
+## 022 — O panetone nasceu de um erro?
+- **Vídeo:** [videos/022-o-panetone-nasceu-de-um-erro/022-o-panetone-nasceu-de-um-erro.mp4](videos/022-o-panetone-nasceu-de-um-erro/022-o-panetone-nasceu-de-um-erro.mp4)
+- **Capa:** [videos/022-o-panetone-nasceu-de-um-erro/022-o-panetone-nasceu-de-um-erro-capa.jpg](videos/022-o-panetone-nasceu-de-um-erro/022-o-panetone-nasceu-de-um-erro-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/022-o-panetone-nasceu-de-um-erro.md](roteiros/022-o-panetone-nasceu-de-um-erro.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "O Tannenbaum" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O panetone nasceu de um erro? 🍞 A lenda do Toni é ótima, mas o registro seguro é de 1599. Frutas ou chocolate: qual ganha na sua casa?
+> #natal #curiosidades #curiosidadesdenatal #panetone #historia
+
+## 023 — Por que peru no Natal?
+- **Vídeo:** [videos/023-por-que-peru-no-natal/023-por-que-peru-no-natal.mp4](videos/023-por-que-peru-no-natal/023-por-que-peru-no-natal.mp4)
+- **Capa:** [videos/023-por-que-peru-no-natal/023-por-que-peru-no-natal-capa.jpg](videos/023-por-que-peru-no-natal/023-por-que-peru-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/023-por-que-peru-no-natal.md](roteiros/023-por-que-peru-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O peru do Natal é das Américas 🦃 Levou séculos para dominar a ceia. Na sua vai peru, outra ave ou nenhuma?
+> #natal #curiosidades #curiosidadesdenatal #peru #ceiadenatal
+
+## 024 — Rabanada: comida de resguardo?
+- **Vídeo:** [videos/024-rabanada-comida-de-resguardo/024-rabanada-comida-de-resguardo.mp4](videos/024-rabanada-comida-de-resguardo/024-rabanada-comida-de-resguardo.mp4)
+- **Capa:** [videos/024-rabanada-comida-de-resguardo/024-rabanada-comida-de-resguardo-capa.jpg](videos/024-rabanada-comida-de-resguardo/024-rabanada-comida-de-resguardo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/024-rabanada-comida-de-resguardo.md](roteiros/024-rabanada-comida-de-resguardo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Adeste Fideles" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Rabanada já foi comida de resguardo 🤱 Tanto que em Portugal se chama fatia parida. Canela, calda ou leite condensado?
+> #natal #curiosidades #curiosidadesdenatal #rabanada #ceiadenatal
+
+## 025 — Biscoitos com a cara dos convidados?
+- **Vídeo:** [videos/025-biscoitos-com-a-cara-dos-convidados/025-biscoitos-com-a-cara-dos-convidados.mp4](videos/025-biscoitos-com-a-cara-dos-convidados/025-biscoitos-com-a-cara-dos-convidados.mp4)
+- **Capa:** [videos/025-biscoitos-com-a-cara-dos-convidados/025-biscoitos-com-a-cara-dos-convidados-capa.jpg](videos/025-biscoitos-com-a-cara-dos-convidados/025-biscoitos-com-a-cara-dos-convidados-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/025-biscoitos-com-a-cara-dos-convidados.md](roteiros/025-biscoitos-com-a-cara-dos-convidados.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "God Rest Ye Merry, Gentlemen" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma rainha e biscoitos parecidos com os convidados 👑🍪 Você monta a casinha ou come o boneco primeiro?
+> #natal #curiosidades #curiosidadesdenatal #biscoitodegengibre #historia
+
+## 026 — Para onde vai a carta ao Papai Noel?
+- **Vídeo:** [videos/026-para-onde-vai-a-carta-ao-papai-noel/026-para-onde-vai-a-carta-ao-papai-noel.mp4](videos/026-para-onde-vai-a-carta-ao-papai-noel/026-para-onde-vai-a-carta-ao-papai-noel.mp4)
+- **Capa:** [videos/026-para-onde-vai-a-carta-ao-papai-noel/026-para-onde-vai-a-carta-ao-papai-noel-capa.jpg](videos/026-para-onde-vai-a-carta-ao-papai-noel/026-para-onde-vai-a-carta-ao-papai-noel-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/026-para-onde-vai-a-carta-ao-papai-noel.md](roteiros/026-para-onde-vai-a-carta-ao-papai-noel.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Sua cartinha ao Papai Noel pode ter ido parar nas mãos de um desconhecido 💌🎅 O que você pedia quando era criança? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #papainoel #correios
+
+## 027 — Quem inventou o amigo secreto?
+- **Vídeo:** [videos/027-quem-inventou-o-amigo-secreto/027-quem-inventou-o-amigo-secreto.mp4](videos/027-quem-inventou-o-amigo-secreto/027-quem-inventou-o-amigo-secreto.mp4)
+- **Capa:** [videos/027-quem-inventou-o-amigo-secreto/027-quem-inventou-o-amigo-secreto-capa.jpg](videos/027-quem-inventou-o-amigo-secreto/027-quem-inventou-o-amigo-secreto-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/027-quem-inventou-o-amigo-secreto.md](roteiros/027-quem-inventou-o-amigo-secreto.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Quem inventou o amigo secreto? 🎁🤫 Ninguém sabe ao certo, mas os suecos já jogavam presente pela porta e sumiam. Qual foi o presente mais estranho que você já ganhou?
+> #natal #curiosidades #curiosidadesdenatal #amigosecreto #amigooculto
+
+## 028 — Quem inventou a bola de Natal?
+- **Vídeo:** [videos/028-quem-inventou-a-bola-de-natal/028-quem-inventou-a-bola-de-natal.mp4](videos/028-quem-inventou-a-bola-de-natal/028-quem-inventou-a-bola-de-natal.mp4)
+- **Capa:** [videos/028-quem-inventou-a-bola-de-natal/028-quem-inventou-a-bola-de-natal-capa.jpg](videos/028-quem-inventou-a-bola-de-natal/028-quem-inventou-a-bola-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/028-quem-inventou-a-bola-de-natal.md](roteiros/028-quem-inventou-a-bola-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "O Tannenbaum" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Antes das bolas brilhantes, a árvore tinha maçãs, nozes e doces 🍎🌰 Aí veio uma cidadezinha de sopradores de vidro. Tem alguma bola antiga de família na sua árvore?
+> #natal #curiosidades #curiosidadesdenatal #arvoredenatal #historia
+
+## 029 — A flor do Natal não é flor?
+- **Vídeo:** [videos/029-a-flor-do-natal-nao-e-flor/029-a-flor-do-natal-nao-e-flor.mp4](videos/029-a-flor-do-natal-nao-e-flor/029-a-flor-do-natal-nao-e-flor.mp4)
+- **Capa:** [videos/029-a-flor-do-natal-nao-e-flor/029-a-flor-do-natal-nao-e-flor-capa.jpg](videos/029-a-flor-do-natal-nao-e-flor/029-a-flor-do-natal-nao-e-flor-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/029-a-flor-do-natal-nao-e-flor.md](roteiros/029-a-flor-do-natal-nao-e-flor.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Joy to the World" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O vermelho da flor do Natal não é pétala 🌺🎄 São folhas! Manda para quem tem uma em casa.
+> #natal #curiosidades #curiosidadesdenatal #poinsetia #bicodepapagaio
+
+## 030 — O livro que mudou o Natal?
+- **Vídeo:** [videos/030-o-livro-que-mudou-o-natal/030-o-livro-que-mudou-o-natal.mp4](videos/030-o-livro-que-mudou-o-natal/030-o-livro-que-mudou-o-natal.mp4)
+- **Capa:** [videos/030-o-livro-que-mudou-o-natal/030-o-livro-que-mudou-o-natal-capa.jpg](videos/030-o-livro-que-mudou-o-natal/030-o-livro-que-mudou-o-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/030-o-livro-que-mudou-o-natal.md](roteiros/030-o-livro-que-mudou-o-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "God Rest Ye Merry, Gentlemen" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Um livro de 1843 ajudou a espalhar o Natal da família e da generosidade 📕🎄 Se um espírito te visitasse hoje, que Natal seu ele mostraria? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #charlesdickens #umcontodenatal
+
+## 031 — O balé de Natal que não fez sucesso?
+- **Vídeo:** [videos/031-o-bale-de-natal-que-nao-fez-sucesso/031-o-bale-de-natal-que-nao-fez-sucesso.mp4](videos/031-o-bale-de-natal-que-nao-fez-sucesso/031-o-bale-de-natal-que-nao-fez-sucesso.mp4)
+- **Capa:** [videos/031-o-bale-de-natal-que-nao-fez-sucesso/031-o-bale-de-natal-que-nao-fez-sucesso-capa.jpg](videos/031-o-bale-de-natal-que-nao-fez-sucesso/031-o-bale-de-natal-que-nao-fez-sucesso-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/031-o-bale-de-natal-que-nao-fez-sucesso.md](roteiros/031-o-bale-de-natal-que-nao-fez-sucesso.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Dança da Fada Açucarada" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O balé que não fez sucesso na estreia virou símbolo do Natal 🩰🎄 Você já assistiu a O Quebra-Nozes? Marque quem iria com você!
+> #natal #curiosidades #curiosidadesdenatal #quebranozes #bale
+
+## 032 — O companheiro sombrio de São Nicolau
+- **Vídeo:** [videos/032-o-companheiro-sombrio-de-sao-nicolau/032-o-companheiro-sombrio-de-sao-nicolau.mp4](videos/032-o-companheiro-sombrio-de-sao-nicolau/032-o-companheiro-sombrio-de-sao-nicolau.mp4)
+- **Capa:** [videos/032-o-companheiro-sombrio-de-sao-nicolau/032-o-companheiro-sombrio-de-sao-nicolau-capa.jpg](videos/032-o-companheiro-sombrio-de-sao-nicolau/032-o-companheiro-sombrio-de-sao-nicolau-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/032-o-companheiro-sombrio-de-sao-nicolau.md](roteiros/032-o-companheiro-sombrio-de-sao-nicolau.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Carol of the Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Já ouviu falar do Krampus? 😈🎄 Você teria coragem de assistir a um desfile desses? Comenta sim ou não!
+> #natal #curiosidades #curiosidadesdenatal #krampus #folclore
+
+## 033 — O Natal mais longe da Terra
+- **Vídeo:** [videos/033-o-natal-mais-longe-da-terra/033-o-natal-mais-longe-da-terra.mp4](videos/033-o-natal-mais-longe-da-terra/033-o-natal-mais-longe-da-terra.mp4)
+- **Capa:** [videos/033-o-natal-mais-longe-da-terra/033-o-natal-mais-longe-da-terra-capa.jpg](videos/033-o-natal-mais-longe-da-terra/033-o-natal-mais-longe-da-terra-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/033-o-natal-mais-longe-da-terra.md](roteiros/033-o-natal-mais-longe-da-terra.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Joy to the World" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Em 1968, três astronautas passaram o Natal dando voltas na Lua 🌕🌍 Se você visse a Terra de tão longe no Natal, o que pensaria? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #apollo8 #espaco

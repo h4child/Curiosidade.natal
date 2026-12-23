@@ -28,3 +28,23 @@ Lista dos vídeos já feitos: [VIDEOS.md](VIDEOS.md).
 | 011 | [Número errado: Papai Noel no radar](roteiros/011-numero-errado-papai-noel-no-radar.md) | aprovado; [vídeo](videos/011-numero-errado-papai-noel-no-radar/011-numero-errado-papai-noel-no-radar.mp4) |
 | 012 | [A árvore que girava](roteiros/012-a-arvore-que-girava.md) | aprovado; [vídeo](videos/012-a-arvore-que-girava/012-a-arvore-que-girava.mp4) |
 | 013 | [A rena nasceu numa loja?](roteiros/013-a-rena-nasceu-numa-loja.md) | aprovado; [vídeo](videos/013-a-rena-nasceu-numa-loja/013-a-rena-nasceu-numa-loja.mp4) |
+| 014 | [Por que meia na lareira?](roteiros/014-por-que-meia-na-lareira.md) | aprovado; [vídeo](videos/014-por-que-meia-na-lareira/014-por-que-meia-na-lareira.mp4) |
+| 015 | [Bengala doce: inventada na igreja?](roteiros/015-bengala-doce-inventada-na-igreja.md) | aprovado; [vídeo](videos/015-bengala-doce-inventada-na-igreja/015-bengala-doce-inventada-na-igreja.mp4) |
+| 016 | [Uma guirlanda com mais de 20 velas?](roteiros/016-uma-guirlanda-com-mais-de-20-velas.md) | aprovado; [vídeo](videos/016-uma-guirlanda-com-mais-de-20-velas/016-uma-guirlanda-com-mais-de-20-velas.mp4) |
+| 017 | [Beijo debaixo de uma planta parasita?](roteiros/017-beijo-debaixo-de-uma-planta-parasita.md) | aprovado; [vídeo](videos/017-beijo-debaixo-de-uma-planta-parasita/017-beijo-debaixo-de-uma-planta-parasita.mp4) |
+| 018 | [Eram 3 reis? A Bíblia não diz isso](roteiros/018-eram-3-reis-a-biblia-nao-diz-isso.md) | aprovado; [vídeo](videos/018-eram-3-reis-a-biblia-nao-diz-isso/018-eram-3-reis-a-biblia-nao-diz-isso.mp4) |
+| 019 | [A estrela de Belém: o que era?](roteiros/019-a-estrela-de-belem-o-que-era.md) | aprovado; [vídeo](videos/019-a-estrela-de-belem-o-que-era/019-a-estrela-de-belem-o-que-era.mp4) |
+| 020 | [Por que Missa do Galo?](roteiros/020-por-que-missa-do-galo.md) | aprovado; [vídeo](videos/020-por-que-missa-do-galo/020-por-que-missa-do-galo.mp4) |
+| 021 | [A velhinha que voa no Natal italiano](roteiros/021-a-velhinha-que-voa-no-natal-italiano.md) | aprovado; [vídeo](videos/021-a-velhinha-que-voa-no-natal-italiano/021-a-velhinha-que-voa-no-natal-italiano.mp4) |
+| 022 | [O panetone nasceu de um erro?](roteiros/022-o-panetone-nasceu-de-um-erro.md) | aprovado; [vídeo](videos/022-o-panetone-nasceu-de-um-erro/022-o-panetone-nasceu-de-um-erro.mp4) |
+| 023 | [Por que peru no Natal?](roteiros/023-por-que-peru-no-natal.md) | aprovado; [vídeo](videos/023-por-que-peru-no-natal/023-por-que-peru-no-natal.mp4) |
+| 024 | [Rabanada: comida de resguardo?](roteiros/024-rabanada-comida-de-resguardo.md) | aprovado; [vídeo](videos/024-rabanada-comida-de-resguardo/024-rabanada-comida-de-resguardo.mp4) |
+| 025 | [Biscoitos com a cara dos convidados?](roteiros/025-biscoitos-com-a-cara-dos-convidados.md) | aprovado; [vídeo](videos/025-biscoitos-com-a-cara-dos-convidados/025-biscoitos-com-a-cara-dos-convidados.mp4) |
+| 026 | [Para onde vai a carta ao Papai Noel?](roteiros/026-para-onde-vai-a-carta-ao-papai-noel.md) | aprovado; [vídeo](videos/026-para-onde-vai-a-carta-ao-papai-noel/026-para-onde-vai-a-carta-ao-papai-noel.mp4) |
+| 027 | [Quem inventou o amigo secreto?](roteiros/027-quem-inventou-o-amigo-secreto.md) | aprovado; [vídeo](videos/027-quem-inventou-o-amigo-secreto/027-quem-inventou-o-amigo-secreto.mp4) |
+| 028 | [Quem inventou a bola de Natal?](roteiros/028-quem-inventou-a-bola-de-natal.md) | aprovado; [vídeo](videos/028-quem-inventou-a-bola-de-natal/028-quem-inventou-a-bola-de-natal.mp4) |
+| 029 | [A flor do Natal não é flor?](roteiros/029-a-flor-do-natal-nao-e-flor.md) | aprovado; [vídeo](videos/029-a-flor-do-natal-nao-e-flor/029-a-flor-do-natal-nao-e-flor.mp4) |
+| 030 | [O livro que mudou o Natal?](roteiros/030-o-livro-que-mudou-o-natal.md) | aprovado; [vídeo](videos/030-o-livro-que-mudou-o-natal/030-o-livro-que-mudou-o-natal.mp4) |
+| 031 | [O balé de Natal que não fez sucesso?](roteiros/031-o-bale-de-natal-que-nao-fez-sucesso.md) | aprovado; [vídeo](videos/031-o-bale-de-natal-que-nao-fez-sucesso/031-o-bale-de-natal-que-nao-fez-sucesso.mp4) |
+| 032 | [O companheiro sombrio de São Nicolau](roteiros/032-o-companheiro-sombrio-de-sao-nicolau.md) | aprovado; [vídeo](videos/032-o-companheiro-sombrio-de-sao-nicolau/032-o-companheiro-sombrio-de-sao-nicolau.mp4) |
+| 033 | [O Natal mais longe da Terra](roteiros/033-o-natal-mais-longe-da-terra.md) | aprovado; [vídeo](videos/033-o-natal-mais-longe-da-terra/033-o-natal-mais-longe-da-terra.mp4) |
