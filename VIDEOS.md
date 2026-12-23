@@ -40,6 +40,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 032 | O companheiro sombrio de São Nicolau | Krampus | 53,8 s | 23/12/2026 | Não |
 | 033 | O Natal mais longe da Terra | Apollo 8 em órbita da Lua (1968) | 56,9 s | 23/12/2026 | Não |
 | 034 | Natal de chinelo na praia? | Natal no verão da Austrália | 55,9 s | Revisado (sem aprovação) | Não |
+| 038 | 24 portinhas até o Natal | O calendário do Advento | 57,7 s | — | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -463,3 +464,15 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Natal de chinelo, camarão no almoço e Papai Noel surfando 🏖️🎅 Você trocaria a ceia à noite por um Natal na praia? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #australia #natalpelomundo
+
+## 038 — 24 portinhas até o Natal
+- **Vídeo:** [videos/038-24-portinhas-ate-o-natal/038-24-portinhas-ate-o-natal.mp4](videos/038-24-portinhas-ate-o-natal/038-24-portinhas-ate-o-natal.mp4)
+- **Capa:** [videos/038-24-portinhas-ate-o-natal/038-24-portinhas-ate-o-natal-capa.jpg](videos/038-24-portinhas-ate-o-natal/038-24-portinhas-ate-o-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/038-24-portinhas-ate-o-natal.md](roteiros/038-24-portinhas-ate-o-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "O Tannenbaum" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Antes do chocolate, a contagem para o Natal era feita até com riscos de giz 🎄🗓️ O que você queria encontrar atrás da portinha de hoje? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #advento #historia
