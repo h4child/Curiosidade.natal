@@ -45,6 +45,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 038 | 24 portinhas até o Natal | O calendário do Advento | 57,7 s | — | Não |
 | 041 | O sino que toca 2 mil vezes no Natal? | O "Dobre do Diabo" de Dewsbury (sinos de Natal) | 51,6 s | Revisado (sem aprovação) | Não |
 | 042 | A música de Natal que vendeu 50 milhões? | A canção White Christmas | 60,6 s | Revisado (sem aprovação) | Não |
+| 043 | Este pão de Natal precisou do Papa? | O Stollen alemão e a Carta da Manteiga | 57,3 s | Revisado (sem aprovação) | Não |
 | 044 | Quem deu nome às renas? | Nomes das renas (poema de 1823) | 44,8 s | Revisado (sem aprovação) | Não |
 | 045 | A menina que perguntou pelo Papai Noel | "Sim, Virginia, existe um Papai Noel" (The Sun, 1897) | 53,2 s | Revisado (sem aprovação) | Não |
 | 046 | O X de Xmas apaga Cristo? | Origem da abreviação Xmas | 46,8 s | Revisado (sem aprovação) | Não |
@@ -531,6 +532,18 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Uma música sobre neve que virou a gravação mais vendida da história ❄️🎶 Que música te dá saudade no Natal? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #whitechristmas #musicadenatal
+
+## 043 — Este pão de Natal precisou do Papa?
+- **Vídeo:** [videos/043-este-pao-de-natal-precisou-do-papa/043-este-pao-de-natal-precisou-do-papa.mp4](videos/043-este-pao-de-natal-precisou-do-papa/043-este-pao-de-natal-precisou-do-papa.mp4)
+- **Capa:** [videos/043-este-pao-de-natal-precisou-do-papa/043-este-pao-de-natal-precisou-do-papa-capa.jpg](videos/043-este-pao-de-natal-precisou-do-papa/043-este-pao-de-natal-precisou-do-papa-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/043-este-pao-de-natal-precisou-do-papa.md](roteiros/043-este-pao-de-natal-precisou-do-papa.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "O Tannenbaum" (tradicional, domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Para colocar manteiga neste pão de Natal foi preciso pedir ao Papa 🍞🧈 Você provaria? Marque quem dividiria um stollen com você!
+> #natal #curiosidades #curiosidadesdenatal #stollen #alemanha
 
 ## 044 — Quem deu nome às renas?
 - **Vídeo:** [videos/044-quem-deu-nome-as-renas/044-quem-deu-nome-as-renas.mp4](videos/044-quem-deu-nome-as-renas/044-quem-deu-nome-as-renas.mp4)
