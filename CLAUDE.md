@@ -6,7 +6,7 @@ Reels/Shorts de curiosidades de Natal. Responder em português.
 - Todo vídeo segue o `ROTEIRO-MESTRE.md`: ler antes de começar e conferir o checklist (seção 12) antes de entregar.
 - O perfil do Instagram é `curiosidade.natal` (onde o roteiro-mestre diz "Curiosidade.min", vale este). Não publicar sem pedido.
 - Manter `VIDEOS.md` (lista e informações dos vídeos já feitos): atualizar a cada vídeo aprovado, substituído ou publicado, e consultar antes de escolher tema.
-- Não pedir aprovação dos vídeos (pedido de 23/12/2026): criar, analisar, melhorar se precisar e enviar na `main`. Sem aprovação, a coluna "Aprovado" do `VIDEOS.md` recebe "Revisado dd/mm (sem aprovação)", que fica fora da fila do Instagram.
+- Não pedir aprovação dos vídeos (pedido de 23/12/2026): criar, analisar, melhorar se precisar e enviar na `main`. Sem aprovação, a coluna "Aprovado" do `VIDEOS.md` recebe "Revisado (sem aprovação)", sem data, que fica fora da fila do Instagram.
 - Vence `CHANNEL.md`, a skill e as regras v2.1 em caso de conflito (ex.: exige chamada para participação no final e proíbe inventar diálogos).
 
 ## Começo de toda sessão de vídeo
