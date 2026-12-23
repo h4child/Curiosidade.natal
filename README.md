@@ -67,3 +67,6 @@ Lista dos vídeos já feitos: [VIDEOS.md](VIDEOS.md).
 | 057 | [Papai Noel mora no Polo Norte?](roteiros/057-papai-noel-mora-no-polo-norte.md) | revisado (sem aprovação); [vídeo](videos/057-papai-noel-mora-no-polo-norte/057-papai-noel-mora-no-polo-norte.mp4) |
 | 058 | [A chuva de prata já foi perigosa?](roteiros/058-a-chuva-de-prata-ja-foi-perigosa.md) | revisado (sem aprovação); [vídeo](videos/058-a-chuva-de-prata-ja-foi-perigosa/058-a-chuva-de-prata-ja-foi-perigosa.mp4) |
 | 059 | [Por que o Natal é vermelho e verde?](roteiros/059-por-que-o-natal-e-vermelho-e-verde.md) | revisado (sem aprovação); [vídeo](videos/059-por-que-o-natal-e-vermelho-e-verde/059-por-que-o-natal-e-vermelho-e-verde.mp4) |
+| 067 | [Newton nasceu no Natal?](roteiros/067-newton-nasceu-no-natal.md) | revisado (sem aprovação); [vídeo](videos/067-newton-nasceu-no-natal/067-newton-nasceu-no-natal.mp4) |
+| 068 | [O Natal que criou um imperador](roteiros/068-o-natal-que-criou-um-imperador.md) | revisado (sem aprovação); [vídeo](videos/068-o-natal-que-criou-um-imperador/068-o-natal-que-criou-um-imperador.mp4) |
+| 069 | [As estrelas de Natal gigantes das Filipinas](roteiros/069-as-estrelas-gigantes-das-filipinas.md) | revisado (sem aprovação); [vídeo](videos/069-as-estrelas-gigantes-das-filipinas/069-as-estrelas-gigantes-das-filipinas.mp4) |

@@ -68,6 +68,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 060 | Por que há Natal em 7 de janeiro? | O Natal em 7 de janeiro e o calendário juliano | 52,8 s | Revisado (sem aprovação) | Não |
 | 061 | O que quer dizer Noel? | Origem da palavra Noel (Papai Noel) | 41,8 s | Revisado (sem aprovação) | Não |
 | 062 | A Ilha Natal dos caranguejos | Christmas Island (1643) e a migração dos caranguejos vermelhos | 46,5 s | Revisado (sem aprovação) | Não |
+| 067 | Newton nasceu no Natal? | Isaac Newton nasceu em 25/12/1642 (calendário juliano) | 46,7 s | Revisado (sem aprovação) | Não |
+| 068 | O Natal que criou um imperador | Coroação de Carlos Magno no Natal do ano 800 | 42,2 s | Revisado (sem aprovação) | Não |
+| 069 | As estrelas de Natal gigantes das Filipinas | Lanternas gigantes de Natal de San Fernando (Filipinas) | 45,4 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -827,3 +830,40 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Todo ano Londres ganha uma árvore de Natal da Noruega 🌲🇳🇴 É um obrigado que dura desde 1947. A quem você agradeceria neste Natal?
 > #natal #curiosidades #curiosidadesdenatal #londres #noruega
+
+
+## 067 — Newton nasceu no Natal?
+- **Vídeo:** [videos/067-newton-nasceu-no-natal/067-newton-nasceu-no-natal.mp4](videos/067-newton-nasceu-no-natal/067-newton-nasceu-no-natal.mp4)
+- **Capa:** [videos/067-newton-nasceu-no-natal/067-newton-nasceu-no-natal-capa.jpg](videos/067-newton-nasceu-no-natal/067-newton-nasceu-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/067-newton-nasceu-no-natal.md](roteiros/067-newton-nasceu-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Joy to the World" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Isaac Newton nasceu em 25 de dezembro... mas em qual calendário? 🍎🎄 Conhece alguém que faz aniversário no Natal? Marca aqui!
+> #natal #curiosidades #curiosidadesdenatal #isaacnewton #historia
+
+## 068 — O Natal que criou um imperador
+- **Vídeo:** [videos/068-o-natal-que-criou-um-imperador/068-o-natal-que-criou-um-imperador.mp4](videos/068-o-natal-que-criou-um-imperador/068-o-natal-que-criou-um-imperador.mp4)
+- **Capa:** [videos/068-o-natal-que-criou-um-imperador/068-o-natal-que-criou-um-imperador-capa.jpg](videos/068-o-natal-que-criou-um-imperador/068-o-natal-que-criou-um-imperador-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/068-o-natal-que-criou-um-imperador.md](roteiros/068-o-natal-que-criou-um-imperador.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Adeste Fideles" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Natal do ano 800, um rei saiu da igreja como imperador 👑🎄 Você acha que ele já sabia? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #carlosmagno #historia
+
+## 069 — As estrelas de Natal gigantes das Filipinas
+- **Vídeo:** [videos/069-as-estrelas-gigantes-das-filipinas/069-as-estrelas-gigantes-das-filipinas.mp4](videos/069-as-estrelas-gigantes-das-filipinas/069-as-estrelas-gigantes-das-filipinas.mp4)
+- **Capa:** [videos/069-as-estrelas-gigantes-das-filipinas/069-as-estrelas-gigantes-das-filipinas-capa.jpg](videos/069-as-estrelas-gigantes-das-filipinas/069-as-estrelas-gigantes-das-filipinas-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/069-as-estrelas-gigantes-das-filipinas.md](roteiros/069-as-estrelas-gigantes-das-filipinas.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Estrelas de Natal da altura de um sobrado que "dançam" com a música ⭐🇵🇭 Você queria ver uma de perto? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #filipinas #natalnomundo
