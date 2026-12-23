@@ -62,6 +62,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 057 | Papai Noel mora no Polo Norte? | Origem da casa do Papai Noel no Polo Norte (Thomas Nast, 1866) | 51,5 s | Revisado (sem aprovação) | Não |
 | 058 | A chuva de prata já foi perigosa? | A chuva de prata da árvore: prata, chumbo e plástico | 50,0 s | Revisado (sem aprovação) | Não |
 | 059 | Por que o Natal é vermelho e verde? | Origem das cores vermelho e verde | 49,5 s | Revisado (sem aprovação) | Não |
+| 060 | Por que há Natal em 7 de janeiro? | O Natal em 7 de janeiro e o calendário juliano | 52,8 s | Revisado (sem aprovação) | Não |
+| 061 | O que quer dizer Noel? | Origem da palavra Noel (Papai Noel) | 41,8 s | Revisado (sem aprovação) | Não |
+| 062 | A Ilha Natal dos caranguejos | Christmas Island (1643) e a migração dos caranguejos vermelhos | 46,5 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -749,3 +752,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Vermelho e verde: azevinho, teatro medieval ou igrejas antigas? 🎄❤️ Qual é a cor do Natal na sua casa? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #coresdonatal #historia
+
+## 060 — Por que há Natal em 7 de janeiro?
+- **Vídeo:** [videos/060-por-que-ha-natal-em-7-de-janeiro/060-por-que-ha-natal-em-7-de-janeiro.mp4](videos/060-por-que-ha-natal-em-7-de-janeiro/060-por-que-ha-natal-em-7-de-janeiro.mp4)
+- **Capa:** [videos/060-por-que-ha-natal-em-7-de-janeiro/060-por-que-ha-natal-em-7-de-janeiro-capa.jpg](videos/060-por-que-ha-natal-em-7-de-janeiro/060-por-que-ha-natal-em-7-de-janeiro-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/060-por-que-ha-natal-em-7-de-janeiro.md](roteiros/060-por-que-ha-natal-em-7-de-janeiro.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Shchedryk" (M. Leontovych, 1916; domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Para milhões de pessoas, o Natal é em 7 de janeiro 🗓️🎄 A explicação está no calendário. Você gostaria de ter dois Natais? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #calendario #historia
+
+## 061 — O que quer dizer Noel?
+- **Vídeo:** [videos/061-o-que-quer-dizer-noel/061-o-que-quer-dizer-noel.mp4](videos/061-o-que-quer-dizer-noel/061-o-que-quer-dizer-noel.mp4)
+- **Capa:** [videos/061-o-que-quer-dizer-noel/061-o-que-quer-dizer-noel-capa.jpg](videos/061-o-que-quer-dizer-noel/061-o-que-quer-dizer-noel-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/061-o-que-quer-dizer-noel.md](roteiros/061-o-que-quer-dizer-noel.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Il est né le divin enfant" (tradicional francesa, domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Noel não é sobrenome 🎅 É a palavra francesa para Natal! E na sua casa, como chamam o bom velhinho? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #papainoel #palavras
+
+## 062 — A Ilha Natal dos caranguejos
+- **Vídeo:** [videos/062-a-ilha-natal-dos-caranguejos/062-a-ilha-natal-dos-caranguejos.mp4](videos/062-a-ilha-natal-dos-caranguejos/062-a-ilha-natal-dos-caranguejos.mp4)
+- **Capa:** [videos/062-a-ilha-natal-dos-caranguejos/062-a-ilha-natal-dos-caranguejos-capa.jpg](videos/062-a-ilha-natal-dos-caranguejos/062-a-ilha-natal-dos-caranguejos-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/062-a-ilha-natal-dos-caranguejos.md](roteiros/062-a-ilha-natal-dos-caranguejos.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "I Saw Three Ships" (tradicional inglesa, domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Existe uma ilha chamada Natal onde milhões de caranguejos vermelhos tomam as ruas 🦀🎄 Você teria coragem de andar no meio deles? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #christmasisland #natureza
