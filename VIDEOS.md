@@ -80,6 +80,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 074 | Um peixe vivo na banheira no Natal? | A carpa de Natal da República Tcheca | 48,7 s | Revisado (sem aprovação) | Não |
 | 079 | Uma moeda escondida no pudim de Natal? | O Christmas pudding inglês, o Stir-up Sunday e a moeda de prata | 44,9 s | Revisado (sem aprovação) | Não |
 | 080 | O Natal com 13 sobremesas? | As treze sobremesas de Natal da Provença | 43,9 s | Revisado (sem aprovação) | Não |
+| 081 | Por que bacalhau no Natal? | O bacalhau na ceia e o jejum da véspera | 43,4 s | Revisado (sem aprovação) | Não |
+| 082 | Por que o tender se chama tender? | Origem do nome do tender (Wilson Tender-Made) | 50,1 s | Revisado (sem aprovação) | Não |
+| 083 | Torta de Natal com carne de verdade? | A mince pie inglesa, que levava carne | 47,2 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -984,3 +987,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Na Provença, a ceia de Natal termina com TREZE sobremesas 🍇🌰 Qual doce não pode faltar no seu Natal? Comenta, curte e segue o canal!
 > #natal #curiosidades #curiosidadesdenatal #provenca #ceiadenatal
+
+## 081 — Por que bacalhau no Natal?
+- **Vídeo:** [videos/081-por-que-bacalhau-no-natal/081-por-que-bacalhau-no-natal.mp4](videos/081-por-que-bacalhau-no-natal/081-por-que-bacalhau-no-natal.mp4)
+- **Capa:** [videos/081-por-que-bacalhau-no-natal/081-por-que-bacalhau-no-natal-capa.jpg](videos/081-por-que-bacalhau-no-natal/081-por-que-bacalhau-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/081-por-que-bacalhau-no-natal.md](roteiros/081-por-que-bacalhau-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música de domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Antes de virar estrela da ceia, o bacalhau resolvia uma regra: nada de carne na véspera 🐟🎄 Na sua ceia tem bacalhau? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #bacalhau #ceiadenatal
+
+## 082 — Por que o tender se chama tender?
+- **Vídeo:** [videos/082-por-que-o-tender-se-chama-tender/082-por-que-o-tender-se-chama-tender.mp4](videos/082-por-que-o-tender-se-chama-tender/082-por-que-o-tender-se-chama-tender.mp4)
+- **Capa:** [videos/082-por-que-o-tender-se-chama-tender/082-por-que-o-tender-se-chama-tender-capa.jpg](videos/082-por-que-o-tender-se-chama-tender/082-por-que-o-tender-se-chama-tender-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/082-por-que-o-tender-se-chama-tender.md](roteiros/082-por-que-o-tender-se-chama-tender.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música de domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O nome do tender veio da embalagem 🍖🎄 Tender com abacaxi: você aprova? Comenta aqui, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #tender #ceiadenatal
+
+## 083 — Torta de Natal com carne de verdade?
+- **Vídeo:** [videos/083-torta-de-natal-com-carne/083-torta-de-natal-com-carne.mp4](videos/083-torta-de-natal-com-carne/083-torta-de-natal-com-carne.mp4)
+- **Capa:** [videos/083-torta-de-natal-com-carne/083-torta-de-natal-com-carne-capa.jpg](videos/083-torta-de-natal-com-carne/083-torta-de-natal-com-carne-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/083-torta-de-natal-com-carne.md](roteiros/083-torta-de-natal-com-carne.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música de domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Essa tortinha doce de Natal já levou carne de verdade 🥧🎄 Você provaria? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #mincepie #inglaterra
