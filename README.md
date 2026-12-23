@@ -70,3 +70,6 @@ Lista dos vídeos já feitos: [VIDEOS.md](VIDEOS.md).
 | 067 | [Newton nasceu no Natal?](roteiros/067-newton-nasceu-no-natal.md) | revisado (sem aprovação); [vídeo](videos/067-newton-nasceu-no-natal/067-newton-nasceu-no-natal.mp4) |
 | 068 | [O Natal que criou um imperador](roteiros/068-o-natal-que-criou-um-imperador.md) | revisado (sem aprovação); [vídeo](videos/068-o-natal-que-criou-um-imperador/068-o-natal-que-criou-um-imperador.mp4) |
 | 069 | [As estrelas de Natal gigantes das Filipinas](roteiros/069-as-estrelas-gigantes-das-filipinas.md) | revisado (sem aprovação); [vídeo](videos/069-as-estrelas-gigantes-das-filipinas/069-as-estrelas-gigantes-das-filipinas.mp4) |
+| 063 | [Um picles escondido na árvore?](roteiros/063-um-picles-escondido-na-arvore.md) | revisado (sem aprovação); [vídeo](videos/063-um-picles-escondido-na-arvore/063-um-picles-escondido-na-arvore.mp4) |
+| 064 | [Aranha na árvore de Natal dá sorte?](roteiros/064-aranha-na-arvore-de-natal-da-sorte.md) | revisado (sem aprovação); [vídeo](videos/064-aranha-na-arvore-de-natal-da-sorte/064-aranha-na-arvore-de-natal-da-sorte.mp4) |
+| 065 | [Missa de Natal de patins?](roteiros/065-missa-de-natal-de-patins.md) | revisado (sem aprovação); [vídeo](videos/065-missa-de-natal-de-patins/065-missa-de-natal-de-patins.mp4) |

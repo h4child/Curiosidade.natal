@@ -71,6 +71,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 067 | Newton nasceu no Natal? | Isaac Newton nasceu em 25/12/1642 (calendário juliano) | 46,7 s | Revisado (sem aprovação) | Não |
 | 068 | O Natal que criou um imperador | Coroação de Carlos Magno no Natal do ano 800 | 42,2 s | Revisado (sem aprovação) | Não |
 | 069 | As estrelas de Natal gigantes das Filipinas | Lanternas gigantes de Natal de San Fernando (Filipinas) | 45,4 s | Revisado (sem aprovação) | Não |
+| 063 | Um picles escondido na árvore? | O enfeite de picles (Christmas pickle) | 48,8 s | Revisado (sem aprovação) | Não |
+| 064 | Aranha na árvore de Natal dá sorte? | Teias de aranha na árvore (Ucrânia) e o pavuk de palha | 44,1 s | Revisado (sem aprovação) | Não |
+| 065 | Missa de Natal de patins? | Patinatas e missas de aguinaldo (Caracas, Venezuela) | 44,0 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -867,3 +870,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Estrelas de Natal da altura de um sobrado que "dançam" com a música ⭐🇵🇭 Você queria ver uma de perto? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #filipinas #natalnomundo
+
+## 063 — Um picles escondido na árvore?
+- **Vídeo:** [videos/063-um-picles-escondido-na-arvore/063-um-picles-escondido-na-arvore.mp4](videos/063-um-picles-escondido-na-arvore/063-um-picles-escondido-na-arvore.mp4)
+- **Capa:** [videos/063-um-picles-escondido-na-arvore/063-um-picles-escondido-na-arvore-capa.jpg](videos/063-um-picles-escondido-na-arvore/063-um-picles-escondido-na-arvore-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/063-um-picles-escondido-na-arvore.md](roteiros/063-um-picles-escondido-na-arvore.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Deck the Halls" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Um picles de vidro escondido na árvore de Natal? 🥒🎄 Você esconderia um na sua? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #arvoredenatal #tradicoes
+
+## 064 — Aranha na árvore de Natal dá sorte?
+- **Vídeo:** [videos/064-aranha-na-arvore-de-natal-da-sorte/064-aranha-na-arvore-de-natal-da-sorte.mp4](videos/064-aranha-na-arvore-de-natal-da-sorte/064-aranha-na-arvore-de-natal-da-sorte.mp4)
+- **Capa:** [videos/064-aranha-na-arvore-de-natal-da-sorte/064-aranha-na-arvore-de-natal-da-sorte-capa.jpg](videos/064-aranha-na-arvore-de-natal-da-sorte/064-aranha-na-arvore-de-natal-da-sorte-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/064-aranha-na-arvore-de-natal-da-sorte.md](roteiros/064-aranha-na-arvore-de-natal-da-sorte.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Carol of the Bells (Shchedryk)" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Ucrânia, teia de aranha na árvore de Natal pode ser sinal de sorte 🕷️🎄 Você deixaria uma na sua? Conta aqui!
+> #natal #curiosidades #curiosidadesdenatal #ucrania #lendas
+
+## 065 — Missa de Natal de patins?
+- **Vídeo:** [videos/065-missa-de-natal-de-patins/065-missa-de-natal-de-patins.mp4](videos/065-missa-de-natal-de-patins/065-missa-de-natal-de-patins.mp4)
+- **Capa:** [videos/065-missa-de-natal-de-patins/065-missa-de-natal-de-patins-capa.jpg](videos/065-missa-de-natal-de-patins/065-missa-de-natal-de-patins-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/065-missa-de-natal-de-patins.md](roteiros/065-missa-de-natal-de-patins.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Venezuela, teve gente indo para a missa de Natal de patins ⛸️🎄 Você iria? Marca quem toparia!
+> #natal #curiosidades #curiosidadesdenatal #venezuela #tradicoes
