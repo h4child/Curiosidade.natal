@@ -53,6 +53,7 @@ Lista dos vídeos já feitos: [VIDEOS.md](VIDEOS.md).
 | 036 | [A cabra que tentam queimar](roteiros/036-a-cabra-que-tentam-queimar.md) | revisado (sem aprovação); [vídeo](videos/036-a-cabra-que-tentam-queimar/036-a-cabra-que-tentam-queimar.mp4) |
 | 038 | [24 portinhas até o Natal](roteiros/038-24-portinhas-ate-o-natal.md) | revisado (sem aprovação); [vídeo](videos/038-24-portinhas-ate-o-natal/038-24-portinhas-ate-o-natal.mp4) |
 | 039 | [Por que damos presentes?](roteiros/039-por-que-damos-presentes.md) | revisado (sem aprovação); [vídeo](videos/039-por-que-damos-presentes/039-por-que-damos-presentes.mp4) |
+| 040 | [Um tronco que vira bolo?](roteiros/040-um-tronco-que-vira-bolo.md) | revisado (sem aprovação); [vídeo](videos/040-um-tronco-que-vira-bolo/040-um-tronco-que-vira-bolo.mp4) |
 | 041 | [O sino que toca 2 mil vezes no Natal?](roteiros/041-o-sino-que-toca-2-mil-vezes-no-natal.md) | revisado (sem aprovação); [vídeo](videos/041-o-sino-que-toca-2-mil-vezes-no-natal/041-o-sino-que-toca-2-mil-vezes-no-natal.mp4) |
 | 042 | [A música de Natal que vendeu 50 milhões?](roteiros/042-a-musica-de-natal-que-vendeu-50-milhoes.md) | revisado (sem aprovação); [vídeo](videos/042-a-musica-de-natal-que-vendeu-50-milhoes/042-a-musica-de-natal-que-vendeu-50-milhoes.mp4) |
 | 043 | [Este pão de Natal precisou do Papa?](roteiros/043-este-pao-de-natal-precisou-do-papa.md) | revisado (sem aprovação); [vídeo](videos/043-este-pao-de-natal-precisou-do-papa/043-este-pao-de-natal-precisou-do-papa.mp4) |
