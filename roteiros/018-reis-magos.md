@@ -30,5 +30,5 @@ Os três Reis Magos eram três mesmo? E eram reis? 👑⭐ No seu presépio eles
 
 ## Fontes
 - Evangelho de Mateus, capítulo 2
-- https://en.wikipedia.org/wiki/Biblical_Magi
+- https://en.wikipedia.org/wiki/Three_Magi
 - https://www.nationalgeographic.com/history/article/who-were-the-magi-three-kings-wise-men-star-of-bethlehem-jesus-christmas-story-gospel-of-matthew

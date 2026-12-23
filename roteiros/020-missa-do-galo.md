@@ -30,5 +30,5 @@ Por que Missa do GALO? 🐓⛪ Na sua família alguém vai? Marque essa pessoa e
 
 ## Fontes
 - https://en.wikipedia.org/wiki/Midnight_Mass
-- https://aleteia.org/2017/12/24/how-a-roman-woman-who-had-visited-jerusalem-influenced-the-way-we-celebrate-christmas/
+- https://aleteia.org/2025/10/03/leo-xiv-to-celebrate-2-christmas-masses-this-year/
 - https://www.timeout.pt/lisboa/pt/blog/porque-e-que-a-missa-e-do-galo-120116
