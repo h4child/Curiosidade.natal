@@ -52,6 +52,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 044 | Quem deu nome às renas? | Nomes das renas (poema de 1823) | 44,8 s | Revisado (sem aprovação) | Não |
 | 045 | A menina que perguntou pelo Papai Noel | "Sim, Virginia, existe um Papai Noel" (The Sun, 1897) | 53,2 s | Revisado (sem aprovação) | Não |
 | 046 | O X de Xmas apaga Cristo? | Origem da abreviação Xmas | 46,8 s | Revisado (sem aprovação) | Não |
+| 054 | O Aleluia do Natal é de Páscoa? | O "Aleluia" de Händel (estreia em Dublin, 1742) | 51,7 s | Revisado (sem aprovação) | Não |
+| 055 | Um presépio feito de rabanete? | Noite dos Rabanetes (Oaxaca, México, 23/12) | 48,7 s | Revisado (sem aprovação) | Não |
+| 056 | Boxing Day: o dia das caixas? | Boxing Day, o 26 de dezembro | 51,8 s | Revisado (sem aprovação) | Não |
 | 057 | Papai Noel mora no Polo Norte? | Origem da casa do Papai Noel no Polo Norte (Thomas Nast, 1866) | 51,5 s | Revisado (sem aprovação) | Não |
 | 058 | A chuva de prata já foi perigosa? | A chuva de prata da árvore: prata, chumbo e plástico | 50,0 s | Revisado (sem aprovação) | Não |
 | 059 | Por que o Natal é vermelho e verde? | Origem das cores vermelho e verde | 49,5 s | Revisado (sem aprovação) | Não |
@@ -622,6 +625,42 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > O X de Xmas vem do grego, e é a primeira letra da palavra Cristo ✖️🎄 Você já sabia? Manda pra quem escreve Xmas!
 > #natal #curiosidades #curiosidadesdenatal #xmas #historia
+
+## 054 — O Aleluia do Natal é de Páscoa?
+- **Vídeo:** [videos/054-o-aleluia-do-natal-e-de-pascoa/054-o-aleluia-do-natal-e-de-pascoa.mp4](videos/054-o-aleluia-do-natal-e-de-pascoa/054-o-aleluia-do-natal-e-de-pascoa.mp4)
+- **Capa:** [videos/054-o-aleluia-do-natal-e-de-pascoa/054-o-aleluia-do-natal-e-de-pascoa-capa.jpg](videos/054-o-aleluia-do-natal-e-de-pascoa/054-o-aleluia-do-natal-e-de-pascoa-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/054-o-aleluia-do-natal-e-de-pascoa.md](roteiros/054-o-aleluia-do-natal-e-de-pascoa.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Hallelujah", de Händel (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O Aleluia que toca no Natal estreou na época da Páscoa 🎶🎄 Você já ouviu ao vivo? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #handel #aleluia
+
+## 055 — Um presépio feito de rabanete?
+- **Vídeo:** [videos/055-um-presepio-de-rabanete/055-um-presepio-de-rabanete.mp4](videos/055-um-presepio-de-rabanete/055-um-presepio-de-rabanete.mp4)
+- **Capa:** [videos/055-um-presepio-de-rabanete/055-um-presepio-de-rabanete-capa.jpg](videos/055-um-presepio-de-rabanete/055-um-presepio-de-rabanete-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/055-um-presepio-de-rabanete.md](roteiros/055-um-presepio-de-rabanete.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Em Oaxaca, o Natal tem presépio de rabanete 🌱🎄 O que você esculpiria? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #oaxaca #mexico
+
+## 056 — Boxing Day: o dia das caixas?
+- **Vídeo:** [videos/056-boxing-day-o-dia-das-caixas/056-boxing-day-o-dia-das-caixas.mp4](videos/056-boxing-day-o-dia-das-caixas/056-boxing-day-o-dia-das-caixas.mp4)
+- **Capa:** [videos/056-boxing-day-o-dia-das-caixas/056-boxing-day-o-dia-das-caixas-capa.jpg](videos/056-boxing-day-o-dia-das-caixas/056-boxing-day-o-dia-das-caixas-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/056-boxing-day-o-dia-das-caixas.md](roteiros/056-boxing-day-o-dia-das-caixas.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Good King Wenceslas" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Boxing Day não tem nada a ver com boxe 🥊🎁 Para quem iria a sua caixinha de Natal? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #boxingday #historia
 
 ## 057 — Papai Noel mora no Polo Norte?
 - **Vídeo:** [videos/057-papai-noel-mora-no-polo-norte/057-papai-noel-mora-no-polo-norte.mp4](videos/057-papai-noel-mora-no-polo-norte/057-papai-noel-mora-no-polo-norte.mp4)
