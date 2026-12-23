@@ -51,6 +51,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 044 | Quem deu nome às renas? | Nomes das renas (poema de 1823) | 44,8 s | Revisado (sem aprovação) | Não |
 | 045 | A menina que perguntou pelo Papai Noel | "Sim, Virginia, existe um Papai Noel" (The Sun, 1897) | 53,2 s | Revisado (sem aprovação) | Não |
 | 046 | O X de Xmas apaga Cristo? | Origem da abreviação Xmas | 46,8 s | Revisado (sem aprovação) | Não |
+| 057 | Papai Noel mora no Polo Norte? | Origem da casa do Papai Noel no Polo Norte (Thomas Nast, 1866) | 51,5 s | Revisado (sem aprovação) | Não |
+| 058 | A chuva de prata já foi perigosa? | A chuva de prata da árvore: prata, chumbo e plástico | 50,0 s | Revisado (sem aprovação) | Não |
+| 059 | Por que o Natal é vermelho e verde? | Origem das cores vermelho e verde | 49,5 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -606,3 +609,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > O X de Xmas vem do grego, e é a primeira letra da palavra Cristo ✖️🎄 Você já sabia? Manda pra quem escreve Xmas!
 > #natal #curiosidades #curiosidadesdenatal #xmas #historia
+
+## 057 — Papai Noel mora no Polo Norte?
+- **Vídeo:** [videos/057-papai-noel-mora-no-polo-norte/057-papai-noel-mora-no-polo-norte.mp4](videos/057-papai-noel-mora-no-polo-norte/057-papai-noel-mora-no-polo-norte.mp4)
+- **Capa:** [videos/057-papai-noel-mora-no-polo-norte/057-papai-noel-mora-no-polo-norte-capa.jpg](videos/057-papai-noel-mora-no-polo-norte/057-papai-noel-mora-no-polo-norte-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/057-papai-noel-mora-no-polo-norte.md](roteiros/057-papai-noel-mora-no-polo-norte.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O Papai Noel nem sempre teve endereço 🎅❄️ Um desenho de 1866 ajudou a colocá-lo no Polo Norte. E para você, onde ele mora? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #papainoel #polonorte
+
+## 058 — A chuva de prata já foi perigosa?
+- **Vídeo:** [videos/058-a-chuva-de-prata-ja-foi-perigosa/058-a-chuva-de-prata-ja-foi-perigosa.mp4](videos/058-a-chuva-de-prata-ja-foi-perigosa/058-a-chuva-de-prata-ja-foi-perigosa.mp4)
+- **Capa:** [videos/058-a-chuva-de-prata-ja-foi-perigosa/058-a-chuva-de-prata-ja-foi-perigosa-capa.jpg](videos/058-a-chuva-de-prata-ja-foi-perigosa/058-a-chuva-de-prata-ja-foi-perigosa-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/058-a-chuva-de-prata-ja-foi-perigosa.md](roteiros/058-a-chuva-de-prata-ja-foi-perigosa.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "O Tannenbaum" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Aqueles fios brilhantes já foram de prata de verdade, e depois de chumbo ✨🎄 Na sua árvore tem chuva de prata? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #arvoredenatal #historia
+
+## 059 — Por que o Natal é vermelho e verde?
+- **Vídeo:** [videos/059-por-que-o-natal-e-vermelho-e-verde/059-por-que-o-natal-e-vermelho-e-verde.mp4](videos/059-por-que-o-natal-e-vermelho-e-verde/059-por-que-o-natal-e-vermelho-e-verde.mp4)
+- **Capa:** [videos/059-por-que-o-natal-e-vermelho-e-verde/059-por-que-o-natal-e-vermelho-e-verde-capa.jpg](videos/059-por-que-o-natal-e-vermelho-e-verde/059-por-que-o-natal-e-vermelho-e-verde-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/059-por-que-o-natal-e-vermelho-e-verde.md](roteiros/059-por-que-o-natal-e-vermelho-e-verde.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Deck the Halls" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Vermelho e verde: azevinho, teatro medieval ou igrejas antigas? 🎄❤️ Qual é a cor do Natal na sua casa? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #coresdonatal #historia

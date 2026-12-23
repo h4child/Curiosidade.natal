@@ -15,12 +15,12 @@ Lista dos vídeos já feitos: [VIDEOS.md](VIDEOS.md).
 ## Roteiros
 | Nº | Tema | Situação |
 |----|------|----------|
-| 001 | [O "OVNI" de Natal dos astronautas](roteiros/001-o-ovni-de-natal-dos-astronautas.md) | aprovado; [vídeo](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4) |
-| 002 | [O 1º cartão de Natal deu o que falar](roteiros/002-o-primeiro-cartao-de-natal-deu-o-que-falar.md) | aprovado; [vídeo](videos/002-o-primeiro-cartao-de-natal-deu-o-que-falar/002-o-primeiro-cartao-de-natal-deu-o-que-falar.mp4) |
-| 003 | [A guerra parou no Natal](roteiros/003-a-guerra-parou-no-natal.md) | aprovado; [vídeo](videos/003-a-guerra-parou-no-natal/003-a-guerra-parou-no-natal.mp4) |
-| 004 | [A roupa vermelha não é da Coca-Cola](roteiros/004-a-roupa-vermelha-nao-e-da-coca-cola.md) | aprovado; [vídeo](videos/004-a-roupa-vermelha-nao-e-da-coca-cola/004-a-roupa-vermelha-nao-e-da-coca-cola.mp4) |
-| 005 | [Por que 25 de dezembro?](roteiros/005-por-que-25-de-dezembro.md) | aprovado; [vídeo](videos/005-por-que-25-de-dezembro/005-por-que-25-de-dezembro.mp4) |
-| 006 | [A árvore de Natal tinha maçãs?](roteiros/006-a-arvore-de-natal-tinha-macas.md) | aprovado; [vídeo](videos/006-a-arvore-de-natal-tinha-macas/006-a-arvore-de-natal-tinha-macas.mp4) |
+| 001 | [O "OVNI" de Natal dos astronautas](roteiros/001-o-ovni-de-natal-dos-astronautas.md) | publicado no Instagram; [vídeo](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4) |
+| 002 | [O 1º cartão de Natal deu o que falar](roteiros/002-o-primeiro-cartao-de-natal-deu-o-que-falar.md) | publicado no Instagram; [vídeo](videos/002-o-primeiro-cartao-de-natal-deu-o-que-falar/002-o-primeiro-cartao-de-natal-deu-o-que-falar.mp4) |
+| 003 | [A guerra parou no Natal](roteiros/003-a-guerra-parou-no-natal.md) | publicado no Instagram; [vídeo](videos/003-a-guerra-parou-no-natal/003-a-guerra-parou-no-natal.mp4) |
+| 004 | [A roupa vermelha não é da Coca-Cola](roteiros/004-a-roupa-vermelha-nao-e-da-coca-cola.md) | publicado no Instagram; [vídeo](videos/004-a-roupa-vermelha-nao-e-da-coca-cola/004-a-roupa-vermelha-nao-e-da-coca-cola.mp4) |
+| 005 | [Por que 25 de dezembro?](roteiros/005-por-que-25-de-dezembro.md) | publicado no Instagram; [vídeo](videos/005-por-que-25-de-dezembro/005-por-que-25-de-dezembro.mp4) |
+| 006 | [A árvore de Natal tinha maçãs?](roteiros/006-a-arvore-de-natal-tinha-macas.md) | publicado no Instagram; [vídeo](videos/006-a-arvore-de-natal-tinha-macas/006-a-arvore-de-natal-tinha-macas.mp4) |
 | 007 | [O bispo que virou Papai Noel](roteiros/007-o-bispo-que-virou-papai-noel.md) | aprovado; [vídeo](videos/007-o-bispo-que-virou-papai-noel/007-o-bispo-que-virou-papai-noel.mp4) |
 | 008 | [O 1º presépio não tinha estátuas](roteiros/008-o-primeiro-presepio-nao-tinha-estatuas.md) | aprovado; [vídeo](videos/008-o-primeiro-presepio-nao-tinha-estatuas/008-o-primeiro-presepio-nao-tinha-estatuas.mp4) |
 | 009 | [O Natal proibido](roteiros/009-o-natal-proibido.md) | aprovado; [vídeo](videos/009-o-natal-proibido/009-o-natal-proibido.mp4) |
@@ -48,3 +48,17 @@ Lista dos vídeos já feitos: [VIDEOS.md](VIDEOS.md).
 | 031 | [O balé de Natal que não fez sucesso?](roteiros/031-o-bale-de-natal-que-nao-fez-sucesso.md) | aprovado; [vídeo](videos/031-o-bale-de-natal-que-nao-fez-sucesso/031-o-bale-de-natal-que-nao-fez-sucesso.mp4) |
 | 032 | [O companheiro sombrio de São Nicolau](roteiros/032-o-companheiro-sombrio-de-sao-nicolau.md) | aprovado; [vídeo](videos/032-o-companheiro-sombrio-de-sao-nicolau/032-o-companheiro-sombrio-de-sao-nicolau.mp4) |
 | 033 | [O Natal mais longe da Terra](roteiros/033-o-natal-mais-longe-da-terra.md) | aprovado; [vídeo](videos/033-o-natal-mais-longe-da-terra/033-o-natal-mais-longe-da-terra.mp4) |
+| 034 | [Natal de chinelo na praia?](roteiros/034-natal-de-chinelo-na-praia.md) | revisado (sem aprovação); [vídeo](videos/034-natal-de-chinelo-na-praia/034-natal-de-chinelo-na-praia.mp4) |
+| 035 | [Frango frito na ceia de Natal?](roteiros/035-frango-frito-na-ceia-de-natal.md) | revisado (sem aprovação); [vídeo](videos/035-frango-frito-na-ceia-de-natal/035-frango-frito-na-ceia-de-natal.mp4) |
+| 036 | [A cabra que tentam queimar](roteiros/036-a-cabra-que-tentam-queimar.md) | revisado (sem aprovação); [vídeo](videos/036-a-cabra-que-tentam-queimar/036-a-cabra-que-tentam-queimar.mp4) |
+| 038 | [24 portinhas até o Natal](roteiros/038-24-portinhas-ate-o-natal.md) | revisado (sem aprovação); [vídeo](videos/038-24-portinhas-ate-o-natal/038-24-portinhas-ate-o-natal.mp4) |
+| 039 | [Por que damos presentes?](roteiros/039-por-que-damos-presentes.md) | revisado (sem aprovação); [vídeo](videos/039-por-que-damos-presentes/039-por-que-damos-presentes.mp4) |
+| 041 | [O sino que toca 2 mil vezes no Natal?](roteiros/041-o-sino-que-toca-2-mil-vezes-no-natal.md) | revisado (sem aprovação); [vídeo](videos/041-o-sino-que-toca-2-mil-vezes-no-natal/041-o-sino-que-toca-2-mil-vezes-no-natal.mp4) |
+| 042 | [A música de Natal que vendeu 50 milhões?](roteiros/042-a-musica-de-natal-que-vendeu-50-milhoes.md) | revisado (sem aprovação); [vídeo](videos/042-a-musica-de-natal-que-vendeu-50-milhoes/042-a-musica-de-natal-que-vendeu-50-milhoes.mp4) |
+| 043 | [Este pão de Natal precisou do Papa?](roteiros/043-este-pao-de-natal-precisou-do-papa.md) | revisado (sem aprovação); [vídeo](videos/043-este-pao-de-natal-precisou-do-papa/043-este-pao-de-natal-precisou-do-papa.mp4) |
+| 044 | [Quem deu nome às renas?](roteiros/044-quem-deu-nome-as-renas.md) | revisado (sem aprovação); [vídeo](videos/044-quem-deu-nome-as-renas/044-quem-deu-nome-as-renas.mp4) |
+| 045 | [A menina que perguntou pelo Papai Noel](roteiros/045-a-menina-que-perguntou-pelo-papai-noel.md) | revisado (sem aprovação); [vídeo](videos/045-a-menina-que-perguntou-pelo-papai-noel/045-a-menina-que-perguntou-pelo-papai-noel.mp4) |
+| 046 | [O X de Xmas apaga Cristo?](roteiros/046-o-x-de-xmas-apaga-cristo.md) | revisado (sem aprovação); [vídeo](videos/046-o-x-de-xmas-apaga-cristo/046-o-x-de-xmas-apaga-cristo.mp4) |
+| 057 | [Papai Noel mora no Polo Norte?](roteiros/057-papai-noel-mora-no-polo-norte.md) | revisado (sem aprovação); [vídeo](videos/057-papai-noel-mora-no-polo-norte/057-papai-noel-mora-no-polo-norte.mp4) |
+| 058 | [A chuva de prata já foi perigosa?](roteiros/058-a-chuva-de-prata-ja-foi-perigosa.md) | revisado (sem aprovação); [vídeo](videos/058-a-chuva-de-prata-ja-foi-perigosa/058-a-chuva-de-prata-ja-foi-perigosa.mp4) |
+| 059 | [Por que o Natal é vermelho e verde?](roteiros/059-por-que-o-natal-e-vermelho-e-verde.md) | revisado (sem aprovação); [vídeo](videos/059-por-que-o-natal-e-vermelho-e-verde/059-por-que-o-natal-e-vermelho-e-verde.mp4) |
