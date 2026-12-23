@@ -1,6 +1,6 @@
 # 007 — O bispo que virou Papai Noel
 
-Versão do roteiro-mestre, aguardando aprovação. Duração 54,2 s. Narração: `pf_dora` (Kokoro). Visual 3D no estilo StickViral.
+Versão do roteiro-mestre. Duração 54,2 s. Narração: `pf_dora` (Kokoro). Visual 3D no estilo StickViral.
 Capa: quadro 0 (título central "O BISPO / QUE VIROU / PAPAI NOEL", bispo e Papai Noel lado a lado na neve).
 
 ## Narração e cenas
