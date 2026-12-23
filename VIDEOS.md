@@ -40,6 +40,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 032 | O companheiro sombrio de São Nicolau | Krampus | 53,8 s | 23/12/2026 | Não |
 | 033 | O Natal mais longe da Terra | Apollo 8 em órbita da Lua (1968) | 56,9 s | 23/12/2026 | Não |
 | 034 | Natal de chinelo na praia? | Natal no verão da Austrália | 55,9 s | Revisado (sem aprovação) | Não |
+| 035 | Frango frito na ceia de Natal? | Natal no Japão e o frango frito (KFC, 1974) | 53,4 s | Revisado (sem aprovação) | Não |
 | 038 | 24 portinhas até o Natal | O calendário do Advento | 57,7 s | — | Não |
 | 041 | O sino que toca 2 mil vezes no Natal? | O "Dobre do Diabo" de Dewsbury (sinos de Natal) | 51,6 s | Revisado (sem aprovação) | Não |
 | 044 | Quem deu nome às renas? | Nomes das renas (poema de 1823) | 44,8 s | Revisado (sem aprovação) | Não |
@@ -468,6 +469,18 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Natal de chinelo, camarão no almoço e Papai Noel surfando 🏖️🎅 Você trocaria a ceia à noite por um Natal na praia? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #australia #natalpelomundo
+
+## 035 — Frango frito na ceia de Natal?
+- **Vídeo:** [videos/035-frango-frito-na-ceia-de-natal/035-frango-frito-na-ceia-de-natal.mp4](videos/035-frango-frito-na-ceia-de-natal/035-frango-frito-na-ceia-de-natal.mp4)
+- **Capa:** [videos/035-frango-frito-na-ceia-de-natal/035-frango-frito-na-ceia-de-natal-capa.jpg](videos/035-frango-frito-na-ceia-de-natal/035-frango-frito-na-ceia-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/035-frango-frito-na-ceia-de-natal.md](roteiros/035-frango-frito-na-ceia-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Japão, muita família encomenda balde de frango frito para o Natal 🍗🎄 Qual comida não pode faltar no seu? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #japao #natalpelomundo
 
 ## 038 — 24 portinhas até o Natal
 - **Vídeo:** [videos/038-24-portinhas-ate-o-natal/038-24-portinhas-ate-o-natal.mp4](videos/038-24-portinhas-ate-o-natal/038-24-portinhas-ate-o-natal.mp4)
