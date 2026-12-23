@@ -74,10 +74,13 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 063 | Um picles escondido na árvore? | O enfeite de picles (Christmas pickle) | 48,8 s | Revisado (sem aprovação) | Não |
 | 064 | Aranha na árvore de Natal dá sorte? | Teias de aranha na árvore (Ucrânia) e o pavuk de palha | 44,1 s | Revisado (sem aprovação) | Não |
 | 065 | Missa de Natal de patins? | Patinatas e missas de aguinaldo (Caracas, Venezuela) | 44,0 s | Revisado (sem aprovação) | Não |
+| 066 | Por que o 13º é de Natal? | O 13º salário, a "gratificação de Natal" (Lei 4.090, de 1962) | 59,9 s | Revisado (sem aprovação) | Não |
+| 070 | O ataque na noite de Natal | Washington atravessa o rio Delaware na noite de 25/12/1776 e ataca Trenton | 62,1 s | Revisado (sem aprovação) | Não |
 | 071 | O Natal com enxurrada de livros? | Jólabókaflóð, a enxurrada de livros de Natal da Islândia | 41,2 s | Revisado (sem aprovação) | Não |
 | 072 | Árvore de Natal de escova de banheiro? | Origem da árvore de Natal artificial e a história das escovas | 54,7 s | Revisado (sem aprovação) | Não |
 | 073 | A Suécia para pra ver o Pato Donald? | O especial de Natal da Disney na TV sueca (Kalle Anka) | 48,0 s | Revisado (sem aprovação) | Não |
 | 074 | Um peixe vivo na banheira no Natal? | A carpa de Natal da República Tcheca | 48,7 s | Revisado (sem aprovação) | Não |
+| 075 | O 1º Papai Noel de loja? | James Edgar, o Papai Noel da loja de Brockton (1890) | 52,4 s | Revisado (sem aprovação) | Não |
 | 079 | Uma moeda escondida no pudim de Natal? | O Christmas pudding inglês, o Stir-up Sunday e a moeda de prata | 44,9 s | Revisado (sem aprovação) | Não |
 | 080 | O Natal com 13 sobremesas? | As treze sobremesas de Natal da Provença | 43,9 s | Revisado (sem aprovação) | Não |
 | 081 | Por que bacalhau no Natal? | O bacalhau na ceia e o jejum da véspera | 43,4 s | Revisado (sem aprovação) | Não |
@@ -844,6 +847,18 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 > #natal #curiosidades #curiosidadesdenatal #londres #noruega
 
 
+## 066 — Por que o 13º é de Natal?
+- **Vídeo:** [videos/066-por-que-o-13o-e-de-natal/066-por-que-o-13o-e-de-natal.mp4](videos/066-por-que-o-13o-e-de-natal/066-por-que-o-13o-e-de-natal.mp4)
+- **Capa:** [videos/066-por-que-o-13o-e-de-natal/066-por-que-o-13o-e-de-natal-capa.jpg](videos/066-por-que-o-13o-e-de-natal/066-por-que-o-13o-e-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/066-por-que-o-13o-e-de-natal.md](roteiros/066-por-que-o-13o-e-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" (tradicional, domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O seu 13º tem nome de Natal 🎄💰 Nos decretos ele aparece como "gratificação de Natal". O que você faz primeiro com o seu? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #13salario #historiadobrasil
+
 ## 067 — Newton nasceu no Natal?
 - **Vídeo:** [videos/067-newton-nasceu-no-natal/067-newton-nasceu-no-natal.mp4](videos/067-newton-nasceu-no-natal/067-newton-nasceu-no-natal.mp4)
 - **Capa:** [videos/067-newton-nasceu-no-natal/067-newton-nasceu-no-natal-capa.jpg](videos/067-newton-nasceu-no-natal/067-newton-nasceu-no-natal-capa.jpg)
@@ -916,6 +931,18 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 > Na Venezuela, teve gente indo para a missa de Natal de patins ⛸️🎄 Você iria? Marca quem toparia!
 > #natal #curiosidades #curiosidadesdenatal #venezuela #tradicoes
 
+## 070 — O ataque na noite de Natal
+- **Vídeo:** [videos/070-o-ataque-na-noite-de-natal/070-o-ataque-na-noite-de-natal.mp4](videos/070-o-ataque-na-noite-de-natal/070-o-ataque-na-noite-de-natal.mp4)
+- **Capa:** [videos/070-o-ataque-na-noite-de-natal/070-o-ataque-na-noite-de-natal-capa.jpg](videos/070-o-ataque-na-noite-de-natal/070-o-ataque-na-noite-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/070-o-ataque-na-noite-de-natal.md](roteiros/070-o-ataque-na-noite-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "God Rest Ye Merry Gentlemen" (tradicional, domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na noite de Natal de 1776, um rio gelado e um ataque surpresa ❄️⛵ Você sairia da ceia para uma missão dessas? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #historia #georgewashington
+
 ## 071 — O Natal com enxurrada de livros?
 - **Vídeo:** [videos/071-o-natal-com-enxurrada-de-livros/071-o-natal-com-enxurrada-de-livros.mp4](videos/071-o-natal-com-enxurrada-de-livros/071-o-natal-com-enxurrada-de-livros.mp4)
 - **Capa:** [videos/071-o-natal-com-enxurrada-de-livros/071-o-natal-com-enxurrada-de-livros-capa.jpg](videos/071-o-natal-com-enxurrada-de-livros/071-o-natal-com-enxurrada-de-livros-capa.jpg)
@@ -963,6 +990,18 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Tem família que guarda a ceia de Natal nadando na banheira 🐟🛁 Você teria coragem de comer? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #republicatcheca #tradicao
+
+## 075 — O 1º Papai Noel de loja?
+- **Vídeo:** [videos/075-o-primeiro-papai-noel-de-loja/075-o-primeiro-papai-noel-de-loja.mp4](videos/075-o-primeiro-papai-noel-de-loja/075-o-primeiro-papai-noel-de-loja.mp4)
+- **Capa:** [videos/075-o-primeiro-papai-noel-de-loja/075-o-primeiro-papai-noel-de-loja-capa.jpg](videos/075-o-primeiro-papai-noel-de-loja/075-o-primeiro-papai-noel-de-loja-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/075-o-primeiro-papai-noel-de-loja.md](roteiros/075-o-primeiro-papai-noel-de-loja.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" (James Lord Pierpont, 1857, domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Antes do Papai Noel do shopping, um comerciante mandou fazer a própria roupa vermelha 🎅🏬 Você já tirou foto com ele? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #papainoel #historia
 
 ## 079 — Uma moeda escondida no pudim de Natal?
 - **Vídeo:** [videos/079-uma-moeda-escondida-no-pudim-de-natal/079-uma-moeda-escondida-no-pudim-de-natal.mp4](videos/079-uma-moeda-escondida-no-pudim-de-natal/079-uma-moeda-escondida-no-pudim-de-natal.mp4)
