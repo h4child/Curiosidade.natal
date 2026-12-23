@@ -89,6 +89,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 094 | Uma bandeira que bate na sua porta? | A Folia de Reis no Brasil | 54,0 s | Revisado (sem aprovação) | Não |
 | 095 | Velas acesas na cabeça no Natal? | Dia de Santa Luzia na Suécia (13/12) | 56,2 s | Revisado (sem aprovação) | Não |
 | 096 | O primeiro show de Natal no rádio? | A transmissão de Fessenden na véspera de Natal de 1906 e as dúvidas sobre ela | 55,9 s | Revisado (sem aprovação) | Não |
+| 076 | Uma loteria de Natal cantada? | El Gordo, a Loteria de Natal da Espanha (desde 1812) | 45,7 s | Revisado (sem aprovação) | Não |
+| 077 | Um cavalo-caveira no Natal? | Mari Lwyd, costume de Natal e Ano-Novo do País de Gales | 46,0 s | Revisado (sem aprovação) | Não |
+| 078 | Na Holanda, ele chega de barco? | A chegada do Sinterklaas de barco a vapor na Holanda | 41,7 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1101,3 +1104,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Em 1906, um inventor diz ter feito um show de Natal pelo rádio 📻🎻 Mas quase não há prova. Você acha que aconteceu? Conta nos comentários, curte e segue para mais curiosidades de Natal!
 > #natal #curiosidades #curiosidadesdenatal #radio #historia
+
+## 076 — Uma loteria de Natal cantada?
+- **Vídeo:** [videos/076-uma-loteria-de-natal-cantada/076-uma-loteria-de-natal-cantada.mp4](videos/076-uma-loteria-de-natal-cantada/076-uma-loteria-de-natal-cantada.mp4)
+- **Capa:** [videos/076-uma-loteria-de-natal-cantada/076-uma-loteria-de-natal-cantada-capa.jpg](videos/076-uma-loteria-de-natal-cantada/076-uma-loteria-de-natal-cantada-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/076-uma-loteria-de-natal-cantada.md](roteiros/076-uma-loteria-de-natal-cantada.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia de "We Wish You a Merry Christmas" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Espanha, a loteria de Natal é cantada por alunos de um colégio 🎶🇪🇸 Com quem você dividiria um prêmio? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #espanha #elgordo
+
+## 077 — Um cavalo-caveira no Natal?
+- **Vídeo:** [videos/077-um-cavalo-caveira-no-natal/077-um-cavalo-caveira-no-natal.mp4](videos/077-um-cavalo-caveira-no-natal/077-um-cavalo-caveira-no-natal.mp4)
+- **Capa:** [videos/077-um-cavalo-caveira-no-natal/077-um-cavalo-caveira-no-natal-capa.jpg](videos/077-um-cavalo-caveira-no-natal/077-um-cavalo-caveira-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/077-um-cavalo-caveira-no-natal.md](roteiros/077-um-cavalo-caveira-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia de "Deck the Halls" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No País de Gales, uma caveira de cavalo com fitas pode bater à sua porta 🐴🎄 Você abriria? Comenta aqui!
+> #natal #curiosidades #curiosidadesdenatal #paisdegales #marilwyd
+
+## 078 — Na Holanda, ele chega de barco?
+- **Vídeo:** [videos/078-na-holanda-ele-chega-de-barco/078-na-holanda-ele-chega-de-barco.mp4](videos/078-na-holanda-ele-chega-de-barco/078-na-holanda-ele-chega-de-barco.mp4)
+- **Capa:** [videos/078-na-holanda-ele-chega-de-barco/078-na-holanda-ele-chega-de-barco-capa.jpg](videos/078-na-holanda-ele-chega-de-barco/078-na-holanda-ele-chega-de-barco-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/078-na-holanda-ele-chega-de-barco.md](roteiros/078-na-holanda-ele-chega-de-barco.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia de "We Wish You a Merry Christmas" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Trenó? Na Holanda, o Sinterklaas chega de barco 🚢🎁 Você prefere presente de barco ou de trenó? Comenta aqui!
+> #natal #curiosidades #curiosidadesdenatal #holanda #sinterklaas
