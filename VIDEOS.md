@@ -43,6 +43,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 035 | Frango frito na ceia de Natal? | Natal no Japão e o frango frito (KFC, 1974) | 53,4 s | Revisado (sem aprovação) | Não |
 | 036 | A cabra que tentam queimar | A cabra de Natal de Gävle (Suécia) | 57,2 s | Revisado (sem aprovação) | Não |
 | 038 | 24 portinhas até o Natal | O calendário do Advento | 57,7 s | — | Não |
+| 039 | Por que damos presentes? | Origem da troca de presentes no Natal | 59,0 s | — | Não |
 | 041 | O sino que toca 2 mil vezes no Natal? | O "Dobre do Diabo" de Dewsbury (sinos de Natal) | 51,6 s | Revisado (sem aprovação) | Não |
 | 042 | A música de Natal que vendeu 50 milhões? | A canção White Christmas | 60,6 s | Revisado (sem aprovação) | Não |
 | 043 | Este pão de Natal precisou do Papa? | O Stollen alemão e a Carta da Manteiga | 57,3 s | Revisado (sem aprovação) | Não |
@@ -508,6 +509,18 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Antes do chocolate, a contagem para o Natal era feita até com riscos de giz 🎄🗓️ O que você queria encontrar atrás da portinha de hoje? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #advento #historia
+
+## 039 — Por que damos presentes?
+- **Vídeo:** [videos/039-por-que-damos-presentes/039-por-que-damos-presentes.mp4](videos/039-por-que-damos-presentes/039-por-que-damos-presentes.mp4)
+- **Capa:** [videos/039-por-que-damos-presentes/039-por-que-damos-presentes-capa.jpg](videos/039-por-que-damos-presentes/039-por-que-damos-presentes-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/039-por-que-damos-presentes.md](roteiros/039-por-que-damos-presentes.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Deck the Halls" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Os romanos já trocavam presentes em dezembro muito antes do Natal 🎁 Qual presente de Natal você nunca esqueceu? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #presentes #historia
 
 ## 041 — O sino que toca 2 mil vezes no Natal?
 - **Vídeo:** [videos/041-o-sino-que-toca-2-mil-vezes-no-natal/041-o-sino-que-toca-2-mil-vezes-no-natal.mp4](videos/041-o-sino-que-toca-2-mil-vezes-no-natal/041-o-sino-que-toca-2-mil-vezes-no-natal.mp4)
