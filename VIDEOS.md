@@ -7,6 +7,7 @@ Atualizar esta lista sempre que um vídeo for aprovado, substituído ou publicad
 | 001 | O "OVNI" de Natal dos astronautas | Gemini 6 (1965), brincadeira do Papai Noel e Jingle Bells | 54,6 s | 22/12/2026 | Não |
 | 002 | O 1º cartão de Natal deu o que falar | Primeiro cartão de Natal à venda (Londres, 1843) | 51,4 s | 22/12/2026 | Não |
 | 003 | A guerra parou no Natal | Trégua de Natal de 1914, na Primeira Guerra Mundial | 53,1 s | 22/12/2026 | Não |
+| 012 | A árvore que girava | Primeiras luzes elétricas numa árvore de Natal (1882) | 60 s | 23/12/2026 | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-ovni-de-natal/reel-001.mp4](videos/001-ovni-de-natal/reel-001.mp4)
@@ -48,3 +49,16 @@ Atualizar esta lista sempre que um vídeo for aprovado, substituído ou publicad
 
 > Em 1914, soldados de lados opostos saíram das trincheiras para passar o Natal juntos 🕯️⚽ Com quem você faria as pazes neste Natal? Marque essa pessoa ou conte nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #historia #tréguadenatal
+
+## 012 — A árvore que girava
+- **Vídeo:** [videos/012-primeiras-luzes-eletricas/reel-012.mp4](videos/012-primeiras-luzes-eletricas/reel-012.mp4)
+- **Capa:** [videos/012-primeiras-luzes-eletricas/capa.jpg](videos/012-primeiras-luzes-eletricas/capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/012-primeiras-luzes-eletricas.md](roteiros/012-primeiras-luzes-eletricas.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "O Tannenbaum" e efeitos feitos por código.
+- **Mixagem aprovada:** voz 1,0; efeitos 0,259; música 0,269 (fundo discreto).
+- **Legenda para postar:**
+
+> Antes do pisca-pisca eram velas 🕯️ Em 1882, uma árvore com 80 lâmpadas elétricas girava numa sala de Nova York 🎄💡 E o seu pisca-pisca, é colorido ou de uma cor só? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #piscapisca #historia
