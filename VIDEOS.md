@@ -44,6 +44,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 036 | A cabra que tentam queimar | A cabra de Natal de Gävle (Suécia) | 57,2 s | Revisado (sem aprovação) | Não |
 | 038 | 24 portinhas até o Natal | O calendário do Advento | 57,7 s | — | Não |
 | 039 | Por que damos presentes? | Origem da troca de presentes no Natal | 59,0 s | — | Não |
+| 040 | Um tronco que vira bolo? | O tronco de Natal (Yule log e bûche de Noël) | 52,5 s | — | Não |
 | 041 | O sino que toca 2 mil vezes no Natal? | O "Dobre do Diabo" de Dewsbury (sinos de Natal) | 51,6 s | Revisado (sem aprovação) | Não |
 | 042 | A música de Natal que vendeu 50 milhões? | A canção White Christmas | 60,6 s | Revisado (sem aprovação) | Não |
 | 043 | Este pão de Natal precisou do Papa? | O Stollen alemão e a Carta da Manteiga | 57,3 s | Revisado (sem aprovação) | Não |
@@ -521,6 +522,18 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Os romanos já trocavam presentes em dezembro muito antes do Natal 🎁 Qual presente de Natal você nunca esqueceu? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #presentes #historia
+
+## 040 — Um tronco que vira bolo?
+- **Vídeo:** [videos/040-um-tronco-que-vira-bolo/040-um-tronco-que-vira-bolo.mp4](videos/040-um-tronco-que-vira-bolo/040-um-tronco-que-vira-bolo.mp4)
+- **Capa:** [videos/040-um-tronco-que-vira-bolo/040-um-tronco-que-vira-bolo-capa.jpg](videos/040-um-tronco-que-vira-bolo/040-um-tronco-que-vira-bolo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/040-um-tronco-que-vira-bolo.md](roteiros/040-um-tronco-que-vira-bolo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O bolo em forma de tronco já foi um tronco de verdade, queimando na lareira 🪵🎄 Na sua ceia tem tronco de Natal ou outra sobremesa? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #buchedenoel #troncodenatal
 
 ## 041 — O sino que toca 2 mil vezes no Natal?
 - **Vídeo:** [videos/041-o-sino-que-toca-2-mil-vezes-no-natal/041-o-sino-que-toca-2-mil-vezes-no-natal.mp4](videos/041-o-sino-que-toca-2-mil-vezes-no-natal/041-o-sino-que-toca-2-mil-vezes-no-natal.mp4)
