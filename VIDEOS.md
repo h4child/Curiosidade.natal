@@ -78,6 +78,8 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 072 | Árvore de Natal de escova de banheiro? | Origem da árvore de Natal artificial e a história das escovas | 54,7 s | Revisado (sem aprovação) | Não |
 | 073 | A Suécia para pra ver o Pato Donald? | O especial de Natal da Disney na TV sueca (Kalle Anka) | 48,0 s | Revisado (sem aprovação) | Não |
 | 074 | Um peixe vivo na banheira no Natal? | A carpa de Natal da República Tcheca | 48,7 s | Revisado (sem aprovação) | Não |
+| 079 | Uma moeda escondida no pudim de Natal? | O Christmas pudding inglês, o Stir-up Sunday e a moeda de prata | 44,9 s | Revisado (sem aprovação) | Não |
+| 080 | O Natal com 13 sobremesas? | As treze sobremesas de Natal da Provença | 43,9 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -958,3 +960,27 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Tem família que guarda a ceia de Natal nadando na banheira 🐟🛁 Você teria coragem de comer? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #republicatcheca #tradicao
+
+## 079 — Uma moeda escondida no pudim de Natal?
+- **Vídeo:** [videos/079-uma-moeda-escondida-no-pudim-de-natal/079-uma-moeda-escondida-no-pudim-de-natal.mp4](videos/079-uma-moeda-escondida-no-pudim-de-natal/079-uma-moeda-escondida-no-pudim-de-natal.mp4)
+- **Capa:** [videos/079-uma-moeda-escondida-no-pudim-de-natal/079-uma-moeda-escondida-no-pudim-de-natal-capa.jpg](videos/079-uma-moeda-escondida-no-pudim-de-natal/079-uma-moeda-escondida-no-pudim-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/079-uma-moeda-escondida-no-pudim-de-natal.md](roteiros/079-uma-moeda-escondida-no-pudim-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Inglaterra, tem gente que esconde uma moeda no pudim de Natal 🪙🎄 Você arriscaria uma mordida? Comenta, curte e segue pra mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #pudimdenatal #inglaterra
+
+## 080 — O Natal com 13 sobremesas?
+- **Vídeo:** [videos/080-o-natal-com-13-sobremesas/080-o-natal-com-13-sobremesas.mp4](videos/080-o-natal-com-13-sobremesas/080-o-natal-com-13-sobremesas.mp4)
+- **Capa:** [videos/080-o-natal-com-13-sobremesas/080-o-natal-com-13-sobremesas-capa.jpg](videos/080-o-natal-com-13-sobremesas/080-o-natal-com-13-sobremesas-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/080-o-natal-com-13-sobremesas.md](roteiros/080-o-natal-com-13-sobremesas.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Provença, a ceia de Natal termina com TREZE sobremesas 🍇🌰 Qual doce não pode faltar no seu Natal? Comenta, curte e segue o canal!
+> #natal #curiosidades #curiosidadesdenatal #provenca #ceiadenatal
