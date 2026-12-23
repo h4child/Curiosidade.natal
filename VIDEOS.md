@@ -39,6 +39,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 031 | O balé de Natal que não fez sucesso? | O Quebra-Nozes | 58,6 s | 23/12/2026 | Não |
 | 032 | O companheiro sombrio de São Nicolau | Krampus | 53,8 s | 23/12/2026 | Não |
 | 033 | O Natal mais longe da Terra | Apollo 8 em órbita da Lua (1968) | 56,9 s | 23/12/2026 | Não |
+| 034 | Natal de chinelo na praia? | Natal no verão da Austrália | 55,9 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -450,3 +451,15 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Em 1968, três astronautas passaram o Natal dando voltas na Lua 🌕🌍 Se você visse a Terra de tão longe no Natal, o que pensaria? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #apollo8 #espaco
+
+## 034 — Natal de chinelo na praia?
+- **Vídeo:** [videos/034-natal-de-chinelo-na-praia/034-natal-de-chinelo-na-praia.mp4](videos/034-natal-de-chinelo-na-praia/034-natal-de-chinelo-na-praia.mp4)
+- **Capa:** [videos/034-natal-de-chinelo-na-praia/034-natal-de-chinelo-na-praia-capa.jpg](videos/034-natal-de-chinelo-na-praia/034-natal-de-chinelo-na-praia-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/034-natal-de-chinelo-na-praia.md](roteiros/034-natal-de-chinelo-na-praia.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Natal de chinelo, camarão no almoço e Papai Noel surfando 🏖️🎅 Você trocaria a ceia à noite por um Natal na praia? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #australia #natalpelomundo
