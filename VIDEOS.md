@@ -16,7 +16,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 008 | O 1º presépio não tinha estátuas | Primeiro presépio (Greccio, 1223) | 50,5 s | 23/12/2026 | Sim, 23/12/2026 17:13 |
 | 009 | O Natal proibido | Natal proibido na Inglaterra puritana e em Boston | 55,4 s | 23/12/2026 | Sim, 23/12/2026 17:30 |
 | 010 | Noite Feliz: foi culpa dos ratos? | Como nasceu Noite Feliz (Áustria, 1818) | 53,7 s | 23/12/2026 | Sim, 23/12/2026 17:31 |
-| 011 | Número errado: Papai Noel no radar | NORAD rastreia o Papai Noel (1955) | 63,9 s | 23/12/2026 | Não |
+| 011 | Número errado: Papai Noel no radar | NORAD rastreia o Papai Noel (1955) | 63,9 s | 23/12/2026 | Sim, 23/12/2026 17:43 |
 | 012 | A árvore que girava | Primeiras luzes elétricas numa árvore de Natal (1882) | 60 s | 23/12/2026 | Não |
 | 013 | A rena nasceu numa loja? | Rena Rudolph (1939) | 56,9 s | 23/12/2026 | Não |
 | 014 | Por que meia na lareira? | Origem da meia de Natal (lenda de São Nicolau) | 49,2 s | 23/12/2026 | Não |
