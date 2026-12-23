@@ -20,7 +20,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 012 | A árvore que girava | Primeiras luzes elétricas numa árvore de Natal (1882) | 60 s | 23/12/2026 | Sim, 23/12/2026 18:14 |
 | 013 | A rena nasceu numa loja? | Rena Rudolph (1939) | 56,9 s | 23/12/2026 | Sim, 23/12/2026 18:43 |
 | 014 | Por que meia na lareira? | Origem da meia de Natal (lenda de São Nicolau) | 49,2 s | 23/12/2026 | Sim, 23/12/2026 19:13 |
-| 015 | Bengala doce: inventada na igreja? | Origem da bengala doce | 53,2 s | 23/12/2026 | Não |
+| 015 | Bengala doce: inventada na igreja? | Origem da bengala doce | 53,2 s | 23/12/2026 | Sim, 23/12/2026 19:43 |
 | 016 | Uma guirlanda com mais de 20 velas? | Coroa do Advento (Wichern, Hamburgo, 1839) | 47,7 s | 23/12/2026 | Não |
 | 017 | Beijo debaixo de uma planta parasita? | O beijo sob o visco | 53 s | 23/12/2026 | Não |
 | 018 | Eram 3 reis? A Bíblia não diz isso | Os Reis Magos | 49,2 s | 23/12/2026 | Não |
