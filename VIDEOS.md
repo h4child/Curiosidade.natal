@@ -9,7 +9,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 001 | O "OVNI" de Natal dos astronautas | Gemini 6 (1965), brincadeira do Papai Noel e Jingle Bells | 54,6 s | 22/12/2026 | Sim, 23/12/2026 14:01 |
 | 002 | O 1º cartão de Natal deu o que falar | Primeiro cartão de Natal à venda (Londres, 1843) | 51,4 s | 22/12/2026 | Sim, 23/12/2026 14:14 |
 | 003 | A guerra parou no Natal | Trégua de Natal de 1914, na Primeira Guerra Mundial | 53,1 s | 22/12/2026 | Sim, 23/12/2026 14:44 |
-| 004 | A roupa vermelha não é da Coca-Cola | Origem da roupa vermelha do Papai Noel | 57,3 s | 23/12/2026 | Não |
+| 004 | A roupa vermelha não é da Coca-Cola | Origem da roupa vermelha do Papai Noel | 57,3 s | 23/12/2026 | Sim, 23/12/2026 15:13 |
 | 005 | Por que 25 de dezembro? | Por que o Natal é em 25 de dezembro | 61,3 s | 23/12/2026 | Não |
 | 006 | A árvore de Natal tinha maçãs? | Origem da árvore de Natal | 57,7 s | 23/12/2026 | Não |
 | 007 | O bispo que virou Papai Noel | São Nicolau de Mira (século 4) | 54,2 s | 23/12/2026 | Não |
