@@ -42,6 +42,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 034 | Natal de chinelo na praia? | Natal no verão da Austrália | 55,9 s | Revisado (sem aprovação) | Não |
 | 038 | 24 portinhas até o Natal | O calendário do Advento | 57,7 s | — | Não |
 | 041 | O sino que toca 2 mil vezes no Natal? | O "Dobre do Diabo" de Dewsbury (sinos de Natal) | 51,6 s | Revisado (sem aprovação) | Não |
+| 044 | Quem deu nome às renas? | Nomes das renas (poema de 1823) | 44,8 s | Revisado (sem aprovação) | Não |
+| 045 | A menina que perguntou pelo Papai Noel | "Sim, Virginia, existe um Papai Noel" (The Sun, 1897) | 53,2 s | Revisado (sem aprovação) | Não |
+| 046 | O X de Xmas apaga Cristo? | Origem da abreviação Xmas | 46,8 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -489,3 +492,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Um sino que toca mais de 2 mil vezes na véspera de Natal 🔔 Que som faz você lembrar do Natal? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #sinosdenatal #inglaterra
+
+## 044 — Quem deu nome às renas?
+- **Vídeo:** [videos/044-quem-deu-nome-as-renas/044-quem-deu-nome-as-renas.mp4](videos/044-quem-deu-nome-as-renas/044-quem-deu-nome-as-renas.mp4)
+- **Capa:** [videos/044-quem-deu-nome-as-renas/044-quem-deu-nome-as-renas-capa.jpg](videos/044-quem-deu-nome-as-renas/044-quem-deu-nome-as-renas-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/044-quem-deu-nome-as-renas.md](roteiros/044-quem-deu-nome-as-renas.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Os nomes das renas vêm de um poema de 1823, e até hoje há quem discuta quem o escreveu 🦌🎄 Se você tivesse uma rena, que nome daria? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #papainoel #renas
+
+## 045 — A menina que perguntou pelo Papai Noel
+- **Vídeo:** [videos/045-a-menina-que-perguntou-pelo-papai-noel/045-a-menina-que-perguntou-pelo-papai-noel.mp4](videos/045-a-menina-que-perguntou-pelo-papai-noel/045-a-menina-que-perguntou-pelo-papai-noel.mp4)
+- **Capa:** [videos/045-a-menina-que-perguntou-pelo-papai-noel/045-a-menina-que-perguntou-pelo-papai-noel-capa.jpg](videos/045-a-menina-que-perguntou-pelo-papai-noel/045-a-menina-que-perguntou-pelo-papai-noel-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/045-a-menina-que-perguntou-pelo-papai-noel.md](roteiros/045-a-menina-que-perguntou-pelo-papai-noel.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Noite Feliz" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Em 1897, uma menina de 8 anos escreveu a um jornal para saber se o Papai Noel existia 💌🎅 O que você responderia? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #papainoel #historia
+
+## 046 — O X de Xmas apaga Cristo?
+- **Vídeo:** [videos/046-o-x-de-xmas-apaga-cristo/046-o-x-de-xmas-apaga-cristo.mp4](videos/046-o-x-de-xmas-apaga-cristo/046-o-x-de-xmas-apaga-cristo.mp4)
+- **Capa:** [videos/046-o-x-de-xmas-apaga-cristo/046-o-x-de-xmas-apaga-cristo-capa.jpg](videos/046-o-x-de-xmas-apaga-cristo/046-o-x-de-xmas-apaga-cristo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/046-o-x-de-xmas-apaga-cristo.md](roteiros/046-o-x-de-xmas-apaga-cristo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "The First Noel" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O X de Xmas vem do grego, e é a primeira letra da palavra Cristo ✖️🎄 Você já sabia? Manda pra quem escreve Xmas!
+> #natal #curiosidades #curiosidadesdenatal #xmas #historia
