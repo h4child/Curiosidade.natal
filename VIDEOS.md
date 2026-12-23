@@ -44,6 +44,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 036 | A cabra que tentam queimar | A cabra de Natal de Gävle (Suécia) | 57,2 s | Revisado (sem aprovação) | Não |
 | 038 | 24 portinhas até o Natal | O calendário do Advento | 57,7 s | — | Não |
 | 041 | O sino que toca 2 mil vezes no Natal? | O "Dobre do Diabo" de Dewsbury (sinos de Natal) | 51,6 s | Revisado (sem aprovação) | Não |
+| 042 | A música de Natal que vendeu 50 milhões? | A canção White Christmas | 60,6 s | Revisado (sem aprovação) | Não |
 | 044 | Quem deu nome às renas? | Nomes das renas (poema de 1823) | 44,8 s | Revisado (sem aprovação) | Não |
 | 045 | A menina que perguntou pelo Papai Noel | "Sim, Virginia, existe um Papai Noel" (The Sun, 1897) | 53,2 s | Revisado (sem aprovação) | Não |
 | 046 | O X de Xmas apaga Cristo? | Origem da abreviação Xmas | 46,8 s | Revisado (sem aprovação) | Não |
@@ -518,6 +519,18 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Um sino que toca mais de 2 mil vezes na véspera de Natal 🔔 Que som faz você lembrar do Natal? Conta nos comentários!
 > #natal #curiosidades #curiosidadesdenatal #sinosdenatal #inglaterra
+
+## 042 — A música de Natal que vendeu 50 milhões?
+- **Vídeo:** [videos/042-a-musica-de-natal-que-vendeu-50-milhoes/042-a-musica-de-natal-que-vendeu-50-milhoes.mp4](videos/042-a-musica-de-natal-que-vendeu-50-milhoes/042-a-musica-de-natal-que-vendeu-50-milhoes.mp4)
+- **Capa:** [videos/042-a-musica-de-natal-que-vendeu-50-milhoes/042-a-musica-de-natal-que-vendeu-50-milhoes-capa.jpg](videos/042-a-musica-de-natal-que-vendeu-50-milhoes/042-a-musica-de-natal-que-vendeu-50-milhoes-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/042-a-musica-de-natal-que-vendeu-50-milhoes.md](roteiros/042-a-musica-de-natal-que-vendeu-50-milhoes.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** valsa original em caixinha de música e efeitos feitos por código. A canção White Christmas é protegida por direitos autorais e **não** é usada no áudio.
+- **Legenda para postar:**
+
+> Uma música sobre neve que virou a gravação mais vendida da história ❄️🎶 Que música te dá saudade no Natal? Conta nos comentários!
+> #natal #curiosidades #curiosidadesdenatal #whitechristmas #musicadenatal
 
 ## 044 — Quem deu nome às renas?
 - **Vídeo:** [videos/044-quem-deu-nome-as-renas/044-quem-deu-nome-as-renas.mp4](videos/044-quem-deu-nome-as-renas/044-quem-deu-nome-as-renas.mp4)
