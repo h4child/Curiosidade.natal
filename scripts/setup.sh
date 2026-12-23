@@ -15,6 +15,10 @@ cp -R "$CACHE/inner/STICKVIRAL/plugin/skills/." "$HOME/.claude/skills/"
 cp "$CACHE/outer/STICKVIRAL/STICKVIRAL_UPDATE_v2.1_RULES.md" "$REPO/"
 
 cd "$REPO"
+# Commits sempre com o usuário do dono do canal, sem linhas de coautoria
+git config user.name Rodgger
+git config user.email 5325562+h4child@users.noreply.github.com
+git config core.hooksPath .githooks
 export PUPPETEER_SKIP_DOWNLOAD=1
 npm install --no-fund --no-audit --silent
 [ -d .venv ] || python3 -m venv .venv

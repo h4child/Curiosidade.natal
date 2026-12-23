@@ -25,4 +25,5 @@ Reels/Shorts de curiosidades de Natal. Responder em português.
 - Sempre informar a previsão de término.
 
 ## Git
-- Commitar e enviar direto na `main`, com o usuário `h4child <5325562+h4child@users.noreply.github.com>` como autor e committer, sem linhas de coautoria.
+- Commitar e enviar direto na `main`. Todo trabalho tem que estar na `main`.
+- Autor e committer: `Rodgger <5325562+h4child@users.noreply.github.com>`. Nenhuma linha `Co-Authored-By` ou `Claude-Session`, nenhuma assinatura de IA em commits ou PRs.
