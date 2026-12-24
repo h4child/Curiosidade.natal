@@ -29,7 +29,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 021 | A velhinha que voa no Natal italiano | La Befana | 49,2 s | 23/12/2026 | Sim, 24/12/2026 08:43 |
 | 022 | O panetone nasceu de um erro? | Origem do panetone | 59,6 s | 23/12/2026 | Sim, 24/12/2026 09:13 |
 | 023 | Por que peru no Natal? | O peru na ceia | 52,6 s | 23/12/2026 | Sim, 24/12/2026 09:34 |
-| 024 | Rabanada: comida de resguardo? | A rabanada e o resguardo | 47,7 s | 23/12/2026 | Não |
+| 024 | Rabanada: comida de resguardo? | A rabanada e o resguardo | 47,7 s | 23/12/2026 | Sim, 24/12/2026 10:02 |
 | 025 | Biscoitos com a cara dos convidados? | Biscoito de gengibre | 54,6 s | 23/12/2026 | Não |
 | 026 | Para onde vai a carta ao Papai Noel? | Cartas ao Papai Noel (Correios) | 52,1 s | 23/12/2026 | Não |
 | 027 | Quem inventou o amigo secreto? | Origem do amigo secreto | 56,4 s | 23/12/2026 | Não |
