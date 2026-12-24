@@ -128,6 +128,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 120 | A caçada de Natal que virou contagem de aves | A contagem de aves de Natal que substituiu uma caçada (Frank Chapman, 1900) | 51,3 s | Revisado (sem aprovação) | Não |
 | 121 | O Brasil quis trocar o Papai Noel? | Vovô Índio, o "Papai Noel brasileiro" dos anos 1930 | 48,3 s | Revisado (sem aprovação) | Não |
 | 122 | Existe escola de Papai Noel? | A escola de Papai Noel de Charles W. Howard (1937) | 48,5 s | Revisado (sem aprovação) | Não |
+| 123 | O globo de neve veio de uma lâmpada? | O globo de neve de Erwin Perzy (Viena, por volta de 1900) | 48,6 s | Revisado (sem aprovação) | Não |
+| 124 | Árvore de Natal de 750 metros? | A árvore de luzes de Gubbio, no monte Ingino (Itália, desde 1981) | 47,2 s | Revisado (sem aprovação) | Não |
+| 125 | Essa tradição nasceu num galpão? | A Festa das Nove Lições e Canções (Truro, 1880) | 51,3 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1605,3 +1608,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Tem escola para aprender a ser Papai Noel, desde 1937 🎅🎓 Você passaria nessa escola? Diz aí nos comentários, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #papainoel #escoladepapainoel
+
+## 123 — O globo de neve veio de uma lâmpada?
+- **Vídeo:** [videos/123-o-globo-de-neve-veio-de-uma-lampada/123-o-globo-de-neve-veio-de-uma-lampada.mp4](videos/123-o-globo-de-neve-veio-de-uma-lampada/123-o-globo-de-neve-veio-de-uma-lampada.mp4)
+- **Capa:** [videos/123-o-globo-de-neve-veio-de-uma-lampada/123-o-globo-de-neve-veio-de-uma-lampada-capa.jpg](videos/123-o-globo-de-neve-veio-de-uma-lampada/123-o-globo-de-neve-veio-de-uma-lampada-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/123-o-globo-de-neve-veio-de-uma-lampada.md](roteiros/123-o-globo-de-neve-veio-de-uma-lampada.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma tentativa de iluminar melhor uma sala de cirurgia terminou em globo de neve ❄️💡 Que cena você colocaria dentro do seu? Conta nos comentários, deixa o like e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #globodeneve #historia
+
+## 124 — Árvore de Natal de 750 metros?
+- **Vídeo:** [videos/124-arvore-de-natal-de-750-metros/124-arvore-de-natal-de-750-metros.mp4](videos/124-arvore-de-natal-de-750-metros/124-arvore-de-natal-de-750-metros.mp4)
+- **Capa:** [videos/124-arvore-de-natal-de-750-metros/124-arvore-de-natal-de-750-metros-capa.jpg](videos/124-arvore-de-natal-de-750-metros/124-arvore-de-natal-de-750-metros-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/124-arvore-de-natal-de-750-metros.md](roteiros/124-arvore-de-natal-de-750-metros.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "O Tannenbaum" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma árvore de Natal sem um único galho, desenhada com luzes numa montanha da Itália 🎄⛰️ Você iria até Gubbio para ver? Conta aqui, deixa sua curtida e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #arvoredenatal #italia
+
+## 125 — Essa tradição nasceu num galpão?
+- **Vídeo:** [videos/125-essa-tradicao-nasceu-num-galpao/125-essa-tradicao-nasceu-num-galpao.mp4](videos/125-essa-tradicao-nasceu-num-galpao/125-essa-tradicao-nasceu-num-galpao.mp4)
+- **Capa:** [videos/125-essa-tradicao-nasceu-num-galpao/125-essa-tradicao-nasceu-num-galpao-capa.jpg](videos/125-essa-tradicao-nasceu-num-galpao/125-essa-tradicao-nasceu-num-galpao-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/125-essa-tradicao-nasceu-num-galpao.md](roteiros/125-essa-tradicao-nasceu-num-galpao.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Noite Feliz" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma celebração de Natal ouvida em vários países começou numa construção provisória de madeira 🕯️🎶 Qual canção não pode faltar para você? Comenta, curte o vídeo e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #cancoesdenatal #historia
