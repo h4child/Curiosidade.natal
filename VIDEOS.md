@@ -56,7 +56,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 048 | Na Islândia são 13 Papais Noéis? | Os 13 Rapazes do Natal (Yule Lads) da Islândia | 53,8 s | 24/12/2026 | Sim, 24/12/2026 18:02 |
 | 049 | A árvore que a Noruega dá a Londres | A árvore de Natal de Trafalgar Square, presente de Oslo desde 1947 | 54,1 s | 24/12/2026 | Sim, 24/12/2026 18:21 |
 | 050 | A cidade que ganhou o nome do Natal? | Fundação de Natal (RN), 25/12/1599 | 48,3 s | 24/12/2026 | Sim, 24/12/2026 18:38 |
-| 051 | Você já viu um Chester vivo? | A ave Chester da ceia brasileira | 44,7 s | 24/12/2026 | Não |
+| 051 | Você já viu um Chester vivo? | A ave Chester da ceia brasileira | 44,7 s | 24/12/2026 | Sim, 24/12/2026 18:39 |
 | 052 | O presente de Natal que estoura | Christmas cracker e Tom Smith | 44,4 s | 24/12/2026 | Não |
 | 053 | O selo que construiu um hospital? | Selo de Natal contra a tuberculose (Dinamarca, 1904) | 51,0 s | 24/12/2026 | Não |
 | 054 | O Aleluia do Natal é de Páscoa? | O "Aleluia" de Händel (estreia em Dublin, 1742) | 51,7 s | 24/12/2026 | Não |
