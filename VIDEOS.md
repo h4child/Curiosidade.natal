@@ -140,6 +140,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 132 | Queimaram o Papai Noel? | O Papai Noel queimado em frente à catedral de Dijon (França, 1951) | 52 s | Revisado (sem aprovação) | Não |
 | 133 | Um prato vazio na ceia? | Wigilia: o lugar para o visitante inesperado (Polônia) | 47,2 s | Revisado (sem aprovação) | Não |
 | 134 | O Natal começa com fogo? | Noche de las Velitas, 7 de dezembro (Colômbia) | 48,4 s | Revisado (sem aprovação) | Não |
+| 139 | A árvore de Natal que fica vermelha? | A pōhutukawa, árvore de Natal da Nova Zelândia | 52,7 s | Revisado (sem aprovação) | Não |
+| 140 | O Papai Noel russo tem neta? | Ded Moroz, o Avô Gelo, e a neta Snegurochka | 55,0 s | Revisado (sem aprovação) | Não |
+| 141 | Presente de Natal que se come? | A hallaca, prato de Natal da Venezuela | 51,0 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1761,3 +1764,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Na Colômbia, o Natal se anuncia com milhares de velinhas 🕯️ Que luz marca o começo do Natal na sua casa? Conta aqui, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #colombia #nochedelasvelitas #tradicoes
+
+## 139 — A árvore de Natal que fica vermelha?
+- **Vídeo:** [videos/139-a-arvore-de-natal-que-fica-vermelha/139-a-arvore-de-natal-que-fica-vermelha.mp4](videos/139-a-arvore-de-natal-que-fica-vermelha/139-a-arvore-de-natal-que-fica-vermelha.mp4)
+- **Capa:** [videos/139-a-arvore-de-natal-que-fica-vermelha/139-a-arvore-de-natal-que-fica-vermelha-capa.jpg](videos/139-a-arvore-de-natal-que-fica-vermelha/139-a-arvore-de-natal-que-fica-vermelha-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/139-a-arvore-de-natal-que-fica-vermelha.md](roteiros/139-a-arvore-de-natal-que-fica-vermelha.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Nova Zelândia o Natal é no verão, e a árvore dele fica vermelha 🌺🎄 Você passaria o Natal na praia? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #novazelandia #pohutukawa
+
+## 140 — O Papai Noel russo tem neta?
+- **Vídeo:** [videos/140-o-papai-noel-russo-tem-neta/140-o-papai-noel-russo-tem-neta.mp4](videos/140-o-papai-noel-russo-tem-neta/140-o-papai-noel-russo-tem-neta.mp4)
+- **Capa:** [videos/140-o-papai-noel-russo-tem-neta/140-o-papai-noel-russo-tem-neta-capa.jpg](videos/140-o-papai-noel-russo-tem-neta/140-o-papai-noel-russo-tem-neta-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/140-o-papai-noel-russo-tem-neta.md](roteiros/140-o-papai-noel-russo-tem-neta.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Noite Feliz" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O Papai Noel russo não trabalha sozinho ❄️ Ele leva a neta! Você gostaria de ganhar presente no Ano-Novo? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #russia #dedmoroz #anonovo
+
+## 141 — Presente de Natal que se come?
+- **Vídeo:** [videos/141-o-prato-de-natal-que-parece-presente/141-o-prato-de-natal-que-parece-presente.mp4](videos/141-o-prato-de-natal-que-parece-presente/141-o-prato-de-natal-que-parece-presente.mp4)
+- **Capa:** [videos/141-o-prato-de-natal-que-parece-presente/141-o-prato-de-natal-que-parece-presente-capa.jpg](videos/141-o-prato-de-natal-que-parece-presente/141-o-prato-de-natal-que-parece-presente-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/141-o-prato-de-natal-que-parece-presente.md](roteiros/141-o-prato-de-natal-que-parece-presente.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "O Tannenbaum" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Venezuela tem um "presente" de Natal que se come 🎁🍌 Que prato não pode faltar na sua ceia? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #venezuela #hallaca #ceiadenatal
