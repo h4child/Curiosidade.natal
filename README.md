@@ -6,6 +6,8 @@ Padrão obrigatório de produção: [ROTEIRO-MESTRE.md](ROTEIRO-MESTRE.md).
 
 Lista dos vídeos já feitos: [VIDEOS.md](VIDEOS.md).
 
+Como os vídeos são gerados e quais tecnologias são usadas: [COMO-CRIAR-VIDEOS.md](COMO-CRIAR-VIDEOS.md).
+
 ## Formato
 - Vertical 9:16 (1080x1920), 3D no estilo StickViral, 35 a 60 segundos.
 - Uma curiosidade por vídeo, com gancho nos primeiros 3 segundos.
