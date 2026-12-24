@@ -31,7 +31,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 023 | Por que peru no Natal? | O peru na ceia | 52,6 s | 23/12/2026 | Sim, 24/12/2026 09:34 |
 | 024 | Rabanada: comida de resguardo? | A rabanada e o resguardo | 47,7 s | 23/12/2026 | Sim, 24/12/2026 10:02 |
 | 025 | Biscoitos com a cara dos convidados? | Biscoito de gengibre | 54,6 s | 23/12/2026 | Sim, 24/12/2026 10:21 |
-| 026 | Para onde vai a carta ao Papai Noel? | Cartas ao Papai Noel (Correios) | 52,1 s | 23/12/2026 | Não |
+| 026 | Para onde vai a carta ao Papai Noel? | Cartas ao Papai Noel (Correios) | 52,1 s | 23/12/2026 | Sim, 24/12/2026 10:42 |
 | 027 | Quem inventou o amigo secreto? | Origem do amigo secreto | 56,4 s | 23/12/2026 | Não |
 | 028 | Quem inventou a bola de Natal? | Bolas de vidro da árvore (Lauscha) | 57,2 s | 23/12/2026 | Não |
 | 029 | A flor do Natal não é flor? | A poinsétia | 55,5 s | 23/12/2026 | Não |
