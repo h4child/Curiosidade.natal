@@ -92,6 +92,10 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 076 | Uma loteria de Natal cantada? | El Gordo, a Loteria de Natal da Espanha (desde 1812) | 45,7 s | Revisado (sem aprovação) | Não |
 | 077 | Um cavalo-caveira no Natal? | Mari Lwyd, costume de Natal e Ano-Novo do País de Gales | 46,0 s | Revisado (sem aprovação) | Não |
 | 078 | Na Holanda, ele chega de barco? | A chegada do Sinterklaas de barco a vapor na Holanda | 41,7 s | Revisado (sem aprovação) | Não |
+| 090 | Tolkien escrevia como Papai Noel? | As cartas de Papai Noel que Tolkien escreveu aos filhos (1920-1943) | 53,5 s | Revisado (sem aprovação) | Não |
+| 091 | Por que esconder a vassoura no Natal? | O costume folclórico da Noruega de esconder vassouras na véspera | 40,7 s | Revisado (sem aprovação) | Não |
+| 092 | O caldeirão de moedas do Natal | A origem do caldeirão vermelho do Exército de Salvação (São Francisco, 1891) | 50,4 s | Revisado (sem aprovação) | Não |
+| 093 | Pedir abrigo de porta em porta no Natal? | Las Posadas, no México (16 a 24 de dezembro) | 52,3 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1140,3 +1144,51 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Trenó? Na Holanda, o Sinterklaas chega de barco 🚢🎁 Você prefere presente de barco ou de trenó? Comenta aqui!
 > #natal #curiosidades #curiosidadesdenatal #holanda #sinterklaas
+
+## 090 — Tolkien escrevia como Papai Noel?
+- **Vídeo:** [videos/090-tolkien-escrevia-como-papai-noel/090-tolkien-escrevia-como-papai-noel.mp4](videos/090-tolkien-escrevia-como-papai-noel/090-tolkien-escrevia-como-papai-noel.mp4)
+- **Capa:** [videos/090-tolkien-escrevia-como-papai-noel/090-tolkien-escrevia-como-papai-noel-capa.jpg](videos/090-tolkien-escrevia-como-papai-noel/090-tolkien-escrevia-como-papai-noel-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/090-tolkien-escrevia-como-papai-noel.md](roteiros/090-tolkien-escrevia-como-papai-noel.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música de domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Antes de todo mundo conhecer os hobbits, quatro crianças recebiam cartas do Polo Norte ✉️🎅 E você, já escreveu para o Papai Noel? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #tolkien #papainoel #osenhordosaneis
+
+## 091 — Por que esconder a vassoura no Natal?
+- **Vídeo:** [videos/091-por-que-esconder-a-vassoura-no-natal/091-por-que-esconder-a-vassoura-no-natal.mp4](videos/091-por-que-esconder-a-vassoura-no-natal/091-por-que-esconder-a-vassoura-no-natal.mp4)
+- **Capa:** [videos/091-por-que-esconder-a-vassoura-no-natal/091-por-que-esconder-a-vassoura-no-natal-capa.jpg](videos/091-por-que-esconder-a-vassoura-no-natal/091-por-que-esconder-a-vassoura-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/091-por-que-esconder-a-vassoura-no-natal.md](roteiros/091-por-que-esconder-a-vassoura-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música de domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Noruega, o folclore manda guardar a vassoura na véspera de Natal 🧹🌙 Você esconderia a sua? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #noruega #folclore #tradicoesdenatal
+
+## 092 — O caldeirão de moedas do Natal
+- **Vídeo:** [videos/092-o-caldeirao-de-moedas-do-natal/092-o-caldeirao-de-moedas-do-natal.mp4](videos/092-o-caldeirao-de-moedas-do-natal/092-o-caldeirao-de-moedas-do-natal.mp4)
+- **Capa:** [videos/092-o-caldeirao-de-moedas-do-natal/092-o-caldeirao-de-moedas-do-natal-capa.jpg](videos/092-o-caldeirao-de-moedas-do-natal/092-o-caldeirao-de-moedas-do-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/092-o-caldeirao-de-moedas-do-natal.md](roteiros/092-o-caldeirao-de-moedas-do-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música de domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Um capitão sem dinheiro, uma panela no cais e uma ceia para mais de mil pessoas 🍲🎄 Você já colocou uma moeda num desses? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #solidariedade #historia #tradicoesdenatal
+
+## 093 — Pedir abrigo de porta em porta no Natal?
+- **Vídeo:** [videos/093-pedir-abrigo-de-porta-em-porta/093-pedir-abrigo-de-porta-em-porta.mp4](videos/093-pedir-abrigo-de-porta-em-porta/093-pedir-abrigo-de-porta-em-porta.mp4)
+- **Capa:** [videos/093-pedir-abrigo-de-porta-em-porta/093-pedir-abrigo-de-porta-em-porta-capa.jpg](videos/093-pedir-abrigo-de-porta-em-porta/093-pedir-abrigo-de-porta-em-porta-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/093-pedir-abrigo-de-porta-em-porta.md](roteiros/093-pedir-abrigo-de-porta-em-porta.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música de domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No México, o Natal começa batendo na porta: são nove noites de Posadas 🚪🪅 E você, abriria? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #mexico #lasposadas #tradicoesdenatal
