@@ -24,7 +24,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 016 | Uma guirlanda com mais de 20 velas? | Coroa do Advento (Wichern, Hamburgo, 1839) | 47,7 s | 23/12/2026 | Sim, 23/12/2026 20:14 |
 | 017 | Beijo debaixo de uma planta parasita? | O beijo sob o visco | 53 s | 23/12/2026 | Sim, 23/12/2026 20:44 |
 | 018 | Eram 3 reis? A Bíblia não diz isso | Os Reis Magos | 49,2 s | 23/12/2026 | Sim, 23/12/2026 21:13 |
-| 019 | A estrela de Belém: o que era? | Hipóteses sobre a estrela de Belém | 51,4 s | 23/12/2026 | Não |
+| 019 | A estrela de Belém: o que era? | Hipóteses sobre a estrela de Belém | 51,4 s | 23/12/2026 | Sim, 23/12/2026 21:43 |
 | 020 | Por que Missa do Galo? | Nome da Missa do Galo | 48,4 s | 23/12/2026 | Não |
 | 021 | A velhinha que voa no Natal italiano | La Befana | 49,2 s | 23/12/2026 | Não |
 | 022 | O panetone nasceu de um erro? | Origem do panetone | 59,6 s | 23/12/2026 | Não |
