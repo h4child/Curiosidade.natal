@@ -102,6 +102,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 087 | Um boneco fazendo cocô no presépio? | O caganer, o boneco do presépio catalão | 50,3 s | Revisado (sem aprovação) | Não |
 | 088 | O gato que come quem não ganha roupa | O Gato de Natal da Islândia (Jólakötturinn) | 47,6 s | Revisado (sem aprovação) | Não |
 | 089 | Mingau para um duende no Natal? | O mingau de Natal para o nisse/tomte na Escandinávia | 43,4 s | Revisado (sem aprovação) | Não |
+| 084 | O telescópio que partiu no Natal | Lançamento do telescópio James Webb em 25/12/2021 | 49,9 s | Revisado (sem aprovação) | Não |
+| 085 | A árvore mais famosa começou numa obra? | Árvore de Natal do Rockefeller Center (1931) | 55,8 s | Revisado (sem aprovação) | Não |
+| 086 | O rei que começou uma tradição? | Primeira mensagem de Natal de um rei pelo rádio (George V, 1932) | 54,2 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1270,3 +1273,36 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Na Escandinávia, o mingau de Natal também vai para o nisse, e é bom não esquecer a manteiga 🥣🧈 O que se deixa para o visitante de Natal na sua casa? Conta nos comentários, curte e segue para mais curiosidades de Natal!
 > #natal #curiosidades #curiosidadesdenatal #escandinavia #nisse
+
+## 084 — O telescópio que partiu no Natal
+- **Vídeo:** [videos/084-o-telescopio-que-partiu-no-natal/084-o-telescopio-que-partiu-no-natal.mp4](videos/084-o-telescopio-que-partiu-no-natal/084-o-telescopio-que-partiu-no-natal.mp4)
+- **Capa:** [videos/084-o-telescopio-que-partiu-no-natal/084-o-telescopio-que-partiu-no-natal-capa.jpg](videos/084-o-telescopio-que-partiu-no-natal/084-o-telescopio-que-partiu-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/084-o-telescopio-que-partiu-no-natal.md](roteiros/084-o-telescopio-que-partiu-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Legenda para postar:**
+
+> O maior telescópio já lançado ao espaço saiu da Terra no dia de Natal 🔭🎄 O que você pediria para o James Webb fotografar? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #jameswebb #espaco
+
+## 085 — A árvore mais famosa começou numa obra?
+- **Vídeo:** [videos/085-a-arvore-mais-famosa-comecou-numa-obra/085-a-arvore-mais-famosa-comecou-numa-obra.mp4](videos/085-a-arvore-mais-famosa-comecou-numa-obra/085-a-arvore-mais-famosa-comecou-numa-obra.mp4)
+- **Capa:** [videos/085-a-arvore-mais-famosa-comecou-numa-obra/085-a-arvore-mais-famosa-comecou-numa-obra-capa.jpg](videos/085-a-arvore-mais-famosa-comecou-numa-obra/085-a-arvore-mais-famosa-comecou-numa-obra-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/085-a-arvore-mais-famosa-comecou-numa-obra.md](roteiros/085-a-arvore-mais-famosa-comecou-numa-obra.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Legenda para postar:**
+
+> A árvore de Natal mais famosa de Nova York começou com uma vaquinha de operários 🎄🏗️ Que enfeite da sua casa você colocaria nela? Comenta, deixa o like e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #novayork #arvoredenatal
+
+## 086 — O rei que começou uma tradição?
+- **Vídeo:** [videos/086-o-rei-que-comecou-uma-tradicao/086-o-rei-que-comecou-uma-tradicao.mp4](videos/086-o-rei-que-comecou-uma-tradicao/086-o-rei-que-comecou-uma-tradicao.mp4)
+- **Capa:** [videos/086-o-rei-que-comecou-uma-tradicao/086-o-rei-que-comecou-uma-tradicao-capa.jpg](videos/086-o-rei-que-comecou-uma-tradicao/086-o-rei-que-comecou-uma-tradicao-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/086-o-rei-que-comecou-uma-tradicao.md](roteiros/086-o-rei-que-comecou-uma-tradicao.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Legenda para postar:**
+
+> Em 1932 um rei falou pelo rádio no Natal, com um texto escrito pelo autor de O Livro da Selva 📻👑 O que você diria ao mundo neste Natal? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #historia #radio
