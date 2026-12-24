@@ -92,6 +92,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 076 | Uma loteria de Natal cantada? | El Gordo, a Loteria de Natal da Espanha (desde 1812) | 45,7 s | Revisado (sem aprovação) | Não |
 | 077 | Um cavalo-caveira no Natal? | Mari Lwyd, costume de Natal e Ano-Novo do País de Gales | 46,0 s | Revisado (sem aprovação) | Não |
 | 078 | Na Holanda, ele chega de barco? | A chegada do Sinterklaas de barco a vapor na Holanda | 41,7 s | Revisado (sem aprovação) | Não |
+| 097 | Por que esta porta é tão baixinha? | A Porta da Humildade da Basílica da Natividade, em Belém | 42,6 s | Revisado (sem aprovação) | Não |
+| 098 | Achou uma fava no bolo? | Bolo-rei: a fava, o brinde e a tradição de pagar o próximo bolo | 44,4 s | Revisado (sem aprovação) | Não |
+| 099 | A cabana que criou a terra do Papai Noel? | Rovaniemi e a cabana feita para Eleanor Roosevelt (1950) | 48,1 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1140,3 +1143,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Trenó? Na Holanda, o Sinterklaas chega de barco 🚢🎁 Você prefere presente de barco ou de trenó? Comenta aqui!
 > #natal #curiosidades #curiosidadesdenatal #holanda #sinterklaas
+
+## 097 — Por que esta porta é tão baixinha?
+- **Vídeo:** [videos/097-por-que-esta-porta-e-tao-baixinha/097-por-que-esta-porta-e-tao-baixinha.mp4](videos/097-por-que-esta-porta-e-tao-baixinha/097-por-que-esta-porta-e-tao-baixinha.mp4)
+- **Capa:** [videos/097-por-que-esta-porta-e-tao-baixinha/097-por-que-esta-porta-e-tao-baixinha-capa.jpg](videos/097-por-que-esta-porta-e-tao-baixinha/097-por-que-esta-porta-e-tao-baixinha-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/097-por-que-esta-porta-e-tao-baixinha.md](roteiros/097-por-que-esta-porta-e-tao-baixinha.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música de caixinha e efeitos feitos por código.
+- **Legenda para postar:**
+
+> A porta de uma das igrejas mais antigas do mundo obriga todo mundo a se abaixar 🚪🎄 Você gostaria de passar por ela? Comenta aqui, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #belem #historia
+
+## 098 — Achou uma fava no bolo?
+- **Vídeo:** [videos/098-achou-uma-fava-no-bolo/098-achou-uma-fava-no-bolo.mp4](videos/098-achou-uma-fava-no-bolo/098-achou-uma-fava-no-bolo.mp4)
+- **Capa:** [videos/098-achou-uma-fava-no-bolo/098-achou-uma-fava-no-bolo-capa.jpg](videos/098-achou-uma-fava-no-bolo/098-achou-uma-fava-no-bolo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/098-achou-uma-fava-no-bolo.md](roteiros/098-achou-uma-fava-no-bolo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música de caixinha e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No bolo-rei, achar a fava tem um preço 👑🎄 Você já tirou a fava? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #bolorei #portugal
+
+## 099 — A cabana que criou a terra do Papai Noel?
+- **Vídeo:** [videos/099-a-cabana-que-criou-a-terra-do-papai-noel/099-a-cabana-que-criou-a-terra-do-papai-noel.mp4](videos/099-a-cabana-que-criou-a-terra-do-papai-noel/099-a-cabana-que-criou-a-terra-do-papai-noel.mp4)
+- **Capa:** [videos/099-a-cabana-que-criou-a-terra-do-papai-noel/099-a-cabana-que-criou-a-terra-do-papai-noel-capa.jpg](videos/099-a-cabana-que-criou-a-terra-do-papai-noel/099-a-cabana-que-criou-a-terra-do-papai-noel-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/099-a-cabana-que-criou-a-terra-do-papai-noel.md](roteiros/099-a-cabana-que-criou-a-terra-do-papai-noel.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música de caixinha e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma cabana feita em cerca de duas semanas ajudou a criar a terra do Papai Noel 🎅🏻✉️ Você mandaria uma carta para lá? Comenta, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #papainoel #finlandia #rovaniemi
