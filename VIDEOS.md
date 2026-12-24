@@ -125,6 +125,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 117 | Essa música não era de Natal? | "Carol of the Bells": o canto ucraniano de Ano-Novo "Shchedryk" (Leontovych, 1916) | 50,8 s | Revisado (sem aprovação) | Não |
 | 118 | O código do Papai Noel é uma risada? | H0H 0H0, o código postal do Papai Noel no Canadá | 42,8 s | Revisado (sem aprovação) | Não |
 | 119 | A feira de Natal que vendia carne? | Striezelmarkt de Dresden: a feira de Natal citada desde 1434 | 45,7 s | Revisado (sem aprovação) | Não |
+| 120 | A caçada de Natal que virou contagem de aves | A contagem de aves de Natal que substituiu uma caçada (Frank Chapman, 1900) | 51,3 s | Revisado (sem aprovação) | Não |
+| 121 | O Brasil quis trocar o Papai Noel? | Vovô Índio, o "Papai Noel brasileiro" dos anos 1930 | 48,3 s | Revisado (sem aprovação) | Não |
+| 122 | Existe escola de Papai Noel? | A escola de Papai Noel de Charles W. Howard (1937) | 48,5 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1566,3 +1569,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Uma das feiras de Natal mais antigas da Alemanha começou vendendo só carne 🍖🎄 Quem você levaria para passear nela? Marca aqui, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #dresden #feiradenatal
+
+## 120 — A caçada de Natal que virou contagem de aves
+- **Vídeo:** [videos/120-a-cacada-de-natal-que-virou-contagem-de-aves/120-a-cacada-de-natal-que-virou-contagem-de-aves.mp4](videos/120-a-cacada-de-natal-que-virou-contagem-de-aves/120-a-cacada-de-natal-que-virou-contagem-de-aves.mp4)
+- **Capa:** [videos/120-a-cacada-de-natal-que-virou-contagem-de-aves/120-a-cacada-de-natal-que-virou-contagem-de-aves-capa.jpg](videos/120-a-cacada-de-natal-que-virou-contagem-de-aves/120-a-cacada-de-natal-que-virou-contagem-de-aves-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/120-a-cacada-de-natal-que-virou-contagem-de-aves.md](roteiros/120-a-cacada-de-natal-que-virou-contagem-de-aves.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia tradicional de domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> A caçada de Natal que virou contagem de aves 🐦🎄 E aí: que passarinho aparece perto da sua casa? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #aves #natureza
+
+## 121 — O Brasil quis trocar o Papai Noel?
+- **Vídeo:** [videos/121-o-brasil-quis-trocar-o-papai-noel/121-o-brasil-quis-trocar-o-papai-noel.mp4](videos/121-o-brasil-quis-trocar-o-papai-noel/121-o-brasil-quis-trocar-o-papai-noel.mp4)
+- **Capa:** [videos/121-o-brasil-quis-trocar-o-papai-noel/121-o-brasil-quis-trocar-o-papai-noel-capa.jpg](videos/121-o-brasil-quis-trocar-o-papai-noel/121-o-brasil-quis-trocar-o-papai-noel-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/121-o-brasil-quis-trocar-o-papai-noel.md](roteiros/121-o-brasil-quis-trocar-o-papai-noel.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia tradicional de domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O Brasil já tentou trocar o Papai Noel pelo Vovô Índio 🎅🌿 Você daria uma chance a ele? Responde nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #historiadobrasil #papainoel
+
+## 122 — Existe escola de Papai Noel?
+- **Vídeo:** [videos/122-existe-escola-de-papai-noel/122-existe-escola-de-papai-noel.mp4](videos/122-existe-escola-de-papai-noel/122-existe-escola-de-papai-noel.mp4)
+- **Capa:** [videos/122-existe-escola-de-papai-noel/122-existe-escola-de-papai-noel-capa.jpg](videos/122-existe-escola-de-papai-noel/122-existe-escola-de-papai-noel-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/122-existe-escola-de-papai-noel.md](roteiros/122-existe-escola-de-papai-noel.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia tradicional de domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Tem escola para aprender a ser Papai Noel, desde 1937 🎅🎓 Você passaria nessa escola? Diz aí nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #papainoel #escoladepapainoel
