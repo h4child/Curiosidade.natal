@@ -61,7 +61,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 053 | O selo que construiu um hospital? | Selo de Natal contra a tuberculose (Dinamarca, 1904) | 51,0 s | 24/12/2026 | Sim, 24/12/2026 18:41 |
 | 054 | O Aleluia do Natal é de Páscoa? | O "Aleluia" de Händel (estreia em Dublin, 1742) | 51,7 s | 24/12/2026 | Sim, 24/12/2026 19:02 |
 | 055 | Um presépio feito de rabanete? | Noite dos Rabanetes (Oaxaca, México, 23/12) | 48,7 s | 24/12/2026 | Sim, 24/12/2026 19:21 |
-| 056 | Boxing Day: o dia das caixas? | Boxing Day, o 26 de dezembro | 51,8 s | 24/12/2026 | Não |
+| 056 | Boxing Day: o dia das caixas? | Boxing Day, o 26 de dezembro | 51,8 s | 24/12/2026 | Sim, 24/12/2026 19:41 |
 | 057 | Papai Noel mora no Polo Norte? | Origem da casa do Papai Noel no Polo Norte (Thomas Nast, 1866) | 51,5 s | 24/12/2026 | Não |
 | 058 | A chuva de prata já foi perigosa? | A chuva de prata da árvore: prata, chumbo e plástico | 50,0 s | 24/12/2026 | Não |
 | 059 | Por que o Natal é vermelho e verde? | Origem das cores vermelho e verde | 49,5 s | 24/12/2026 | Não |
