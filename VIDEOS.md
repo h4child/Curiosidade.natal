@@ -105,6 +105,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 084 | O telescópio que partiu no Natal | Lançamento do telescópio James Webb em 25/12/2021 | 49,9 s | Revisado (sem aprovação) | Não |
 | 085 | A árvore mais famosa começou numa obra? | Árvore de Natal do Rockefeller Center (1931) | 55,8 s | Revisado (sem aprovação) | Não |
 | 086 | O rei que começou uma tradição? | Primeira mensagem de Natal de um rei pelo rádio (George V, 1932) | 54,2 s | Revisado (sem aprovação) | Não |
+| 103 | "Então é Natal" era um protesto? | A música "Então é Natal": original de Lennon e Yoko (1971) e versão de Simone (1995) | 47,2 s | Revisado (sem aprovação) | Não |
+| 104 | Quando desmontar a árvore de Natal? | O Dia de Reis, a Candelária e quando desmontar a árvore | 46,1 s | Revisado (sem aprovação) | Não |
+| 105 | O bom rei Venceslau não era rei? | A canção Good King Wenceslas e o duque Venceslau da Boêmia | 51,3 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1306,3 +1309,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Em 1932 um rei falou pelo rádio no Natal, com um texto escrito pelo autor de O Livro da Selva 📻👑 O que você diria ao mundo neste Natal? Conta aqui, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #historia #radio
+
+## 103 — "Então é Natal" era um protesto?
+- **Vídeo:** [videos/103-entao-e-natal-era-um-protesto/103-entao-e-natal-era-um-protesto.mp4](videos/103-entao-e-natal-era-um-protesto/103-entao-e-natal-era-um-protesto.mp4)
+- **Capa:** [videos/103-entao-e-natal-era-um-protesto/103-entao-e-natal-era-um-protesto-capa.jpg](videos/103-entao-e-natal-era-um-protesto/103-entao-e-natal-era-um-protesto-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/103-entao-e-natal-era-um-protesto.md](roteiros/103-entao-e-natal-era-um-protesto.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Aquela música de Natal que toca em todo lugar começou como um recado contra a guerra 🎄☮️ E você, o que fez de bom este ano? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #entaoenatal #musica
+
+## 104 — Quando desmontar a árvore de Natal?
+- **Vídeo:** [videos/104-quando-desmontar-a-arvore-de-natal/104-quando-desmontar-a-arvore-de-natal.mp4](videos/104-quando-desmontar-a-arvore-de-natal/104-quando-desmontar-a-arvore-de-natal.mp4)
+- **Capa:** [videos/104-quando-desmontar-a-arvore-de-natal/104-quando-desmontar-a-arvore-de-natal-capa.jpg](videos/104-quando-desmontar-a-arvore-de-natal/104-quando-desmontar-a-arvore-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/104-quando-desmontar-a-arvore-de-natal.md](roteiros/104-quando-desmontar-a-arvore-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Árvore montada depois de 6 de janeiro dá azar? 🎄📅 Na Inglaterra medieval os enfeites podiam ficar até fevereiro. Quando a sua vai embora? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #diadereis #arvoredenatal
+
+## 105 — O bom rei Venceslau não era rei?
+- **Vídeo:** [videos/105-o-bom-rei-venceslau-nao-era-rei/105-o-bom-rei-venceslau-nao-era-rei.mp4](videos/105-o-bom-rei-venceslau-nao-era-rei/105-o-bom-rei-venceslau-nao-era-rei.mp4)
+- **Capa:** [videos/105-o-bom-rei-venceslau-nao-era-rei/105-o-bom-rei-venceslau-nao-era-rei-capa.jpg](videos/105-o-bom-rei-venceslau-nao-era-rei/105-o-bom-rei-venceslau-nao-era-rei-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/105-o-bom-rei-venceslau-nao-era-rei.md](roteiros/105-o-bom-rei-venceslau-nao-era-rei.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O "bom rei Venceslau" da canção de Natal era, na verdade, um duque 👑❄️ Quem você ajudaria neste Natal? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #venceslau #historia
