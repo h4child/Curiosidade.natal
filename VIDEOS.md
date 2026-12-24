@@ -137,6 +137,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 129 | Por que um passarinho no Natal? | O robin nos cartões de Natal e a lenda dos carteiros de vermelho (Inglaterra vitoriana) | 50,8 s | Revisado (sem aprovação) | Não |
 | 130 | Presentes que caem do céu? | Operation Christmas Drop: presentes de paraquedas no Pacífico desde 1952 | 52,1 s | Revisado (sem aprovação) | Não |
 | 131 | A árvore do Vaticano é tão nova? | A árvore de Natal da Praça de São Pedro, desde 1982 | 45,0 s | Revisado (sem aprovação) | Não |
+| 132 | Queimaram o Papai Noel? | O Papai Noel queimado em frente à catedral de Dijon (França, 1951) | 52 s | Revisado (sem aprovação) | Não |
+| 133 | Um prato vazio na ceia? | Wigilia: o lugar para o visitante inesperado (Polônia) | 47,2 s | Revisado (sem aprovação) | Não |
+| 134 | O Natal começa com fogo? | Noche de las Velitas, 7 de dezembro (Colômbia) | 48,4 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1722,3 +1725,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > A árvore de Natal da Praça de São Pedro é bem mais nova do que muita gente imagina 🎄⛪ Na sua casa, quem monta a árvore? Marca essa pessoa, curte o vídeo e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #arvoredenatal #vaticano
+
+## 132 — Queimaram o Papai Noel?
+- **Vídeo:** [videos/132-queimaram-o-papai-noel/132-queimaram-o-papai-noel.mp4](videos/132-queimaram-o-papai-noel/132-queimaram-o-papai-noel.mp4)
+- **Capa:** [videos/132-queimaram-o-papai-noel/132-queimaram-o-papai-noel-capa.jpg](videos/132-queimaram-o-papai-noel/132-queimaram-o-papai-noel-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/132-queimaram-o-papai-noel.md](roteiros/132-queimaram-o-papai-noel.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia própria e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Em 1951, o Papai Noel foi parar na fogueira na porta de uma catedral francesa 🔥🎅 Até que idade você acreditou nele? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #papainoel #franca #historia
+
+## 133 — Um prato vazio na ceia?
+- **Vídeo:** [videos/133-o-prato-vazio-da-ceia/133-o-prato-vazio-da-ceia.mp4](videos/133-o-prato-vazio-da-ceia/133-o-prato-vazio-da-ceia.mp4)
+- **Capa:** [videos/133-o-prato-vazio-da-ceia/133-o-prato-vazio-da-ceia-capa.jpg](videos/133-o-prato-vazio-da-ceia/133-o-prato-vazio-da-ceia-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/133-o-prato-vazio-da-ceia.md](roteiros/133-o-prato-vazio-da-ceia.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Polônia tem um prato na ceia que fica esperando alguém 🍽️✨ Quem você convidaria? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #polonia #wigilia #ceiadenatal
+
+## 134 — O Natal começa com fogo?
+- **Vídeo:** [videos/134-o-natal-que-comeca-com-velas/134-o-natal-que-comeca-com-velas.mp4](videos/134-o-natal-que-comeca-com-velas/134-o-natal-que-comeca-com-velas.mp4)
+- **Capa:** [videos/134-o-natal-que-comeca-com-velas/134-o-natal-que-comeca-com-velas-capa.jpg](videos/134-o-natal-que-comeca-com-velas/134-o-natal-que-comeca-com-velas-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/134-o-natal-que-comeca-com-velas.md](roteiros/134-o-natal-que-comeca-com-velas.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia própria e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Colômbia, o Natal se anuncia com milhares de velinhas 🕯️ Que luz marca o começo do Natal na sua casa? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #colombia #nochedelasvelitas #tradicoes
