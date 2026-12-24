@@ -59,7 +59,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 051 | Você já viu um Chester vivo? | A ave Chester da ceia brasileira | 44,7 s | 24/12/2026 | Sim, 24/12/2026 18:39 |
 | 052 | O presente de Natal que estoura | Christmas cracker e Tom Smith | 44,4 s | 24/12/2026 | Sim, 24/12/2026 18:40 |
 | 053 | O selo que construiu um hospital? | Selo de Natal contra a tuberculose (Dinamarca, 1904) | 51,0 s | 24/12/2026 | Sim, 24/12/2026 18:41 |
-| 054 | O Aleluia do Natal é de Páscoa? | O "Aleluia" de Händel (estreia em Dublin, 1742) | 51,7 s | 24/12/2026 | Não |
+| 054 | O Aleluia do Natal é de Páscoa? | O "Aleluia" de Händel (estreia em Dublin, 1742) | 51,7 s | 24/12/2026 | Sim, 24/12/2026 19:02 |
 | 055 | Um presépio feito de rabanete? | Noite dos Rabanetes (Oaxaca, México, 23/12) | 48,7 s | 24/12/2026 | Não |
 | 056 | Boxing Day: o dia das caixas? | Boxing Day, o 26 de dezembro | 51,8 s | 24/12/2026 | Não |
 | 057 | Papai Noel mora no Polo Norte? | Origem da casa do Papai Noel no Polo Norte (Thomas Nast, 1866) | 51,5 s | 24/12/2026 | Não |
