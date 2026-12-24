@@ -134,6 +134,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 126 | Natal com torcida de cor? | O Pastoril do Nordeste: cordão azul e cordão encarnado | 46,3 s | Revisado (sem aprovação) | Não |
 | 127 | O Natal que se planta? | O trigo de Santa Bárbara, plantado em 4/12 para o Natal (Provença e Líbano) | 48,8 s | Revisado (sem aprovação) | Não |
 | 128 | Natal com coração partido? | O Tannenbaum: a canção do pinheiro já falou de um amor infiel | 50,6 s | Revisado (sem aprovação) | Não |
+| 129 | Por que um passarinho no Natal? | O robin nos cartões de Natal e a lenda dos carteiros de vermelho (Inglaterra vitoriana) | 50,8 s | Revisado (sem aprovação) | Não |
+| 130 | Presentes que caem do céu? | Operation Christmas Drop: presentes de paraquedas no Pacífico desde 1952 | 52,1 s | Revisado (sem aprovação) | Não |
+| 131 | A árvore do Vaticano é tão nova? | A árvore de Natal da Praça de São Pedro, desde 1982 | 45,0 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1683,3 +1686,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Essa canção do pinheiro já contou uma desilusão amorosa 💔🎄 Sabe cantar "O Tannenbaum"? Diz nos comentários, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #otannenbaum #musicadenatal
+
+## 129 — Por que um passarinho no Natal?
+- **Vídeo:** [videos/129-por-que-um-passarinho-no-cartao-de-natal/129-por-que-um-passarinho-no-cartao-de-natal.mp4](videos/129-por-que-um-passarinho-no-cartao-de-natal/129-por-que-um-passarinho-no-cartao-de-natal.mp4)
+- **Capa:** [videos/129-por-que-um-passarinho-no-cartao-de-natal/129-por-que-um-passarinho-no-cartao-de-natal-capa.jpg](videos/129-por-que-um-passarinho-no-cartao-de-natal/129-por-que-um-passarinho-no-cartao-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/129-por-que-um-passarinho-no-cartao-de-natal.md](roteiros/129-por-que-um-passarinho-no-cartao-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Deck the Halls" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Tem um passarinho em muito cartão de Natal, e a explicação pode estar nos carteiros 🐦✉️ Para quem você mandaria um cartão? Marca a pessoa, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #cartaodenatal #historia
+
+## 130 — Presentes que caem do céu?
+- **Vídeo:** [videos/130-presentes-que-caem-de-paraquedas/130-presentes-que-caem-de-paraquedas.mp4](videos/130-presentes-que-caem-de-paraquedas/130-presentes-que-caem-de-paraquedas.mp4)
+- **Capa:** [videos/130-presentes-que-caem-de-paraquedas/130-presentes-que-caem-de-paraquedas-capa.jpg](videos/130-presentes-que-caem-de-paraquedas/130-presentes-que-caem-de-paraquedas-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/130-presentes-que-caem-de-paraquedas.md](roteiros/130-presentes-que-caem-de-paraquedas.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Lá em ilhas remotas do Pacífico, tem presente de Natal chegando de paraquedas 🪂🎁 O que você colocaria na caixa? Conta aqui, deixa o like e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #solidariedade #historia
+
+## 131 — A árvore do Vaticano é tão nova?
+- **Vídeo:** [videos/131-a-arvore-do-vaticano-so-chegou-em-1982/131-a-arvore-do-vaticano-so-chegou-em-1982.mp4](videos/131-a-arvore-do-vaticano-so-chegou-em-1982/131-a-arvore-do-vaticano-so-chegou-em-1982.mp4)
+- **Capa:** [videos/131-a-arvore-do-vaticano-so-chegou-em-1982/131-a-arvore-do-vaticano-so-chegou-em-1982-capa.jpg](videos/131-a-arvore-do-vaticano-so-chegou-em-1982/131-a-arvore-do-vaticano-so-chegou-em-1982-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/131-a-arvore-do-vaticano-so-chegou-em-1982.md](roteiros/131-a-arvore-do-vaticano-so-chegou-em-1982.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Adeste Fideles" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> A árvore de Natal da Praça de São Pedro é bem mais nova do que muita gente imagina 🎄⛪ Na sua casa, quem monta a árvore? Marca essa pessoa, curte o vídeo e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #arvoredenatal #vaticano
