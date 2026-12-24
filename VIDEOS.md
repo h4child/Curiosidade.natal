@@ -37,7 +37,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 029 | A flor do Natal não é flor? | A poinsétia | 55,5 s | 23/12/2026 | Sim, 24/12/2026 11:42 |
 | 030 | O livro que mudou o Natal? | Um Conto de Natal, de Dickens (1843) | 63,4 s | 23/12/2026 | Sim, 24/12/2026 12:02 |
 | 031 | O balé de Natal que não fez sucesso? | O Quebra-Nozes | 58,6 s | 23/12/2026 | Sim, 24/12/2026 12:21 |
-| 032 | O companheiro sombrio de São Nicolau | Krampus | 53,8 s | 23/12/2026 | Não |
+| 032 | O companheiro sombrio de São Nicolau | Krampus | 53,8 s | 23/12/2026 | Sim, 24/12/2026 12:42 |
 | 033 | O Natal mais longe da Terra | Apollo 8 em órbita da Lua (1968) | 56,9 s | 23/12/2026 | Não |
 | 034 | Natal de chinelo na praia? | Natal no verão da Austrália | 55,9 s | 24/12/2026 | Não |
 | 035 | Frango frito na ceia de Natal? | Natal no Japão e o frango frito (KFC, 1974) | 53,4 s | 24/12/2026 | Não |
