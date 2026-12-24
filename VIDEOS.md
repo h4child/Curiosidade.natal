@@ -111,6 +111,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 103 | "Então é Natal" era um protesto? | A música "Então é Natal": original de Lennon e Yoko (1971) e versão de Simone (1995) | 47,2 s | 24/12/2026 | Não |
 | 104 | Quando desmontar a árvore de Natal? | O Dia de Reis, a Candelária e quando desmontar a árvore | 46,1 s | 24/12/2026 | Não |
 | 105 | O bom rei Venceslau não era rei? | A canção Good King Wenceslas e o duque Venceslau da Boêmia | 51,3 s | 24/12/2026 | Não |
+| 111 | Onde o Natal chega primeiro? | Kiritimati, onde o Natal chega primeiro | 54,5 s | Revisado (sem aprovação) | Não |
+| 112 | O filme de Natal que foi um fracasso? | A Felicidade Não se Compra (1946): do fracasso à tradição | 59,6 s | Revisado (sem aprovação) | Não |
+| 113 | O chocotone nasceu no Brasil? | O Chocottone, criado no Brasil em 1978 | 52,6 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1384,3 +1387,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > "Os Doze Dias de Natal" escondia um código secreto? Não há prova disso 🔐🍐 Você decoraria os doze presentes? Conta nos comentários, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #musicadenatal #dozediasdenatal
+
+## 111 — Onde o Natal chega primeiro?
+- **Vídeo:** [videos/111-onde-o-natal-chega-primeiro/111-onde-o-natal-chega-primeiro.mp4](videos/111-onde-o-natal-chega-primeiro/111-onde-o-natal-chega-primeiro.mp4)
+- **Capa:** [videos/111-onde-o-natal-chega-primeiro/111-onde-o-natal-chega-primeiro-capa.jpg](videos/111-onde-o-natal-chega-primeiro/111-onde-o-natal-chega-primeiro-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/111-onde-o-natal-chega-primeiro.md](roteiros/111-onde-o-natal-chega-primeiro.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O Natal começa numa ilha do Pacífico chamada… Kiritimati, que é "Christmas" na língua local 🎄🏝️ Para quem você daria o primeiro feliz Natal? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #kiribati #mundo
+
+## 112 — O filme de Natal que foi um fracasso?
+- **Vídeo:** [videos/112-o-filme-de-natal-que-foi-um-fracasso/112-o-filme-de-natal-que-foi-um-fracasso.mp4](videos/112-o-filme-de-natal-que-foi-um-fracasso/112-o-filme-de-natal-que-foi-um-fracasso.mp4)
+- **Capa:** [videos/112-o-filme-de-natal-que-foi-um-fracasso/112-o-filme-de-natal-que-foi-um-fracasso-capa.jpg](videos/112-o-filme-de-natal-que-foi-um-fracasso/112-o-filme-de-natal-que-foi-um-fracasso-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/112-o-filme-de-natal-que-foi-um-fracasso.md](roteiros/112-o-filme-de-natal-que-foi-um-fracasso.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Esse clássico de Natal deu prejuízo quando estreou, e só virou tradição anos depois 🎬❄️ Qual filme não pode faltar no seu Natal? Conta aqui, deixa o like e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #filmesdenatal #cinema
+
+## 113 — O chocotone nasceu no Brasil?
+- **Vídeo:** [videos/113-o-chocotone-nasceu-no-brasil/113-o-chocotone-nasceu-no-brasil.mp4](videos/113-o-chocotone-nasceu-no-brasil/113-o-chocotone-nasceu-no-brasil.mp4)
+- **Capa:** [videos/113-o-chocotone-nasceu-no-brasil/113-o-chocotone-nasceu-no-brasil-capa.jpg](videos/113-o-chocotone-nasceu-no-brasil/113-o-chocotone-nasceu-no-brasil-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/113-o-chocotone-nasceu-no-brasil.md](roteiros/113-o-chocotone-nasceu-no-brasil.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O chocotone nasceu de um trabalho de faculdade, e o primeiro teste derreteu 🍫🎄 E aí: time panetone ou time chocotone? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #chocotone #panetone
