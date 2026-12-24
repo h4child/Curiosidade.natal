@@ -63,7 +63,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 055 | Um presépio feito de rabanete? | Noite dos Rabanetes (Oaxaca, México, 23/12) | 48,7 s | 24/12/2026 | Sim, 24/12/2026 19:21 |
 | 056 | Boxing Day: o dia das caixas? | Boxing Day, o 26 de dezembro | 51,8 s | 24/12/2026 | Sim, 24/12/2026 19:41 |
 | 057 | Papai Noel mora no Polo Norte? | Origem da casa do Papai Noel no Polo Norte (Thomas Nast, 1866) | 51,5 s | 24/12/2026 | Sim, 24/12/2026 19:47 |
-| 058 | A chuva de prata já foi perigosa? | A chuva de prata da árvore: prata, chumbo e plástico | 50,0 s | 24/12/2026 | Não |
+| 058 | A chuva de prata já foi perigosa? | A chuva de prata da árvore: prata, chumbo e plástico | 50,0 s | 24/12/2026 | Sim, 24/12/2026 20:02 |
 | 059 | Por que o Natal é vermelho e verde? | Origem das cores vermelho e verde | 49,5 s | 24/12/2026 | Não |
 | 060 | Por que há Natal em 7 de janeiro? | O Natal em 7 de janeiro e o calendário juliano | 52,8 s | 24/12/2026 | Não |
 | 061 | O que quer dizer Noel? | Origem da palavra Noel (Papai Noel) | 41,8 s | 24/12/2026 | Não |
