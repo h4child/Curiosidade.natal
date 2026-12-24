@@ -41,7 +41,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 033 | O Natal mais longe da Terra | Apollo 8 em órbita da Lua (1968) | 56,9 s | 23/12/2026 | Sim, 24/12/2026 13:02 |
 | 034 | Natal de chinelo na praia? | Natal no verão da Austrália | 55,9 s | 24/12/2026 | Sim, 24/12/2026 13:21 |
 | 035 | Frango frito na ceia de Natal? | Natal no Japão e o frango frito (KFC, 1974) | 53,4 s | 24/12/2026 | Sim, 24/12/2026 13:41 |
-| 036 | A cabra que tentam queimar | A cabra de Natal de Gävle (Suécia) | 57,2 s | 24/12/2026 | Não |
+| 036 | A cabra que tentam queimar | A cabra de Natal de Gävle (Suécia) | 57,2 s | 24/12/2026 | Sim, 24/12/2026 14:02 |
 | 037 | O tronco que solta presentes? | O Tió de Nadal da Catalunha | 46,9 s | 24/12/2026 | Não |
 | 038 | 24 portinhas até o Natal | O calendário do Advento | 57,7 s | 24/12/2026 | Não |
 | 039 | Por que damos presentes? | Origem da troca de presentes no Natal | 59,0 s | 24/12/2026 | Não |
