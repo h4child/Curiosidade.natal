@@ -119,6 +119,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 108 | Papai Noel surfista? | Os Surfing Santas de Cocoa Beach, na Flórida | 48,8 s | Revisado (sem aprovação) | Não |
 | 109 | Ceia de Natal no gelo? | O Natal de 1908 de Shackleton no platô da Antártida | 52,7 s | Revisado (sem aprovação) | Não |
 | 110 | Natal consertando o Hubble? | A missão STS-103, que consertou o Hubble no Natal de 1999 | 52,1 s | Revisado (sem aprovação) | Não |
+| 114 | O papel de presente nasceu de um imprevisto? | Folhas de forro de envelope vendidas como papel de presente (Kansas City, 1917) | 47,6 s | Revisado (sem aprovação) | Não |
+| 115 | No Havaí, o Natal soa assim? | "Mele Kalikimaka", o Feliz Natal do Havaí, e a canção de 1949 | 44,6 s | Revisado (sem aprovação) | Não |
+| 116 | Hit de Natal esperou 25 anos? | "All I Want for Christmas Is You": do lançamento (1994) ao 1º lugar da Hot 100 (2019) | 48,7 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1488,3 +1491,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > No Natal de 1999, sete astronautas estavam no espaço depois de consertar o Hubble 🔭🎄 Você passaria o Natal trabalhando lá em cima? Comenta, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #hubble #espaco
+
+## 114 — O papel de presente nasceu de um imprevisto?
+- **Vídeo:** [videos/114-papel-de-presente-nasceu-de-um-imprevisto/114-papel-de-presente-nasceu-de-um-imprevisto.mp4](videos/114-papel-de-presente-nasceu-de-um-imprevisto/114-papel-de-presente-nasceu-de-um-imprevisto.mp4)
+- **Capa:** [videos/114-papel-de-presente-nasceu-de-um-imprevisto/114-papel-de-presente-nasceu-de-um-imprevisto-capa.jpg](videos/114-papel-de-presente-nasceu-de-um-imprevisto/114-papel-de-presente-nasceu-de-um-imprevisto-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/114-papel-de-presente-nasceu-de-um-imprevisto.md](roteiros/114-papel-de-presente-nasceu-de-um-imprevisto.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O papel de presente colorido pegou depois de um estoque acabar no meio do Natal 🎁 E você: abre com cuidado ou rasga tudo? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #presente #hallmark
+
+## 115 — No Havaí, o Natal soa assim?
+- **Vídeo:** [videos/115-o-feliz-natal-do-havai/115-o-feliz-natal-do-havai.mp4](videos/115-o-feliz-natal-do-havai/115-o-feliz-natal-do-havai.mp4)
+- **Capa:** [videos/115-o-feliz-natal-do-havai/115-o-feliz-natal-do-havai-capa.jpg](videos/115-o-feliz-natal-do-havai/115-o-feliz-natal-do-havai-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/115-o-feliz-natal-do-havai.md](roteiros/115-o-feliz-natal-do-havai.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Mele Kalikimaka! 🌺🎄 É assim que o Feliz Natal ficou no Havaí. Conseguiu falar? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #havai #melekalikimaka
+
+## 116 — Hit de Natal esperou 25 anos?
+- **Vídeo:** [videos/116-o-sucesso-de-natal-que-demorou-25-anos/116-o-sucesso-de-natal-que-demorou-25-anos.mp4](videos/116-o-sucesso-de-natal-que-demorou-25-anos/116-o-sucesso-de-natal-que-demorou-25-anos.mp4)
+- **Capa:** [videos/116-o-sucesso-de-natal-que-demorou-25-anos/116-o-sucesso-de-natal-que-demorou-25-anos-capa.jpg](videos/116-o-sucesso-de-natal-que-demorou-25-anos/116-o-sucesso-de-natal-que-demorou-25-anos-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/116-o-sucesso-de-natal-que-demorou-25-anos.md](roteiros/116-o-sucesso-de-natal-que-demorou-25-anos.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Essa música de Natal é de 1994, mas só chegou ao 1º lugar em 2019 🎶🎄 Já ouviu este ano? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #musicadenatal #alliwantforchristmas
