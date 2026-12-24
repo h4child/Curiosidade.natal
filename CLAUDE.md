@@ -8,6 +8,7 @@ Reels/Shorts de curiosidades de Natal. Responder em português.
 - Manter `VIDEOS.md` (lista e informações dos vídeos já feitos): atualizar a cada vídeo aprovado, substituído ou publicado, e consultar antes de escolher tema.
 - Não pedir aprovação dos vídeos (pedido de 23/12/2026): criar, analisar, melhorar se precisar e enviar na `main`. Sem aprovação, a coluna "Aprovado" do `VIDEOS.md` recebe "Revisado (sem aprovação)", sem data. Desde 24/12/2026 (escolha "Publicar todos") esses vídeos também entram na fila do Instagram.
 - Todo vídeo novo pede também para seguir e curtir (pedido de 23/12/2026): na chamada final (narração e tela) e na legenda para postar, junto da pergunta ligada ao tema.
+- Padrão visual (pedido de 24/12/2026): cenas 3D do StickViral, no modelo do vídeo "O prego que erraram" (câmera contínua sem parar, personagens e cenário 3D com luz, legendas palavra por palavra, música e efeitos). Começar de um exemplo (`node tools/new-episode.mjs <nome> --example golden-spike` ou `town-square`), casar o roteiro com os tempos das palavras, conferir com `tools/framecheck.mjs` e `--camcheck`. Entregar leve (crf 27, maxrate 3M, ~15 MB). Capa com título nos 2,4 s iniciais (DejaVuSans-Bold no drawtext; a Montserrat do engine fica fina). Assunto e chamada final são do canal do pedido.
 - Vence `CHANNEL.md`, a skill e as regras v2.1 em caso de conflito (ex.: exige chamada para participação no final e proíbe inventar diálogos).
 
 ## Começo de toda sessão de vídeo
