@@ -131,6 +131,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 123 | O globo de neve veio de uma lâmpada? | O globo de neve de Erwin Perzy (Viena, por volta de 1900) | 48,6 s | Revisado (sem aprovação) | Não |
 | 124 | Árvore de Natal de 750 metros? | A árvore de luzes de Gubbio, no monte Ingino (Itália, desde 1981) | 47,2 s | Revisado (sem aprovação) | Não |
 | 125 | Essa tradição nasceu num galpão? | A Festa das Nove Lições e Canções (Truro, 1880) | 51,3 s | Revisado (sem aprovação) | Não |
+| 126 | Natal com torcida de cor? | O Pastoril do Nordeste: cordão azul e cordão encarnado | 46,3 s | Revisado (sem aprovação) | Não |
+| 127 | O Natal que se planta? | O trigo de Santa Bárbara, plantado em 4/12 para o Natal (Provença e Líbano) | 48,8 s | Revisado (sem aprovação) | Não |
+| 128 | Natal com coração partido? | O Tannenbaum: a canção do pinheiro já falou de um amor infiel | 50,6 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1644,3 +1647,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Uma celebração de Natal ouvida em vários países começou numa construção provisória de madeira 🕯️🎶 Qual canção não pode faltar para você? Comenta, curte o vídeo e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #cancoesdenatal #historia
+
+## 126 — Natal com torcida de cor?
+- **Vídeo:** [videos/126-natal-com-torcida-de-cor/126-natal-com-torcida-de-cor.mp4](videos/126-natal-com-torcida-de-cor/126-natal-com-torcida-de-cor.mp4)
+- **Capa:** [videos/126-natal-com-torcida-de-cor/126-natal-com-torcida-de-cor-capa.jpg](videos/126-natal-com-torcida-de-cor/126-natal-com-torcida-de-cor-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/126-natal-com-torcida-de-cor.md](roteiros/126-natal-com-torcida-de-cor.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Natal do Nordeste tem torcida: azul ou encarnado? 💙❤️ Escolhe o seu cordão nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #pastoril #culturapopular #nordeste
+
+## 127 — O Natal que se planta?
+- **Vídeo:** [videos/127-o-natal-que-se-planta/127-o-natal-que-se-planta.mp4](videos/127-o-natal-que-se-planta/127-o-natal-que-se-planta.mp4)
+- **Capa:** [videos/127-o-natal-que-se-planta/127-o-natal-que-se-planta-capa.jpg](videos/127-o-natal-que-se-planta/127-o-natal-que-se-planta-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/127-o-natal-que-se-planta.md](roteiros/127-o-natal-que-se-planta.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Noite Feliz" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Tem Natal que começa a ser plantado no dia 4 de dezembro 🌱 Você faria o seu trigo no ano que vem? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #santabarbara #provenca #libano
+
+## 128 — Natal com coração partido?
+- **Vídeo:** [videos/128-a-musica-do-pinheiro-e-do-coracao-partido/128-a-musica-do-pinheiro-e-do-coracao-partido.mp4](videos/128-a-musica-do-pinheiro-e-do-coracao-partido/128-a-musica-do-pinheiro-e-do-coracao-partido.mp4)
+- **Capa:** [videos/128-a-musica-do-pinheiro-e-do-coracao-partido/128-a-musica-do-pinheiro-e-do-coracao-partido-capa.jpg](videos/128-a-musica-do-pinheiro-e-do-coracao-partido/128-a-musica-do-pinheiro-e-do-coracao-partido-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/128-a-musica-do-pinheiro-e-do-coracao-partido.md](roteiros/128-a-musica-do-pinheiro-e-do-coracao-partido.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia de "O Tannenbaum" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Essa canção do pinheiro já contou uma desilusão amorosa 💔🎄 Sabe cantar "O Tannenbaum"? Diz nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #otannenbaum #musicadenatal
