@@ -39,75 +39,75 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 031 | O balé de Natal que não fez sucesso? | O Quebra-Nozes | 58,6 s | 23/12/2026 | Não |
 | 032 | O companheiro sombrio de São Nicolau | Krampus | 53,8 s | 23/12/2026 | Não |
 | 033 | O Natal mais longe da Terra | Apollo 8 em órbita da Lua (1968) | 56,9 s | 23/12/2026 | Não |
-| 034 | Natal de chinelo na praia? | Natal no verão da Austrália | 55,9 s | Revisado (sem aprovação) | Não |
-| 035 | Frango frito na ceia de Natal? | Natal no Japão e o frango frito (KFC, 1974) | 53,4 s | Revisado (sem aprovação) | Não |
-| 036 | A cabra que tentam queimar | A cabra de Natal de Gävle (Suécia) | 57,2 s | Revisado (sem aprovação) | Não |
-| 037 | O tronco que solta presentes? | O Tió de Nadal da Catalunha | 46,9 s | Revisado (sem aprovação) | Não |
-| 038 | 24 portinhas até o Natal | O calendário do Advento | 57,7 s | — | Não |
-| 039 | Por que damos presentes? | Origem da troca de presentes no Natal | 59,0 s | — | Não |
-| 040 | Um tronco que vira bolo? | O tronco de Natal (Yule log e bûche de Noël) | 52,5 s | — | Não |
-| 041 | O sino que toca 2 mil vezes no Natal? | O "Dobre do Diabo" de Dewsbury (sinos de Natal) | 51,6 s | Revisado (sem aprovação) | Não |
-| 042 | A música de Natal que vendeu 50 milhões? | A canção White Christmas | 60,6 s | Revisado (sem aprovação) | Não |
-| 043 | Este pão de Natal precisou do Papa? | O Stollen alemão e a Carta da Manteiga | 57,3 s | Revisado (sem aprovação) | Não |
-| 044 | Quem deu nome às renas? | Nomes das renas (poema de 1823) | 44,8 s | Revisado (sem aprovação) | Não |
-| 045 | A menina que perguntou pelo Papai Noel | "Sim, Virginia, existe um Papai Noel" (The Sun, 1897) | 53,2 s | Revisado (sem aprovação) | Não |
-| 046 | O X de Xmas apaga Cristo? | Origem da abreviação Xmas | 46,8 s | Revisado (sem aprovação) | Não |
-| 047 | Jingle Bells não era de Natal? | Jingle Bells não nasceu como música de Natal (1857) | 50,3 s | Revisado (sem aprovação) | Não |
-| 048 | Na Islândia são 13 Papais Noéis? | Os 13 Rapazes do Natal (Yule Lads) da Islândia | 53,8 s | Revisado (sem aprovação) | Não |
-| 049 | A árvore que a Noruega dá a Londres | A árvore de Natal de Trafalgar Square, presente de Oslo desde 1947 | 54,1 s | Revisado (sem aprovação) | Não |
-| 050 | A cidade que ganhou o nome do Natal? | Fundação de Natal (RN), 25/12/1599 | 48,3 s | Revisado (sem aprovação) | Não |
-| 051 | Você já viu um Chester vivo? | A ave Chester da ceia brasileira | 44,7 s | Revisado (sem aprovação) | Não |
-| 052 | O presente de Natal que estoura | Christmas cracker e Tom Smith | 44,4 s | Revisado (sem aprovação) | Não |
-| 053 | O selo que construiu um hospital? | Selo de Natal contra a tuberculose (Dinamarca, 1904) | 51,0 s | Revisado (sem aprovação) | Não |
-| 054 | O Aleluia do Natal é de Páscoa? | O "Aleluia" de Händel (estreia em Dublin, 1742) | 51,7 s | Revisado (sem aprovação) | Não |
-| 055 | Um presépio feito de rabanete? | Noite dos Rabanetes (Oaxaca, México, 23/12) | 48,7 s | Revisado (sem aprovação) | Não |
-| 056 | Boxing Day: o dia das caixas? | Boxing Day, o 26 de dezembro | 51,8 s | Revisado (sem aprovação) | Não |
-| 057 | Papai Noel mora no Polo Norte? | Origem da casa do Papai Noel no Polo Norte (Thomas Nast, 1866) | 51,5 s | Revisado (sem aprovação) | Não |
-| 058 | A chuva de prata já foi perigosa? | A chuva de prata da árvore: prata, chumbo e plástico | 50,0 s | Revisado (sem aprovação) | Não |
-| 059 | Por que o Natal é vermelho e verde? | Origem das cores vermelho e verde | 49,5 s | Revisado (sem aprovação) | Não |
-| 060 | Por que há Natal em 7 de janeiro? | O Natal em 7 de janeiro e o calendário juliano | 52,8 s | Revisado (sem aprovação) | Não |
-| 061 | O que quer dizer Noel? | Origem da palavra Noel (Papai Noel) | 41,8 s | Revisado (sem aprovação) | Não |
-| 062 | A Ilha Natal dos caranguejos | Christmas Island (1643) e a migração dos caranguejos vermelhos | 46,5 s | Revisado (sem aprovação) | Não |
-| 067 | Newton nasceu no Natal? | Isaac Newton nasceu em 25/12/1642 (calendário juliano) | 46,7 s | Revisado (sem aprovação) | Não |
-| 068 | O Natal que criou um imperador | Coroação de Carlos Magno no Natal do ano 800 | 42,2 s | Revisado (sem aprovação) | Não |
-| 069 | As estrelas de Natal gigantes das Filipinas | Lanternas gigantes de Natal de San Fernando (Filipinas) | 45,4 s | Revisado (sem aprovação) | Não |
-| 063 | Um picles escondido na árvore? | O enfeite de picles (Christmas pickle) | 48,8 s | Revisado (sem aprovação) | Não |
-| 064 | Aranha na árvore de Natal dá sorte? | Teias de aranha na árvore (Ucrânia) e o pavuk de palha | 44,1 s | Revisado (sem aprovação) | Não |
-| 065 | Missa de Natal de patins? | Patinatas e missas de aguinaldo (Caracas, Venezuela) | 44,0 s | Revisado (sem aprovação) | Não |
-| 066 | Por que o 13º é de Natal? | O 13º salário, a "gratificação de Natal" (Lei 4.090, de 1962) | 59,9 s | Revisado (sem aprovação) | Não |
-| 070 | O ataque na noite de Natal | Washington atravessa o rio Delaware na noite de 25/12/1776 e ataca Trenton | 62,1 s | Revisado (sem aprovação) | Não |
-| 071 | O Natal com enxurrada de livros? | Jólabókaflóð, a enxurrada de livros de Natal da Islândia | 41,2 s | Revisado (sem aprovação) | Não |
-| 072 | Árvore de Natal de escova de banheiro? | Origem da árvore de Natal artificial e a história das escovas | 54,7 s | Revisado (sem aprovação) | Não |
-| 073 | A Suécia para pra ver o Pato Donald? | O especial de Natal da Disney na TV sueca (Kalle Anka) | 48,0 s | Revisado (sem aprovação) | Não |
-| 074 | Um peixe vivo na banheira no Natal? | A carpa de Natal da República Tcheca | 48,7 s | Revisado (sem aprovação) | Não |
-| 075 | O 1º Papai Noel de loja? | James Edgar, o Papai Noel da loja de Brockton (1890) | 52,4 s | Revisado (sem aprovação) | Não |
-| 079 | Uma moeda escondida no pudim de Natal? | O Christmas pudding inglês, o Stir-up Sunday e a moeda de prata | 44,9 s | Revisado (sem aprovação) | Não |
-| 080 | O Natal com 13 sobremesas? | As treze sobremesas de Natal da Provença | 43,9 s | Revisado (sem aprovação) | Não |
-| 081 | Por que bacalhau no Natal? | O bacalhau na ceia e o jejum da véspera | 43,4 s | Revisado (sem aprovação) | Não |
-| 082 | Por que o tender se chama tender? | Origem do nome do tender (Wilson Tender-Made) | 50,1 s | Revisado (sem aprovação) | Não |
-| 083 | Torta de Natal com carne de verdade? | A mince pie inglesa, que levava carne | 47,2 s | Revisado (sem aprovação) | Não |
-| 094 | Uma bandeira que bate na sua porta? | A Folia de Reis no Brasil | 54,0 s | Revisado (sem aprovação) | Não |
-| 095 | Velas acesas na cabeça no Natal? | Dia de Santa Luzia na Suécia (13/12) | 56,2 s | Revisado (sem aprovação) | Não |
-| 096 | O primeiro show de Natal no rádio? | A transmissão de Fessenden na véspera de Natal de 1906 e as dúvidas sobre ela | 55,9 s | Revisado (sem aprovação) | Não |
-| 076 | Uma loteria de Natal cantada? | El Gordo, a Loteria de Natal da Espanha (desde 1812) | 45,7 s | Revisado (sem aprovação) | Não |
-| 077 | Um cavalo-caveira no Natal? | Mari Lwyd, costume de Natal e Ano-Novo do País de Gales | 46,0 s | Revisado (sem aprovação) | Não |
-| 078 | Na Holanda, ele chega de barco? | A chegada do Sinterklaas de barco a vapor na Holanda | 41,7 s | Revisado (sem aprovação) | Não |
-| 090 | Tolkien escrevia como Papai Noel? | As cartas de Papai Noel que Tolkien escreveu aos filhos (1920-1943) | 53,5 s | Revisado (sem aprovação) | Não |
-| 091 | Por que esconder a vassoura no Natal? | O costume folclórico da Noruega de esconder vassouras na véspera | 40,7 s | Revisado (sem aprovação) | Não |
-| 092 | O caldeirão de moedas do Natal | A origem do caldeirão vermelho do Exército de Salvação (São Francisco, 1891) | 50,4 s | Revisado (sem aprovação) | Não |
-| 093 | Pedir abrigo de porta em porta no Natal? | Las Posadas, no México (16 a 24 de dezembro) | 52,3 s | Revisado (sem aprovação) | Não |
-| 097 | Por que esta porta é tão baixinha? | A Porta da Humildade da Basílica da Natividade, em Belém | 42,6 s | Revisado (sem aprovação) | Não |
-| 098 | Achou uma fava no bolo? | Bolo-rei: a fava, o brinde e a tradição de pagar o próximo bolo | 44,4 s | Revisado (sem aprovação) | Não |
-| 099 | A cabana que criou a terra do Papai Noel? | Rovaniemi e a cabana feita para Eleanor Roosevelt (1950) | 48,1 s | Revisado (sem aprovação) | Não |
-| 087 | Um boneco fazendo cocô no presépio? | O caganer, o boneco do presépio catalão | 50,3 s | Revisado (sem aprovação) | Não |
-| 088 | O gato que come quem não ganha roupa | O Gato de Natal da Islândia (Jólakötturinn) | 47,6 s | Revisado (sem aprovação) | Não |
-| 089 | Mingau para um duende no Natal? | O mingau de Natal para o nisse/tomte na Escandinávia | 43,4 s | Revisado (sem aprovação) | Não |
-| 084 | O telescópio que partiu no Natal | Lançamento do telescópio James Webb em 25/12/2021 | 49,9 s | Revisado (sem aprovação) | Não |
-| 085 | A árvore mais famosa começou numa obra? | Árvore de Natal do Rockefeller Center (1931) | 55,8 s | Revisado (sem aprovação) | Não |
-| 086 | O rei que começou uma tradição? | Primeira mensagem de Natal de um rei pelo rádio (George V, 1932) | 54,2 s | Revisado (sem aprovação) | Não |
-| 103 | "Então é Natal" era um protesto? | A música "Então é Natal": original de Lennon e Yoko (1971) e versão de Simone (1995) | 47,2 s | Revisado (sem aprovação) | Não |
-| 104 | Quando desmontar a árvore de Natal? | O Dia de Reis, a Candelária e quando desmontar a árvore | 46,1 s | Revisado (sem aprovação) | Não |
-| 105 | O bom rei Venceslau não era rei? | A canção Good King Wenceslas e o duque Venceslau da Boêmia | 51,3 s | Revisado (sem aprovação) | Não |
+| 034 | Natal de chinelo na praia? | Natal no verão da Austrália | 55,9 s | 24/12/2026 | Não |
+| 035 | Frango frito na ceia de Natal? | Natal no Japão e o frango frito (KFC, 1974) | 53,4 s | 24/12/2026 | Não |
+| 036 | A cabra que tentam queimar | A cabra de Natal de Gävle (Suécia) | 57,2 s | 24/12/2026 | Não |
+| 037 | O tronco que solta presentes? | O Tió de Nadal da Catalunha | 46,9 s | 24/12/2026 | Não |
+| 038 | 24 portinhas até o Natal | O calendário do Advento | 57,7 s | 24/12/2026 | Não |
+| 039 | Por que damos presentes? | Origem da troca de presentes no Natal | 59,0 s | 24/12/2026 | Não |
+| 040 | Um tronco que vira bolo? | O tronco de Natal (Yule log e bûche de Noël) | 52,5 s | 24/12/2026 | Não |
+| 041 | O sino que toca 2 mil vezes no Natal? | O "Dobre do Diabo" de Dewsbury (sinos de Natal) | 51,6 s | 24/12/2026 | Não |
+| 042 | A música de Natal que vendeu 50 milhões? | A canção White Christmas | 60,6 s | 24/12/2026 | Não |
+| 043 | Este pão de Natal precisou do Papa? | O Stollen alemão e a Carta da Manteiga | 57,3 s | 24/12/2026 | Não |
+| 044 | Quem deu nome às renas? | Nomes das renas (poema de 1823) | 44,8 s | 24/12/2026 | Não |
+| 045 | A menina que perguntou pelo Papai Noel | "Sim, Virginia, existe um Papai Noel" (The Sun, 1897) | 53,2 s | 24/12/2026 | Não |
+| 046 | O X de Xmas apaga Cristo? | Origem da abreviação Xmas | 46,8 s | 24/12/2026 | Não |
+| 047 | Jingle Bells não era de Natal? | Jingle Bells não nasceu como música de Natal (1857) | 50,3 s | 24/12/2026 | Não |
+| 048 | Na Islândia são 13 Papais Noéis? | Os 13 Rapazes do Natal (Yule Lads) da Islândia | 53,8 s | 24/12/2026 | Não |
+| 049 | A árvore que a Noruega dá a Londres | A árvore de Natal de Trafalgar Square, presente de Oslo desde 1947 | 54,1 s | 24/12/2026 | Não |
+| 050 | A cidade que ganhou o nome do Natal? | Fundação de Natal (RN), 25/12/1599 | 48,3 s | 24/12/2026 | Não |
+| 051 | Você já viu um Chester vivo? | A ave Chester da ceia brasileira | 44,7 s | 24/12/2026 | Não |
+| 052 | O presente de Natal que estoura | Christmas cracker e Tom Smith | 44,4 s | 24/12/2026 | Não |
+| 053 | O selo que construiu um hospital? | Selo de Natal contra a tuberculose (Dinamarca, 1904) | 51,0 s | 24/12/2026 | Não |
+| 054 | O Aleluia do Natal é de Páscoa? | O "Aleluia" de Händel (estreia em Dublin, 1742) | 51,7 s | 24/12/2026 | Não |
+| 055 | Um presépio feito de rabanete? | Noite dos Rabanetes (Oaxaca, México, 23/12) | 48,7 s | 24/12/2026 | Não |
+| 056 | Boxing Day: o dia das caixas? | Boxing Day, o 26 de dezembro | 51,8 s | 24/12/2026 | Não |
+| 057 | Papai Noel mora no Polo Norte? | Origem da casa do Papai Noel no Polo Norte (Thomas Nast, 1866) | 51,5 s | 24/12/2026 | Não |
+| 058 | A chuva de prata já foi perigosa? | A chuva de prata da árvore: prata, chumbo e plástico | 50,0 s | 24/12/2026 | Não |
+| 059 | Por que o Natal é vermelho e verde? | Origem das cores vermelho e verde | 49,5 s | 24/12/2026 | Não |
+| 060 | Por que há Natal em 7 de janeiro? | O Natal em 7 de janeiro e o calendário juliano | 52,8 s | 24/12/2026 | Não |
+| 061 | O que quer dizer Noel? | Origem da palavra Noel (Papai Noel) | 41,8 s | 24/12/2026 | Não |
+| 062 | A Ilha Natal dos caranguejos | Christmas Island (1643) e a migração dos caranguejos vermelhos | 46,5 s | 24/12/2026 | Não |
+| 067 | Newton nasceu no Natal? | Isaac Newton nasceu em 25/12/1642 (calendário juliano) | 46,7 s | 24/12/2026 | Não |
+| 068 | O Natal que criou um imperador | Coroação de Carlos Magno no Natal do ano 800 | 42,2 s | 24/12/2026 | Não |
+| 069 | As estrelas de Natal gigantes das Filipinas | Lanternas gigantes de Natal de San Fernando (Filipinas) | 45,4 s | 24/12/2026 | Não |
+| 063 | Um picles escondido na árvore? | O enfeite de picles (Christmas pickle) | 48,8 s | 24/12/2026 | Não |
+| 064 | Aranha na árvore de Natal dá sorte? | Teias de aranha na árvore (Ucrânia) e o pavuk de palha | 44,1 s | 24/12/2026 | Não |
+| 065 | Missa de Natal de patins? | Patinatas e missas de aguinaldo (Caracas, Venezuela) | 44,0 s | 24/12/2026 | Não |
+| 066 | Por que o 13º é de Natal? | O 13º salário, a "gratificação de Natal" (Lei 4.090, de 1962) | 59,9 s | 24/12/2026 | Não |
+| 070 | O ataque na noite de Natal | Washington atravessa o rio Delaware na noite de 25/12/1776 e ataca Trenton | 62,1 s | 24/12/2026 | Não |
+| 071 | O Natal com enxurrada de livros? | Jólabókaflóð, a enxurrada de livros de Natal da Islândia | 41,2 s | 24/12/2026 | Não |
+| 072 | Árvore de Natal de escova de banheiro? | Origem da árvore de Natal artificial e a história das escovas | 54,7 s | 24/12/2026 | Não |
+| 073 | A Suécia para pra ver o Pato Donald? | O especial de Natal da Disney na TV sueca (Kalle Anka) | 48,0 s | 24/12/2026 | Não |
+| 074 | Um peixe vivo na banheira no Natal? | A carpa de Natal da República Tcheca | 48,7 s | 24/12/2026 | Não |
+| 075 | O 1º Papai Noel de loja? | James Edgar, o Papai Noel da loja de Brockton (1890) | 52,4 s | 24/12/2026 | Não |
+| 079 | Uma moeda escondida no pudim de Natal? | O Christmas pudding inglês, o Stir-up Sunday e a moeda de prata | 44,9 s | 24/12/2026 | Não |
+| 080 | O Natal com 13 sobremesas? | As treze sobremesas de Natal da Provença | 43,9 s | 24/12/2026 | Não |
+| 081 | Por que bacalhau no Natal? | O bacalhau na ceia e o jejum da véspera | 43,4 s | 24/12/2026 | Não |
+| 082 | Por que o tender se chama tender? | Origem do nome do tender (Wilson Tender-Made) | 50,1 s | 24/12/2026 | Não |
+| 083 | Torta de Natal com carne de verdade? | A mince pie inglesa, que levava carne | 47,2 s | 24/12/2026 | Não |
+| 094 | Uma bandeira que bate na sua porta? | A Folia de Reis no Brasil | 54,0 s | 24/12/2026 | Não |
+| 095 | Velas acesas na cabeça no Natal? | Dia de Santa Luzia na Suécia (13/12) | 56,2 s | 24/12/2026 | Não |
+| 096 | O primeiro show de Natal no rádio? | A transmissão de Fessenden na véspera de Natal de 1906 e as dúvidas sobre ela | 55,9 s | 24/12/2026 | Não |
+| 076 | Uma loteria de Natal cantada? | El Gordo, a Loteria de Natal da Espanha (desde 1812) | 45,7 s | 24/12/2026 | Não |
+| 077 | Um cavalo-caveira no Natal? | Mari Lwyd, costume de Natal e Ano-Novo do País de Gales | 46,0 s | 24/12/2026 | Não |
+| 078 | Na Holanda, ele chega de barco? | A chegada do Sinterklaas de barco a vapor na Holanda | 41,7 s | 24/12/2026 | Não |
+| 090 | Tolkien escrevia como Papai Noel? | As cartas de Papai Noel que Tolkien escreveu aos filhos (1920-1943) | 53,5 s | 24/12/2026 | Não |
+| 091 | Por que esconder a vassoura no Natal? | O costume folclórico da Noruega de esconder vassouras na véspera | 40,7 s | 24/12/2026 | Não |
+| 092 | O caldeirão de moedas do Natal | A origem do caldeirão vermelho do Exército de Salvação (São Francisco, 1891) | 50,4 s | 24/12/2026 | Não |
+| 093 | Pedir abrigo de porta em porta no Natal? | Las Posadas, no México (16 a 24 de dezembro) | 52,3 s | 24/12/2026 | Não |
+| 097 | Por que esta porta é tão baixinha? | A Porta da Humildade da Basílica da Natividade, em Belém | 42,6 s | 24/12/2026 | Não |
+| 098 | Achou uma fava no bolo? | Bolo-rei: a fava, o brinde e a tradição de pagar o próximo bolo | 44,4 s | 24/12/2026 | Não |
+| 099 | A cabana que criou a terra do Papai Noel? | Rovaniemi e a cabana feita para Eleanor Roosevelt (1950) | 48,1 s | 24/12/2026 | Não |
+| 087 | Um boneco fazendo cocô no presépio? | O caganer, o boneco do presépio catalão | 50,3 s | 24/12/2026 | Não |
+| 088 | O gato que come quem não ganha roupa | O Gato de Natal da Islândia (Jólakötturinn) | 47,6 s | 24/12/2026 | Não |
+| 089 | Mingau para um duende no Natal? | O mingau de Natal para o nisse/tomte na Escandinávia | 43,4 s | 24/12/2026 | Não |
+| 084 | O telescópio que partiu no Natal | Lançamento do telescópio James Webb em 25/12/2021 | 49,9 s | 24/12/2026 | Não |
+| 085 | A árvore mais famosa começou numa obra? | Árvore de Natal do Rockefeller Center (1931) | 55,8 s | 24/12/2026 | Não |
+| 086 | O rei que começou uma tradição? | Primeira mensagem de Natal de um rei pelo rádio (George V, 1932) | 54,2 s | 24/12/2026 | Não |
+| 103 | "Então é Natal" era um protesto? | A música "Então é Natal": original de Lennon e Yoko (1971) e versão de Simone (1995) | 47,2 s | 24/12/2026 | Não |
+| 104 | Quando desmontar a árvore de Natal? | O Dia de Reis, a Candelária e quando desmontar a árvore | 46,1 s | 24/12/2026 | Não |
+| 105 | O bom rei Venceslau não era rei? | A canção Good King Wenceslas e o duque Venceslau da Boêmia | 51,3 s | 24/12/2026 | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
