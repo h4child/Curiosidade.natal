@@ -99,6 +99,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 097 | Por que esta porta é tão baixinha? | A Porta da Humildade da Basílica da Natividade, em Belém | 42,6 s | Revisado (sem aprovação) | Não |
 | 098 | Achou uma fava no bolo? | Bolo-rei: a fava, o brinde e a tradição de pagar o próximo bolo | 44,4 s | Revisado (sem aprovação) | Não |
 | 099 | A cabana que criou a terra do Papai Noel? | Rovaniemi e a cabana feita para Eleanor Roosevelt (1950) | 48,1 s | Revisado (sem aprovação) | Não |
+| 087 | Um boneco fazendo cocô no presépio? | O caganer, o boneco do presépio catalão | 50,3 s | Revisado (sem aprovação) | Não |
+| 088 | O gato que come quem não ganha roupa | O Gato de Natal da Islândia (Jólakötturinn) | 47,6 s | Revisado (sem aprovação) | Não |
+| 089 | Mingau para um duende no Natal? | O mingau de Natal para o nisse/tomte na Escandinávia | 43,4 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1231,3 +1234,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Uma cabana feita em cerca de duas semanas ajudou a criar a terra do Papai Noel 🎅🏻✉️ Você mandaria uma carta para lá? Comenta, curte e segue para mais curiosidades de Natal!
 > #natal #curiosidades #curiosidadesdenatal #papainoel #finlandia #rovaniemi
+
+## 087 — Um boneco fazendo cocô no presépio?
+- **Vídeo:** [videos/087-um-boneco-fazendo-coco-no-presepio/087-um-boneco-fazendo-coco-no-presepio.mp4](videos/087-um-boneco-fazendo-coco-no-presepio/087-um-boneco-fazendo-coco-no-presepio.mp4)
+- **Capa:** [videos/087-um-boneco-fazendo-coco-no-presepio/087-um-boneco-fazendo-coco-no-presepio-capa.jpg](videos/087-um-boneco-fazendo-coco-no-presepio/087-um-boneco-fazendo-coco-no-presepio-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/087-um-boneco-fazendo-coco-no-presepio.md](roteiros/087-um-boneco-fazendo-coco-no-presepio.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Sim, existe um boneco fazendo cocô no presépio 💩🎄 Na Catalunha ele é o caganer. Quem você colocaria de caganer no seu? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #presepio #caganer
+
+## 088 — O gato que come quem não ganha roupa
+- **Vídeo:** [videos/088-o-gato-que-come-quem-nao-ganha-roupa/088-o-gato-que-come-quem-nao-ganha-roupa.mp4](videos/088-o-gato-que-come-quem-nao-ganha-roupa/088-o-gato-que-come-quem-nao-ganha-roupa.mp4)
+- **Capa:** [videos/088-o-gato-que-come-quem-nao-ganha-roupa/088-o-gato-que-come-quem-nao-ganha-roupa-capa.jpg](videos/088-o-gato-que-come-quem-nao-ganha-roupa/088-o-gato-que-come-quem-nao-ganha-roupa-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/088-o-gato-que-come-quem-nao-ganha-roupa.md](roteiros/088-o-gato-que-come-quem-nao-ganha-roupa.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na lenda da Islândia, quem não ganha roupa nova no Natal que se cuide com o gato 🐈‍⬛🧦 Você gosta de ganhar roupa de presente? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #islandia #gatodenatal
+
+## 089 — Mingau para um duende no Natal?
+- **Vídeo:** [videos/089-mingau-para-um-duende-no-natal/089-mingau-para-um-duende-no-natal.mp4](videos/089-mingau-para-um-duende-no-natal/089-mingau-para-um-duende-no-natal.mp4)
+- **Capa:** [videos/089-mingau-para-um-duende-no-natal/089-mingau-para-um-duende-no-natal-capa.jpg](videos/089-mingau-para-um-duende-no-natal/089-mingau-para-um-duende-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/089-mingau-para-um-duende-no-natal.md](roteiros/089-mingau-para-um-duende-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Escandinávia, o mingau de Natal também vai para o nisse, e é bom não esquecer a manteiga 🥣🧈 O que se deixa para o visitante de Natal na sua casa? Conta nos comentários, curte e segue para mais curiosidades de Natal!
+> #natal #curiosidades #curiosidadesdenatal #escandinavia #nisse
