@@ -99,6 +99,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 097 | Por que esta porta é tão baixinha? | A Porta da Humildade da Basílica da Natividade, em Belém | 42,6 s | 24/12/2026 | Não |
 | 098 | Achou uma fava no bolo? | Bolo-rei: a fava, o brinde e a tradição de pagar o próximo bolo | 44,4 s | 24/12/2026 | Não |
 | 099 | A cabana que criou a terra do Papai Noel? | Rovaniemi e a cabana feita para Eleanor Roosevelt (1950) | 48,1 s | 24/12/2026 | Não |
+| 100 | Boi e burro não estão no Evangelho? | O boi e o burro do presépio: Evangelhos, Isaías 1:3 e a tradição | 54,4 s | Revisado (sem aprovação) | Não |
+| 101 | Natal era noite de fantasmas? | Histórias de fantasma na véspera de Natal na Inglaterra vitoriana | 58,9 s | Revisado (sem aprovação) | Não |
+| 102 | Código secreto na música de Natal? | "Os Doze Dias de Natal" e o mito do código secreto | 54,1 s | Revisado (sem aprovação) | Não |
 | 087 | Um boneco fazendo cocô no presépio? | O caganer, o boneco do presépio catalão | 50,3 s | 24/12/2026 | Não |
 | 088 | O gato que come quem não ganha roupa | O Gato de Natal da Islândia (Jólakötturinn) | 47,6 s | 24/12/2026 | Não |
 | 089 | Mingau para um duende no Natal? | O mingau de Natal para o nisse/tomte na Escandinávia | 43,4 s | 24/12/2026 | Não |
@@ -1345,3 +1348,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > O "bom rei Venceslau" da canção de Natal era, na verdade, um duque 👑❄️ Quem você ajudaria neste Natal? Conta aqui, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #venceslau #historia
+
+## 100 — Boi e burro não estão no Evangelho?
+- **Vídeo:** [videos/100-boi-e-burro-nao-estao-no-evangelho/100-boi-e-burro-nao-estao-no-evangelho.mp4](videos/100-boi-e-burro-nao-estao-no-evangelho/100-boi-e-burro-nao-estao-no-evangelho.mp4)
+- **Capa:** [videos/100-boi-e-burro-nao-estao-no-evangelho/100-boi-e-burro-nao-estao-no-evangelho-capa.jpg](videos/100-boi-e-burro-nao-estao-no-evangelho/100-boi-e-burro-nao-estao-no-evangelho-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/100-boi-e-burro-nao-estao-no-evangelho.md](roteiros/100-boi-e-burro-nao-estao-no-evangelho.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia de "O Tannenbaum" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Os Evangelhos não falam em boi nem em burro no nascimento de Jesus 🐂🫏 No seu presépio eles estão? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #presepio #historia
+
+## 101 — Natal era noite de fantasmas?
+- **Vídeo:** [videos/101-natal-era-noite-de-fantasmas/101-natal-era-noite-de-fantasmas.mp4](videos/101-natal-era-noite-de-fantasmas/101-natal-era-noite-de-fantasmas.mp4)
+- **Capa:** [videos/101-natal-era-noite-de-fantasmas/101-natal-era-noite-de-fantasmas-capa.jpg](videos/101-natal-era-noite-de-fantasmas/101-natal-era-noite-de-fantasmas-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/101-natal-era-noite-de-fantasmas.md](roteiros/101-natal-era-noite-de-fantasmas.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia de "God Rest Ye Merry Gentlemen" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Inglaterra vitoriana, véspera de Natal combinava com história de fantasma 👻🎄 Você teria coragem de ouvir uma na ceia? Comenta, deixa sua curtida e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #fantasmas #historia
+
+## 102 — Código secreto na música de Natal?
+- **Vídeo:** [videos/102-codigo-secreto-na-musica-de-natal/102-codigo-secreto-na-musica-de-natal.mp4](videos/102-codigo-secreto-na-musica-de-natal/102-codigo-secreto-na-musica-de-natal.mp4)
+- **Capa:** [videos/102-codigo-secreto-na-musica-de-natal/102-codigo-secreto-na-musica-de-natal-capa.jpg](videos/102-codigo-secreto-na-musica-de-natal/102-codigo-secreto-na-musica-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/102-codigo-secreto-na-musica-de-natal.md](roteiros/102-codigo-secreto-na-musica-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia de "We Wish You a Merry Christmas" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> "Os Doze Dias de Natal" escondia um código secreto? Não há prova disso 🔐🍐 Você decoraria os doze presentes? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #musicadenatal #dozediasdenatal
