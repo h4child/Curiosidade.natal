@@ -44,7 +44,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 036 | A cabra que tentam queimar | A cabra de Natal de Gävle (Suécia) | 57,2 s | 24/12/2026 | Sim, 24/12/2026 14:02 |
 | 037 | O tronco que solta presentes? | O Tió de Nadal da Catalunha | 46,9 s | 24/12/2026 | Sim, 24/12/2026 14:21 |
 | 038 | 24 portinhas até o Natal | O calendário do Advento | 57,7 s | 24/12/2026 | Sim, 24/12/2026 14:42 |
-| 039 | Por que damos presentes? | Origem da troca de presentes no Natal | 59,0 s | 24/12/2026 | Não |
+| 039 | Por que damos presentes? | Origem da troca de presentes no Natal | 59,0 s | 24/12/2026 | Sim, 24/12/2026 15:03 |
 | 040 | Um tronco que vira bolo? | O tronco de Natal (Yule log e bûche de Noël) | 52,5 s | 24/12/2026 | Não |
 | 041 | O sino que toca 2 mil vezes no Natal? | O "Dobre do Diabo" de Dewsbury (sinos de Natal) | 51,6 s | 24/12/2026 | Não |
 | 042 | A música de Natal que vendeu 50 milhões? | A canção White Christmas | 60,6 s | 24/12/2026 | Não |
