@@ -47,7 +47,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 039 | Por que damos presentes? | Origem da troca de presentes no Natal | 59,0 s | 24/12/2026 | Sim, 24/12/2026 15:03 |
 | 040 | Um tronco que vira bolo? | O tronco de Natal (Yule log e bûche de Noël) | 52,5 s | 24/12/2026 | Sim, 24/12/2026 15:21 |
 | 041 | O sino que toca 2 mil vezes no Natal? | O "Dobre do Diabo" de Dewsbury (sinos de Natal) | 51,6 s | 24/12/2026 | Sim, 24/12/2026 15:41 |
-| 042 | A música de Natal que vendeu 50 milhões? | A canção White Christmas | 60,6 s | 24/12/2026 | Não |
+| 042 | A música de Natal que vendeu 50 milhões? | A canção White Christmas | 60,6 s | 24/12/2026 | Sim, 24/12/2026 16:02 |
 | 043 | Este pão de Natal precisou do Papa? | O Stollen alemão e a Carta da Manteiga | 57,3 s | 24/12/2026 | Não |
 | 044 | Quem deu nome às renas? | Nomes das renas (poema de 1823) | 44,8 s | 24/12/2026 | Não |
 | 045 | A menina que perguntou pelo Papai Noel | "Sim, Virginia, existe um Papai Noel" (The Sun, 1897) | 53,2 s | 24/12/2026 | Não |
