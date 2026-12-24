@@ -122,6 +122,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 114 | O papel de presente nasceu de um imprevisto? | Folhas de forro de envelope vendidas como papel de presente (Kansas City, 1917) | 47,6 s | Revisado (sem aprovação) | Não |
 | 115 | No Havaí, o Natal soa assim? | "Mele Kalikimaka", o Feliz Natal do Havaí, e a canção de 1949 | 44,6 s | Revisado (sem aprovação) | Não |
 | 116 | Hit de Natal esperou 25 anos? | "All I Want for Christmas Is You": do lançamento (1994) ao 1º lugar da Hot 100 (2019) | 48,7 s | Revisado (sem aprovação) | Não |
+| 117 | Essa música não era de Natal? | "Carol of the Bells": o canto ucraniano de Ano-Novo "Shchedryk" (Leontovych, 1916) | 50,8 s | Revisado (sem aprovação) | Não |
+| 118 | O código do Papai Noel é uma risada? | H0H 0H0, o código postal do Papai Noel no Canadá | 42,8 s | Revisado (sem aprovação) | Não |
+| 119 | A feira de Natal que vendia carne? | Striezelmarkt de Dresden: a feira de Natal citada desde 1434 | 45,7 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1527,3 +1530,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Essa música de Natal é de 1994, mas só chegou ao 1º lugar em 2019 🎶🎄 Já ouviu este ano? Comenta, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #musicadenatal #alliwantforchristmas
+
+## 117 — Essa música não era de Natal?
+- **Vídeo:** [videos/117-essa-musica-nao-era-de-natal/117-essa-musica-nao-era-de-natal.mp4](videos/117-essa-musica-nao-era-de-natal/117-essa-musica-nao-era-de-natal.mp4)
+- **Capa:** [videos/117-essa-musica-nao-era-de-natal/117-essa-musica-nao-era-de-natal-capa.jpg](videos/117-essa-musica-nao-era-de-natal/117-essa-musica-nao-era-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/117-essa-musica-nao-era-de-natal.md](roteiros/117-essa-musica-nao-era-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Essa música de Natal nasceu como canto ucraniano de Ano-Novo 🐦🔔 Você conhecia a história da andorinha? Conta aqui, deixa o like e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #carolofthebells #ucrania
+
+## 118 — O código do Papai Noel é uma risada?
+- **Vídeo:** [videos/118-o-codigo-do-papai-noel-e-uma-risada/118-o-codigo-do-papai-noel-e-uma-risada.mp4](videos/118-o-codigo-do-papai-noel-e-uma-risada/118-o-codigo-do-papai-noel-e-uma-risada.mp4)
+- **Capa:** [videos/118-o-codigo-do-papai-noel-e-uma-risada/118-o-codigo-do-papai-noel-e-uma-risada-capa.jpg](videos/118-o-codigo-do-papai-noel-e-uma-risada/118-o-codigo-do-papai-noel-e-uma-risada-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/118-o-codigo-do-papai-noel-e-uma-risada.md](roteiros/118-o-codigo-do-papai-noel-e-uma-risada.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia e efeitos feitos por código.
+- **Legenda para postar:**
+
+> H0H 0H0 🎅📮 O Papai Noel tem código postal no Canadá! O que você pediria na sua carta? Escreve aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #papainoel #canada
+
+## 119 — A feira de Natal que vendia carne?
+- **Vídeo:** [videos/119-a-feira-de-natal-que-vendia-carne/119-a-feira-de-natal-que-vendia-carne.mp4](videos/119-a-feira-de-natal-que-vendia-carne/119-a-feira-de-natal-que-vendia-carne.mp4)
+- **Capa:** [videos/119-a-feira-de-natal-que-vendia-carne/119-a-feira-de-natal-que-vendia-carne-capa.jpg](videos/119-a-feira-de-natal-que-vendia-carne/119-a-feira-de-natal-que-vendia-carne-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/119-a-feira-de-natal-que-vendia-carne.md](roteiros/119-a-feira-de-natal-que-vendia-carne.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma das feiras de Natal mais antigas da Alemanha começou vendendo só carne 🍖🎄 Quem você levaria para passear nela? Marca aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #dresden #feiradenatal
