@@ -53,7 +53,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 045 | A menina que perguntou pelo Papai Noel | "Sim, Virginia, existe um Papai Noel" (The Sun, 1897) | 53,2 s | 24/12/2026 | Sim, 24/12/2026 17:02 |
 | 046 | O X de Xmas apaga Cristo? | Origem da abreviação Xmas | 46,8 s | 24/12/2026 | Sim, 24/12/2026 17:21 |
 | 047 | Jingle Bells não era de Natal? | Jingle Bells não nasceu como música de Natal (1857) | 50,3 s | 24/12/2026 | Sim, 24/12/2026 17:41 |
-| 048 | Na Islândia são 13 Papais Noéis? | Os 13 Rapazes do Natal (Yule Lads) da Islândia | 53,8 s | 24/12/2026 | Não |
+| 048 | Na Islândia são 13 Papais Noéis? | Os 13 Rapazes do Natal (Yule Lads) da Islândia | 53,8 s | 24/12/2026 | Sim, 24/12/2026 18:02 |
 | 049 | A árvore que a Noruega dá a Londres | A árvore de Natal de Trafalgar Square, presente de Oslo desde 1947 | 54,1 s | 24/12/2026 | Não |
 | 050 | A cidade que ganhou o nome do Natal? | Fundação de Natal (RN), 25/12/1599 | 48,3 s | 24/12/2026 | Não |
 | 051 | Você já viu um Chester vivo? | A ave Chester da ceia brasileira | 44,7 s | 24/12/2026 | Não |
