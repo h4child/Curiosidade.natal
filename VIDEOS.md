@@ -84,7 +84,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 079 | Uma moeda escondida no pudim de Natal? | O Christmas pudding inglês, o Stir-up Sunday e a moeda de prata | 44,9 s | 24/12/2026 | Sim, 25/12/2026 11:48 |
 | 080 | O Natal com 13 sobremesas? | As treze sobremesas de Natal da Provença | 43,9 s | 24/12/2026 | Sim, 25/12/2026 12:16 |
 | 081 | Por que bacalhau no Natal? | O bacalhau na ceia e o jejum da véspera | 43,4 s | 24/12/2026 | Sim, 25/12/2026 12:35 |
-| 082 | Por que o tender se chama tender? | Origem do nome do tender (Wilson Tender-Made) | 50,1 s | 24/12/2026 | Não |
+| 082 | Por que o tender se chama tender? | Origem do nome do tender (Wilson Tender-Made) | 50,1 s | 24/12/2026 | Sim, 25/12/2026 12:48 |
 | 083 | Torta de Natal com carne de verdade? | A mince pie inglesa, que levava carne | 47,2 s | 24/12/2026 | Não |
 | 094 | Uma bandeira que bate na sua porta? | A Folia de Reis no Brasil | 54,0 s | 24/12/2026 | Não |
 | 095 | Velas acesas na cabeça no Natal? | Dia de Santa Luzia na Suécia (13/12) | 56,2 s | 24/12/2026 | Não |
