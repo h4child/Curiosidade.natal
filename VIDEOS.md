@@ -200,6 +200,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 192 | O Papai Noel já fazia mágica em 1898? | O filme britânico "Santa Claus" (1898) e o truque da dupla exposição | 39,9 s | Revisado (sem aprovação) | Não |
 | 193 | Uma árvore de Natal no céu? | O Aglomerado da Árvore de Natal (NGC 2264), estrelas na constelação do Unicórnio | 42,9 s | Revisado (sem aprovação) | Não |
 | 194 | Os sinos de Natal em plena guerra | O poema "Christmas Bells", de Longfellow, escrito durante a Guerra Civil dos EUA | 42,2 s | Revisado (sem aprovação) | Não |
+| 195 | Uva-passa já foi jogo com fogo? | A uva-passa no Natal: fruta seca de inverno, o jogo snapdragon e a briga do arroz | 45,1 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2529,3 +2530,16 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 > Um poeta em dor ouviu os sinos de Natal e duvidou da paz. A resposta virou canção 🔔🕊️
 > O que te dá esperança neste Natal? Escreve aqui, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #historia #sinosdenatal
+
+## 195 — Uva-passa já foi jogo com fogo?
+- **Vídeo:** [videos/195-a-uva-passa-que-pegava-fogo/195-a-uva-passa-que-pegava-fogo.mp4](videos/195-a-uva-passa-que-pegava-fogo/195-a-uva-passa-que-pegava-fogo.mp4)
+- **Capa:** [videos/195-a-uva-passa-que-pegava-fogo/195-a-uva-passa-que-pegava-fogo-capa.jpg](videos/195-a-uva-passa-que-pegava-fogo/195-a-uva-passa-que-pegava-fogo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/195-a-uva-passa-que-pegava-fogo.md](roteiros/195-a-uva-passa-que-pegava-fogo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Essa fruta já pegou fogo no Natal 🔥🍇
+> Na sua casa: arroz com passa ou sem passa? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #uvapassa #ceiadenatal
