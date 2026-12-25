@@ -92,7 +92,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 076 | Uma loteria de Natal cantada? | El Gordo, a Loteria de Natal da Espanha (desde 1812) | 45,7 s | 24/12/2026 | Sim, 25/12/2026 10:48 |
 | 077 | Um cavalo-caveira no Natal? | Mari Lwyd, costume de Natal e Ano-Novo do País de Gales | 46,0 s | 24/12/2026 | Sim, 25/12/2026 11:16 |
 | 078 | Na Holanda, ele chega de barco? | A chegada do Sinterklaas de barco a vapor na Holanda | 41,7 s | 24/12/2026 | Sim, 25/12/2026 11:35 |
-| 090 | Tolkien escrevia como Papai Noel? | As cartas de Papai Noel que Tolkien escreveu aos filhos (1920-1943) | 53,5 s | 24/12/2026 | Não |
+| 090 | Tolkien escrevia como Papai Noel? | As cartas de Papai Noel que Tolkien escreveu aos filhos (1920-1943) | 53,5 s | 24/12/2026 | Sim, 25/12/2026 15:48 |
 | 091 | Por que esconder a vassoura no Natal? | O costume folclórico da Noruega de esconder vassouras na véspera | 40,7 s | 24/12/2026 | Não |
 | 092 | O caldeirão de moedas do Natal | A origem do caldeirão vermelho do Exército de Salvação (São Francisco, 1891) | 50,4 s | 24/12/2026 | Não |
 | 093 | Pedir abrigo de porta em porta no Natal? | Las Posadas, no México (16 a 24 de dezembro) | 52,3 s | 24/12/2026 | Não |
