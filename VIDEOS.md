@@ -170,6 +170,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 162 | Junkanoo, o desfile da madrugada | Junkanoo, o desfile de Natal e Ano-Novo das Bahamas | 51,4 s | Revisado (sem aprovação) | Não |
 | 163 | Os meninos da carriça | Wren Boys: a tradição irlandesa do dia 26 de dezembro | 50,3 s | Revisado (sem aprovação) | Não |
 | 164 | Parrandas, a batalha de luzes | As Parrandas de Remedios, na véspera de Natal em Cuba | 50,4 s | Revisado (sem aprovação) | Não |
+| 165 | Um cometa de presente de Natal? | O cometa de Halley reaparece no Natal de 1758, como previsto | 52,0 s | Revisado (sem aprovação) | Não |
+| 166 | A bandeira que caiu no Natal? | A bandeira soviética desce do Kremlin em 25/12/1991 | 43,5 s | Revisado (sem aprovação) | Não |
+| 167 | A Web já funcionava no Natal de 1990? | O navegador da World Wide Web já podia ser demonstrado no Natal de 1990 (CERN) | 45,1 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2151,3 +2154,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Em Cuba, a véspera de Natal vira uma batalha de luzes 🎆🐓🦅 Você torceria pelo galo ou pelo gavião? Comenta, deixa o like e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #cuba #parrandas
+
+## 165 — Um cometa de presente de Natal?
+- **Vídeo:** [videos/165-o-cometa-que-voltou-no-natal/165-o-cometa-que-voltou-no-natal.mp4](videos/165-o-cometa-que-voltou-no-natal/165-o-cometa-que-voltou-no-natal.mp4)
+- **Capa:** [videos/165-o-cometa-que-voltou-no-natal/165-o-cometa-que-voltou-no-natal-capa.jpg](videos/165-o-cometa-que-voltou-no-natal/165-o-cometa-que-voltou-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/165-o-cometa-que-voltou-no-natal.md](roteiros/165-o-cometa-que-voltou-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Noite Feliz" (domínio público) em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O cometa que um cientista previu apareceu bem no dia de Natal ☄️🎄 Você quer ver a volta dele, por volta de 2061? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #cometahalley #astronomia
+
+## 166 — A bandeira que caiu no Natal?
+- **Vídeo:** [videos/166-o-natal-em-que-a-bandeira-desceu/166-o-natal-em-que-a-bandeira-desceu.mp4](videos/166-o-natal-em-que-a-bandeira-desceu/166-o-natal-em-que-a-bandeira-desceu.mp4)
+- **Capa:** [videos/166-o-natal-em-que-a-bandeira-desceu/166-o-natal-em-que-a-bandeira-desceu-capa.jpg](videos/166-o-natal-em-que-a-bandeira-desceu/166-o-natal-em-que-a-bandeira-desceu-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/166-o-natal-em-que-a-bandeira-desceu.md](roteiros/166-o-natal-em-que-a-bandeira-desceu.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" (domínio público) em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na noite de Natal de 1991, a bandeira soviética desceu do Kremlin 🎄 Você sabia disso? Comenta aqui, deixa sua curtida e segue @curiosidade.natal para mais histórias!
+> #natal #curiosidades #curiosidadesdenatal #historia #urss
+
+## 167 — A Web já funcionava no Natal de 1990?
+- **Vídeo:** [videos/167-a-web-ja-funcionava-no-natal/167-a-web-ja-funcionava-no-natal.mp4](videos/167-a-web-ja-funcionava-no-natal/167-a-web-ja-funcionava-no-natal.mp4)
+- **Capa:** [videos/167-a-web-ja-funcionava-no-natal/167-a-web-ja-funcionava-no-natal-capa.jpg](videos/167-a-web-ja-funcionava-no-natal/167-a-web-ja-funcionava-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/167-a-web-ja-funcionava-no-natal.md](roteiros/167-a-web-ja-funcionava-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" (domínio público) em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Natal de 1990, o primeiro navegador da Web já funcionava 💻🎄 Qual foi o primeiro site que você abriu? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #tecnologia #internet
