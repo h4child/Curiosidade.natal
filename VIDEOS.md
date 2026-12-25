@@ -147,6 +147,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 136 | A rainha sem coroa no Natal? | A gravura da árvore da rainha Vitória, copiada nos EUA sem coroa (1850) | 51,9 s | Revisado (sem aprovação) | Não |
 | 137 | Não é o Papai Noel? | Christkind: quem entrega presentes em partes da Alemanha | 55,0 s | Revisado (sem aprovação) | Não |
 | 138 | A cidade do Papai Noel existe? | Santa Claus, Indiana: a cidade que não pôde se chamar Santa Fé (1856) | 53,8 s | Revisado (sem aprovação) | Não |
+| 142 | O Natal é declarado em voz alta? | A Declaração da Paz de Natal, lida ao meio-dia de 24/12 em Turku (Finlândia) | 58,9 s | Revisado (sem aprovação) | Não |
+| 143 | Presépio ou castelo? | As szopki de Cracóvia e o concurso de presépios desde 1937 | 57,8 s | Revisado (sem aprovação) | Não |
+| 144 | Natal com barco na Grécia? | Karavaki: o barco de Natal enfeitado na Grécia | 47,9 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1852,3 +1855,39 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Existe uma cidade chamada Santa Claus, e ela quase se chamou Santa Fé 🎅📮 Você moraria lá? Conta nos comentários, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #papainoel #santaclaus #historia
+
+## 142 — O Natal é declarado em voz alta?
+- **Vídeo:** [videos/142-o-natal-e-declarado-em-voz-alta/142-o-natal-e-declarado-em-voz-alta.mp4](videos/142-o-natal-e-declarado-em-voz-alta/142-o-natal-e-declarado-em-voz-alta.mp4)
+- **Capa:** [videos/142-o-natal-e-declarado-em-voz-alta/142-o-natal-e-declarado-em-voz-alta-capa.jpg](videos/142-o-natal-e-declarado-em-voz-alta/142-o-natal-e-declarado-em-voz-alta-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/142-o-natal-e-declarado-em-voz-alta.md](roteiros/142-o-natal-e-declarado-em-voz-alta.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia original de caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Tem uma cidade onde o Natal é declarado em voz alta, ao meio-dia do dia 24 📜🎄 E na sua casa, quem declara que o Natal começou? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #finlandia #turku #tradicoesdenatal
+
+## 143 — Presépio ou castelo?
+- **Vídeo:** [videos/143-presepio-ou-castelo/143-presepio-ou-castelo.mp4](videos/143-presepio-ou-castelo/143-presepio-ou-castelo.mp4)
+- **Capa:** [videos/143-presepio-ou-castelo/143-presepio-ou-castelo-capa.jpg](videos/143-presepio-ou-castelo/143-presepio-ou-castelo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/143-presepio-ou-castelo.md](roteiros/143-presepio-ou-castelo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia original de caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Isso não é um castelo de brinquedo: é um presépio 🏰✨ Que prédio da sua cidade você colocaria num presépio? Comenta aqui, curte o vídeo e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #presepio #cracovia #polonia
+
+## 144 — Natal com barco na Grécia?
+- **Vídeo:** [videos/144-natal-com-barco-na-grecia/144-natal-com-barco-na-grecia.mp4](videos/144-natal-com-barco-na-grecia/144-natal-com-barco-na-grecia.mp4)
+- **Capa:** [videos/144-natal-com-barco-na-grecia/144-natal-com-barco-na-grecia-capa.jpg](videos/144-natal-com-barco-na-grecia/144-natal-com-barco-na-grecia-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/144-natal-com-barco-na-grecia.md](roteiros/144-natal-com-barco-na-grecia.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia original de caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Grécia, tem barco que vira enfeite de Natal ⛵✨ Você montaria um barco ou fica com a árvore? Diz nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #grecia #karavaki #tradicoesdenatal
