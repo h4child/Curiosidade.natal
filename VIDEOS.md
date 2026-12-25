@@ -114,7 +114,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 111 | Onde o Natal chega primeiro? | Kiritimati, onde o Natal chega primeiro | 54,5 s | Revisado (sem aprovação) | Não |
 | 112 | O filme de Natal que foi um fracasso? | A Felicidade Não se Compra (1946): do fracasso à tradição | 59,6 s | Revisado (sem aprovação) | Não |
 | 113 | O chocotone nasceu no Brasil? | O Chocottone, criado no Brasil em 1978 | 52,6 s | Revisado (sem aprovação) | Não |
-| 106 | Regata de Natal começa no dia 26? | A regata Sydney–Hobart, que larga no Boxing Day desde 1945 | 55,3 s | Revisado (sem aprovação) | Não |
+| 106 | Regata de Natal começa no dia 26? | A regata Sydney–Hobart, que larga no Boxing Day desde 1945 | 55,3 s | Revisado (sem aprovação) | Sim, 25/12/2026 20:36 |
 | 107 | Natal na água gelada? | A Peter Pan Cup, corrida de natação de Natal no lago Serpentine (Londres) | 54,4 s | Revisado (sem aprovação) | Não |
 | 108 | Papai Noel surfista? | Os Surfing Santas de Cocoa Beach, na Flórida | 48,8 s | Revisado (sem aprovação) | Não |
 | 109 | Ceia de Natal no gelo? | O Natal de 1908 de Shackleton no platô da Antártida | 52,7 s | Revisado (sem aprovação) | Não |
