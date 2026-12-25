@@ -143,6 +143,10 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 139 | A árvore de Natal que fica vermelha? | A pōhutukawa, árvore de Natal da Nova Zelândia | 52,7 s | Revisado (sem aprovação) | Não |
 | 140 | O Papai Noel russo tem neta? | Ded Moroz, o Avô Gelo, e a neta Snegurochka | 55,0 s | Revisado (sem aprovação) | Não |
 | 141 | Presente de Natal que se come? | A hallaca, prato de Natal da Venezuela | 51,0 s | Revisado (sem aprovação) | Não |
+| 135 | Foi um vendedor de vinhos? | "O Holy Night": a letra de um comerciante de vinhos (Cantique de Noël, 1847) | 53,4 s | Revisado (sem aprovação) | Não |
+| 136 | A rainha sem coroa no Natal? | A gravura da árvore da rainha Vitória, copiada nos EUA sem coroa (1850) | 51,9 s | Revisado (sem aprovação) | Não |
+| 137 | Não é o Papai Noel? | Christkind: quem entrega presentes em partes da Alemanha | 55,0 s | Revisado (sem aprovação) | Não |
+| 138 | A cidade do Papai Noel existe? | Santa Claus, Indiana: a cidade que não pôde se chamar Santa Fé (1856) | 53,8 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1800,3 +1804,51 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Na Venezuela tem um "presente" de Natal que se come 🎁🍌 Que prato não pode faltar na sua ceia? Conta aqui, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #venezuela #hallaca #ceiadenatal
+
+## 135 — Foi um vendedor de vinhos?
+- **Vídeo:** [videos/135-o-vendedor-de-vinhos-e-a-noite-santa/135-o-vendedor-de-vinhos-e-a-noite-santa.mp4](videos/135-o-vendedor-de-vinhos-e-a-noite-santa/135-o-vendedor-de-vinhos-e-a-noite-santa.mp4)
+- **Capa:** [videos/135-o-vendedor-de-vinhos-e-a-noite-santa/135-o-vendedor-de-vinhos-e-a-noite-santa-capa.jpg](videos/135-o-vendedor-de-vinhos-e-a-noite-santa/135-o-vendedor-de-vinhos-e-a-noite-santa-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/135-o-vendedor-de-vinhos-e-a-noite-santa.md](roteiros/135-o-vendedor-de-vinhos-e-a-noite-santa.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia de "O Holy Night" (Adam, domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Um comerciante de vinhos escreveu um dos hinos de Natal mais famosos do mundo 🍷🎶 Você já conhecia essa história? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #oholynight #musicadenatal #historia
+
+## 136 — A rainha sem coroa no Natal?
+- **Vídeo:** [videos/136-a-rainha-que-perdeu-a-coroa/136-a-rainha-que-perdeu-a-coroa.mp4](videos/136-a-rainha-que-perdeu-a-coroa/136-a-rainha-que-perdeu-a-coroa.mp4)
+- **Capa:** [videos/136-a-rainha-que-perdeu-a-coroa/136-a-rainha-que-perdeu-a-coroa-capa.jpg](videos/136-a-rainha-que-perdeu-a-coroa/136-a-rainha-que-perdeu-a-coroa-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/136-a-rainha-que-perdeu-a-coroa.md](roteiros/136-a-rainha-que-perdeu-a-coroa.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia de "O Tannenbaum" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> A rainha perdeu a coroa numa revista, por causa de uma árvore de Natal 👑🎄 Você teria notado a diferença? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #arvoredenatal #rainhavitoria #historia
+
+## 137 — Não é o Papai Noel?
+- **Vídeo:** [videos/137-nao-e-o-papai-noel-que-entrega/137-nao-e-o-papai-noel-que-entrega.mp4](videos/137-nao-e-o-papai-noel-que-entrega/137-nao-e-o-papai-noel-que-entrega.mp4)
+- **Capa:** [videos/137-nao-e-o-papai-noel-que-entrega/137-nao-e-o-papai-noel-que-entrega-capa.jpg](videos/137-nao-e-o-papai-noel-que-entrega/137-nao-e-o-papai-noel-que-entrega-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/137-nao-e-o-papai-noel-que-entrega.md](roteiros/137-nao-e-o-papai-noel-que-entrega.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia tradicional de domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Em partes da Alemanha, quem traz o presente não é o Papai Noel 👼🎁 E na sua casa, quem traz? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #christkind #alemanha #nuremberg
+
+## 138 — A cidade do Papai Noel existe?
+- **Vídeo:** [videos/138-a-cidade-chamada-papai-noel/138-a-cidade-chamada-papai-noel.mp4](videos/138-a-cidade-chamada-papai-noel/138-a-cidade-chamada-papai-noel.mp4)
+- **Capa:** [videos/138-a-cidade-chamada-papai-noel/138-a-cidade-chamada-papai-noel-capa.jpg](videos/138-a-cidade-chamada-papai-noel/138-a-cidade-chamada-papai-noel-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/138-a-cidade-chamada-papai-noel.md](roteiros/138-a-cidade-chamada-papai-noel.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Existe uma cidade chamada Santa Claus, e ela quase se chamou Santa Fé 🎅📮 Você moraria lá? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #papainoel #santaclaus #historia
