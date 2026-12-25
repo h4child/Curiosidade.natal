@@ -173,6 +173,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 165 | Um cometa de presente de Natal? | O cometa de Halley reaparece no Natal de 1758, como previsto | 52,0 s | Revisado (sem aprovação) | Não |
 | 166 | A bandeira que caiu no Natal? | A bandeira soviética desce do Kremlin em 25/12/1991 | 43,5 s | Revisado (sem aprovação) | Não |
 | 167 | A Web já funcionava no Natal de 1990? | O navegador da World Wide Web já podia ser demonstrado no Natal de 1990 (CERN) | 45,1 s | Revisado (sem aprovação) | Não |
+| 168 | A 1ª mensagem de texto foi Feliz Natal | Primeiro SMS da história: "Merry Christmas" (1992) | 52,6 s | Revisado (sem aprovação) | Não |
+| 169 | A coroação de Natal que acabou em fogo | Coroação de Guilherme, o Conquistador, no Natal de 1066 | 49,0 s | Revisado (sem aprovação) | Não |
+| 170 | A nau de Colombo que virou forte no Natal | A Santa María encalha no Natal de 1492 e vira o forte La Navidad | 58,1 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
