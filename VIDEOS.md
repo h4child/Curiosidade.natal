@@ -182,6 +182,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 174 | Um país onde o Natal tem outro nome? | No Uruguai, o 25 de dezembro é oficialmente o Dia da Família (lei de 1919) | 42,9 s | Revisado (sem aprovação) | Não |
 | 175 | O presente de Natal que era amargo | O que é a mirra, um dos presentes dos magos | 41,2 s | Revisado (sem aprovação) | Não |
 | 176 | A gemada que virou revolta | A Revolta da Gemada de West Point, Natal de 1826 | 43,0 s | Revisado (sem aprovação) | Não |
+| 177 | A árvore de Natal feita de latas | Astronautas da Skylab montam uma árvore de Natal com latas de comida (1973) | 46,1 s | Revisado (sem aprovação) | Não |
+| 178 | A pedra que sumiu no Natal | Estudantes escoceses levam a Pedra do Destino da Abadia de Westminster no Natal de 1950 | 46,8 s | Revisado (sem aprovação) | Não |
+| 179 | O Natal em que Chaplin partiu | Charlie Chaplin morre no Natal de 1977, e o caixão é roubado meses depois | 44,0 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2277,3 +2280,42 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 > Uma gemada de Natal terminou em quebra-quebra na academia militar de West Point, em 1826 🥛💥
 > E na sua ceia, que bebida não pode faltar? Comenta, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #historia #westpoint
+
+## 177 — A árvore de Natal feita de latas
+- **Vídeo:** [videos/177-a-arvore-de-natal-feita-de-latas/177-a-arvore-de-natal-feita-de-latas.mp4](videos/177-a-arvore-de-natal-feita-de-latas/177-a-arvore-de-natal-feita-de-latas.mp4)
+- **Capa:** [videos/177-a-arvore-de-natal-feita-de-latas/177-a-arvore-de-natal-feita-de-latas-capa.jpg](videos/177-a-arvore-de-natal-feita-de-latas/177-a-arvore-de-natal-feita-de-latas-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/177-a-arvore-de-natal-feita-de-latas.md](roteiros/177-a-arvore-de-natal-feita-de-latas.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma árvore de Natal feita de latas vazias, montada no espaço em 1973 🚀🥫🎄
+> E você, do que faria uma árvore sem pinheiro? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #espaco #nasa
+
+## 178 — A pedra que sumiu no Natal
+- **Vídeo:** [videos/178-a-pedra-que-sumiu-no-natal/178-a-pedra-que-sumiu-no-natal.mp4](videos/178-a-pedra-que-sumiu-no-natal/178-a-pedra-que-sumiu-no-natal.mp4)
+- **Capa:** [videos/178-a-pedra-que-sumiu-no-natal/178-a-pedra-que-sumiu-no-natal-capa.jpg](videos/178-a-pedra-que-sumiu-no-natal/178-a-pedra-que-sumiu-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/178-a-pedra-que-sumiu-no-natal.md](roteiros/178-a-pedra-que-sumiu-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Natal de 1950, uma pedra usada na coroação de reis sumiu de uma abadia em Londres 👑🪨
+> Você toparia trocar a ceia por essa missão? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #historia #escocia
+
+## 179 — O Natal em que Chaplin partiu
+- **Vídeo:** [videos/179-o-natal-em-que-chaplin-partiu/179-o-natal-em-que-chaplin-partiu.mp4](videos/179-o-natal-em-que-chaplin-partiu/179-o-natal-em-que-chaplin-partiu.mp4)
+- **Capa:** [videos/179-o-natal-em-que-chaplin-partiu/179-o-natal-em-que-chaplin-partiu-capa.jpg](videos/179-o-natal-em-que-chaplin-partiu/179-o-natal-em-que-chaplin-partiu-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/179-o-natal-em-que-chaplin-partiu.md](roteiros/179-o-natal-em-que-chaplin-partiu.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Um dos maiores comediantes do cinema partiu num dia de Natal, e a história ainda teve um final inacreditável 🎬🎩
+> Qual filme faz você rir no Natal? Escreve aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #chaplin #cinema
