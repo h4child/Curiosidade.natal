@@ -109,7 +109,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 085 | A árvore mais famosa começou numa obra? | Árvore de Natal do Rockefeller Center (1931) | 55,8 s | 24/12/2026 | Sim, 25/12/2026 13:48 |
 | 086 | O rei que começou uma tradição? | Primeira mensagem de Natal de um rei pelo rádio (George V, 1932) | 54,2 s | 24/12/2026 | Sim, 25/12/2026 14:17 |
 | 103 | "Então é Natal" era um protesto? | A música "Então é Natal": original de Lennon e Yoko (1971) e versão de Simone (1995) | 47,2 s | 24/12/2026 | Sim, 25/12/2026 19:35 |
-| 104 | Quando desmontar a árvore de Natal? | O Dia de Reis, a Candelária e quando desmontar a árvore | 46,1 s | 24/12/2026 | Não |
+| 104 | Quando desmontar a árvore de Natal? | O Dia de Reis, a Candelária e quando desmontar a árvore | 46,1 s | 24/12/2026 | Sim, 25/12/2026 19:48 |
 | 105 | O bom rei Venceslau não era rei? | A canção Good King Wenceslas e o duque Venceslau da Boêmia | 51,3 s | 24/12/2026 | Não |
 | 111 | Onde o Natal chega primeiro? | Kiritimati, onde o Natal chega primeiro | 54,5 s | Revisado (sem aprovação) | Não |
 | 112 | O filme de Natal que foi um fracasso? | A Felicidade Não se Compra (1946): do fracasso à tradição | 59,6 s | Revisado (sem aprovação) | Não |
