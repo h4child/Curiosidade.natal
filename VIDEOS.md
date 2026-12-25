@@ -96,7 +96,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 091 | Por que esconder a vassoura no Natal? | O costume folclórico da Noruega de esconder vassouras na véspera | 40,7 s | 24/12/2026 | Sim, 25/12/2026 16:16 |
 | 092 | O caldeirão de moedas do Natal | A origem do caldeirão vermelho do Exército de Salvação (São Francisco, 1891) | 50,4 s | 24/12/2026 | Sim, 25/12/2026 16:36 |
 | 093 | Pedir abrigo de porta em porta no Natal? | Las Posadas, no México (16 a 24 de dezembro) | 52,3 s | 24/12/2026 | Sim, 25/12/2026 16:48 |
-| 097 | Por que esta porta é tão baixinha? | A Porta da Humildade da Basílica da Natividade, em Belém | 42,6 s | 24/12/2026 | Não |
+| 097 | Por que esta porta é tão baixinha? | A Porta da Humildade da Basílica da Natividade, em Belém | 42,6 s | 24/12/2026 | Sim, 25/12/2026 17:47 |
 | 098 | Achou uma fava no bolo? | Bolo-rei: a fava, o brinde e a tradição de pagar o próximo bolo | 44,4 s | 24/12/2026 | Não |
 | 099 | A cabana que criou a terra do Papai Noel? | Rovaniemi e a cabana feita para Eleanor Roosevelt (1950) | 48,1 s | 24/12/2026 | Não |
 | 100 | Boi e burro não estão no Evangelho? | O boi e o burro do presépio: Evangelhos, Isaías 1:3 e a tradição | 54,4 s | Revisado (sem aprovação) | Não |
