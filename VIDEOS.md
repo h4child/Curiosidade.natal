@@ -191,6 +191,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 183 | O menor cartão de Natal do mundo | Cartão de 15 x 20 micrômetros feito no Laboratório Nacional de Física do Reino Unido (2017) | 42,0 s | Revisado (sem aprovação) | Não |
 | 184 | Jesus nasceu antes de Cristo? | O cálculo de Dionísio, o Pequeno, e a data da morte do rei Herodes | 39,0 s | Revisado (sem aprovação) | Não |
 | 185 | Um presente para Titã | A sonda Huygens se solta da Cassini no Natal de 2004 e pousa em Titã | 40,6 s | Revisado (sem aprovação) | Não |
+| 186 | A música de inverno escrita no calor | "The Christmas Song", escrita num dia quente de julho de 1945 (Tormé e Wells) | 44,2 s | Revisado (sem aprovação) | Não |
+| 187 | A batalha depois da paz de Natal | Tratado de Gante (24/12/1814) e a Batalha de Nova Orleans | 45,8 s | Revisado (sem aprovação) | Não |
+| 188 | A ameixa que não era ameixa | O "sugar plum" do Natal era um confeito de açúcar | 40,1 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2403,3 +2406,42 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 > No Natal de 2004, uma sonda se soltou perto de Saturno rumo a uma lua que ninguém tinha tocado 🪐🎁
 > Para qual planeta você mandaria um presente? Comenta, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #espaco #saturno
+
+## 186 — A música de inverno escrita no calor
+- **Vídeo:** [videos/186-a-musica-de-inverno-escrita-no-calor/186-a-musica-de-inverno-escrita-no-calor.mp4](videos/186-a-musica-de-inverno-escrita-no-calor/186-a-musica-de-inverno-escrita-no-calor.mp4)
+- **Capa:** [videos/186-a-musica-de-inverno-escrita-no-calor/186-a-musica-de-inverno-escrita-no-calor-capa.jpg](videos/186-a-musica-de-inverno-escrita-no-calor/186-a-musica-de-inverno-escrita-no-calor-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/186-a-musica-de-inverno-escrita-no-calor.md](roteiros/186-a-musica-de-inverno-escrita-no-calor.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma das músicas mais aconchegantes do Natal nasceu num dia de calor ☀️🌰
+> Que música deixa o seu Natal com cara de Natal? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #musicadenatal #thechristmassong
+
+## 187 — A batalha depois da paz de Natal
+- **Vídeo:** [videos/187-a-batalha-depois-da-paz-de-natal/187-a-batalha-depois-da-paz-de-natal.mp4](videos/187-a-batalha-depois-da-paz-de-natal/187-a-batalha-depois-da-paz-de-natal.mp4)
+- **Capa:** [videos/187-a-batalha-depois-da-paz-de-natal/187-a-batalha-depois-da-paz-de-natal-capa.jpg](videos/187-a-batalha-depois-da-paz-de-natal/187-a-batalha-depois-da-paz-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/187-a-batalha-depois-da-paz-de-natal.md](roteiros/187-a-batalha-depois-da-paz-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma paz assinada na véspera de Natal não impediu uma grande batalha 🕊️
+> Você já recebeu uma notícia tarde demais? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #historia #vesperadenatal
+
+## 188 — A ameixa que não era ameixa
+- **Vídeo:** [videos/188-a-ameixa-que-nao-era-ameixa/188-a-ameixa-que-nao-era-ameixa.mp4](videos/188-a-ameixa-que-nao-era-ameixa/188-a-ameixa-que-nao-era-ameixa.mp4)
+- **Capa:** [videos/188-a-ameixa-que-nao-era-ameixa/188-a-ameixa-que-nao-era-ameixa-capa.jpg](videos/188-a-ameixa-que-nao-era-ameixa/188-a-ameixa-que-nao-era-ameixa-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/188-a-ameixa-que-nao-era-ameixa.md](roteiros/188-a-ameixa-que-nao-era-ameixa.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> A Fada do Quebra-Nozes leva o nome de um doce de ameixa... sem ameixa 🍬
+> Que doce não pode faltar no seu Natal? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #quebranozes #docesdenatal
