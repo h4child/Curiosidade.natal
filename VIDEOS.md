@@ -104,7 +104,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 102 | Código secreto na música de Natal? | "Os Doze Dias de Natal" e o mito do código secreto | 54,1 s | Revisado (sem aprovação) | Não |
 | 087 | Um boneco fazendo cocô no presépio? | O caganer, o boneco do presépio catalão | 50,3 s | 24/12/2026 | Sim, 25/12/2026 14:36 |
 | 088 | O gato que come quem não ganha roupa | O Gato de Natal da Islândia (Jólakötturinn) | 47,6 s | 24/12/2026 | Sim, 25/12/2026 14:48 |
-| 089 | Mingau para um duende no Natal? | O mingau de Natal para o nisse/tomte na Escandinávia | 43,4 s | 24/12/2026 | Não |
+| 089 | Mingau para um duende no Natal? | O mingau de Natal para o nisse/tomte na Escandinávia | 43,4 s | 24/12/2026 | Sim, 25/12/2026 15:16 |
 | 084 | O telescópio que partiu no Natal | Lançamento do telescópio James Webb em 25/12/2021 | 49,9 s | 24/12/2026 | Sim, 25/12/2026 13:35 |
 | 085 | A árvore mais famosa começou numa obra? | Árvore de Natal do Rockefeller Center (1931) | 55,8 s | 24/12/2026 | Sim, 25/12/2026 13:48 |
 | 086 | O rei que começou uma tradição? | Primeira mensagem de Natal de um rei pelo rádio (George V, 1932) | 54,2 s | 24/12/2026 | Sim, 25/12/2026 14:17 |
