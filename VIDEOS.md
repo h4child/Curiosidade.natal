@@ -80,7 +80,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 072 | Árvore de Natal de escova de banheiro? | Origem da árvore de Natal artificial e a história das escovas | 54,7 s | 24/12/2026 | Sim, 25/12/2026 09:16 |
 | 073 | A Suécia para pra ver o Pato Donald? | O especial de Natal da Disney na TV sueca (Kalle Anka) | 48,0 s | 24/12/2026 | Sim, 25/12/2026 09:35 |
 | 074 | Um peixe vivo na banheira no Natal? | A carpa de Natal da República Tcheca | 48,7 s | 24/12/2026 | Sim, 25/12/2026 10:17 |
-| 075 | O 1º Papai Noel de loja? | James Edgar, o Papai Noel da loja de Brockton (1890) | 52,4 s | 24/12/2026 | Não |
+| 075 | O 1º Papai Noel de loja? | James Edgar, o Papai Noel da loja de Brockton (1890) | 52,4 s | 24/12/2026 | Sim, 25/12/2026 10:36 |
 | 079 | Uma moeda escondida no pudim de Natal? | O Christmas pudding inglês, o Stir-up Sunday e a moeda de prata | 44,9 s | 24/12/2026 | Não |
 | 080 | O Natal com 13 sobremesas? | As treze sobremesas de Natal da Provença | 43,9 s | 24/12/2026 | Não |
 | 081 | Por que bacalhau no Natal? | O bacalhau na ceia e o jejum da véspera | 43,4 s | 24/12/2026 | Não |
