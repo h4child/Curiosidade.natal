@@ -69,7 +69,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 061 | O que quer dizer Noel? | Origem da palavra Noel (Papai Noel) | 41,8 s | 24/12/2026 | Sim, 24/12/2026 20:47 |
 | 062 | A Ilha Natal dos caranguejos | Christmas Island (1643) e a migração dos caranguejos vermelhos | 46,5 s | 24/12/2026 | Sim, 24/12/2026 21:02 |
 | 067 | Newton nasceu no Natal? | Isaac Newton nasceu em 25/12/1642 (calendário juliano) | 46,7 s | 24/12/2026 | Sim, 24/12/2026 22:16 |
-| 068 | O Natal que criou um imperador | Coroação de Carlos Magno no Natal do ano 800 | 42,2 s | 24/12/2026 | Não |
+| 068 | O Natal que criou um imperador | Coroação de Carlos Magno no Natal do ano 800 | 42,2 s | 24/12/2026 | Sim, 24/12/2026 22:35 |
 | 069 | As estrelas de Natal gigantes das Filipinas | Lanternas gigantes de Natal de San Fernando (Filipinas) | 45,4 s | 24/12/2026 | Não |
 | 063 | Um picles escondido na árvore? | O enfeite de picles (Christmas pickle) | 48,8 s | 24/12/2026 | Sim, 24/12/2026 21:17 |
 | 064 | Aranha na árvore de Natal dá sorte? | Teias de aranha na árvore (Ucrânia) e o pavuk de palha | 44,1 s | 24/12/2026 | Sim, 24/12/2026 21:35 |
