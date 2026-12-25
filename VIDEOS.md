@@ -176,6 +176,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 168 | A 1ª mensagem de texto foi Feliz Natal | Primeiro SMS da história: "Merry Christmas" (1992) | 52,6 s | Revisado (sem aprovação) | Não |
 | 169 | A coroação de Natal que acabou em fogo | Coroação de Guilherme, o Conquistador, no Natal de 1066 | 49,0 s | Revisado (sem aprovação) | Não |
 | 170 | A nau de Colombo que virou forte no Natal | A Santa María encalha no Natal de 1492 e vira o forte La Navidad | 58,1 s | Revisado (sem aprovação) | Não |
+| 171 | O presente de Natal que sumiu em Marte | A sonda Beagle 2 devia pousar no Natal de 2003 e só foi achada em 2015 | 48,5 s | Revisado (sem aprovação) | Não |
+| 172 | O Natal do ciclone | O ciclone Tracy atinge Darwin no Natal de 1974 | 49,0 s | Revisado (sem aprovação) | Não |
+| 173 | O elefante que come árvore de Natal | Árvores de Natal não vendidas viram presente para animais em Berlim | 44,5 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2193,3 +2196,42 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > No Natal de 1990, o primeiro navegador da Web já funcionava 💻🎄 Qual foi o primeiro site que você abriu? Conta aqui, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #tecnologia #internet
+
+## 171 — O presente de Natal que sumiu em Marte
+- **Vídeo:** [videos/171-a-sonda-que-sumiu-no-natal/171-a-sonda-que-sumiu-no-natal.mp4](videos/171-a-sonda-que-sumiu-no-natal/171-a-sonda-que-sumiu-no-natal.mp4)
+- **Capa:** [videos/171-a-sonda-que-sumiu-no-natal/171-a-sonda-que-sumiu-no-natal-capa.jpg](videos/171-a-sonda-que-sumiu-no-natal/171-a-sonda-que-sumiu-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/171-a-sonda-que-sumiu-no-natal.md](roteiros/171-a-sonda-que-sumiu-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia natalina de domínio público em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Natal de 2003, a sonda britânica Beagle 2 devia pousar em Marte e dar sinal. Silêncio... até 2015. 🔴
+> Você daria outra chance a essa sonda? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #marte #espaco #curiosidadesdenatal
+
+## 172 — O Natal do ciclone
+- **Vídeo:** [videos/172-o-natal-do-ciclone-em-darwin/172-o-natal-do-ciclone-em-darwin.mp4](videos/172-o-natal-do-ciclone-em-darwin/172-o-natal-do-ciclone-em-darwin.mp4)
+- **Capa:** [videos/172-o-natal-do-ciclone-em-darwin/172-o-natal-do-ciclone-em-darwin-capa.jpg](videos/172-o-natal-do-ciclone-em-darwin/172-o-natal-do-ciclone-em-darwin-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/172-o-natal-do-ciclone-em-darwin.md](roteiros/172-o-natal-do-ciclone-em-darwin.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" (domínio público) em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Natal de 1974: enquanto muita gente esperava o Papai Noel, a cidade de Darwin, na Austrália, enfrentava o ciclone Tracy. 🌀
+> Você já passou um Natal com temporal? Conta aqui, deixa sua curtida e segue @curiosidade.natal!
+> #natal #curiosidades #historia #australia #curiosidadesdenatal
+
+## 173 — O elefante que come árvore de Natal
+- **Vídeo:** [videos/173-arvore-de-natal-para-elefante/173-arvore-de-natal-para-elefante.mp4](videos/173-arvore-de-natal-para-elefante/173-arvore-de-natal-para-elefante.mp4)
+- **Capa:** [videos/173-arvore-de-natal-para-elefante/173-arvore-de-natal-para-elefante-capa.jpg](videos/173-arvore-de-natal-para-elefante/173-arvore-de-natal-para-elefante-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/173-arvore-de-natal-para-elefante.md](roteiros/173-arvore-de-natal-para-elefante.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" (domínio público) em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Em Berlim, árvore de Natal que não foi vendida vira presente para os elefantes do zoológico. 🐘🎄
+> E a sua árvore, o que acontece com ela depois do Natal? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #elefante #animais #curiosidadesdenatal
