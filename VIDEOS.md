@@ -150,6 +150,10 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 142 | O Natal é declarado em voz alta? | A Declaração da Paz de Natal, lida ao meio-dia de 24/12 em Turku (Finlândia) | 58,9 s | Revisado (sem aprovação) | Não |
 | 143 | Presépio ou castelo? | As szopki de Cracóvia e o concurso de presépios desde 1937 | 57,8 s | Revisado (sem aprovação) | Não |
 | 144 | Natal com barco na Grécia? | Karavaki: o barco de Natal enfeitado na Grécia | 47,9 s | Revisado (sem aprovação) | Não |
+| 153 | A ceia de Natal com sete peixes? | Festa dos Sete Peixes, a véspera de Natal dos ítalo-americanos | 48,0 s | Revisado (sem aprovação) | Não |
+| 154 | A casinha de Natal veio de uma bruxa? | Casinha de biscoito de gengibre e o conto de João e Maria | 51,3 s | Revisado (sem aprovação) | Não |
+| 155 | Capim debaixo da cama? | A véspera de Reis em Porto Rico e o capim para os camelos | 42,4 s | Revisado (sem aprovação) | Não |
+| 156 | Uma árvore de Natal que boia? | A árvore de Natal flutuante da Lagoa Rodrigo de Freitas, no Rio (desde 1996) | 52,0 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1891,3 +1895,51 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Na Grécia, tem barco que vira enfeite de Natal ⛵✨ Você montaria um barco ou fica com a árvore? Diz nos comentários, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #grecia #karavaki #tradicoesdenatal
+
+## 153 — A ceia de Natal com sete peixes?
+- **Vídeo:** [videos/153-a-ceia-dos-sete-peixes/153-a-ceia-dos-sete-peixes.mp4](videos/153-a-ceia-dos-sete-peixes/153-a-ceia-dos-sete-peixes.mp4)
+- **Capa:** [videos/153-a-ceia-dos-sete-peixes/153-a-ceia-dos-sete-peixes-capa.jpg](videos/153-a-ceia-dos-sete-peixes/153-a-ceia-dos-sete-peixes-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/153-a-ceia-dos-sete-peixes.md](roteiros/153-a-ceia-dos-sete-peixes.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma ceia de Natal sem nenhuma carne e cheia de peixe 🐟🎄 Qual prato não pode faltar na sua? Comenta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #ceiadenatal #italia
+
+## 154 — A casinha de Natal veio de uma bruxa?
+- **Vídeo:** [videos/154-a-casinha-de-biscoito-e-o-conto-da-bruxa/154-a-casinha-de-biscoito-e-o-conto-da-bruxa.mp4](videos/154-a-casinha-de-biscoito-e-o-conto-da-bruxa/154-a-casinha-de-biscoito-e-o-conto-da-bruxa.mp4)
+- **Capa:** [videos/154-a-casinha-de-biscoito-e-o-conto-da-bruxa/154-a-casinha-de-biscoito-e-o-conto-da-bruxa-capa.jpg](videos/154-a-casinha-de-biscoito-e-o-conto-da-bruxa/154-a-casinha-de-biscoito-e-o-conto-da-bruxa-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/154-a-casinha-de-biscoito-e-o-conto-da-bruxa.md](roteiros/154-a-casinha-de-biscoito-e-o-conto-da-bruxa.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> A casinha mais doce do Natal tem uma bruxa na história 🏠🧹 Qual doce iria no seu telhado? Comenta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #joaoemaria #gengibre
+
+## 155 — Capim debaixo da cama?
+- **Vídeo:** [videos/155-capim-para-os-camelos-dos-reis/155-capim-para-os-camelos-dos-reis.mp4](videos/155-capim-para-os-camelos-dos-reis/155-capim-para-os-camelos-dos-reis.mp4)
+- **Capa:** [videos/155-capim-para-os-camelos-dos-reis/155-capim-para-os-camelos-dos-reis-capa.jpg](videos/155-capim-para-os-camelos-dos-reis/155-capim-para-os-camelos-dos-reis-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/155-capim-para-os-camelos-dos-reis.md](roteiros/155-capim-para-os-camelos-dos-reis.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Em Porto Rico tem criança deixando capim debaixo da cama 🐪🌿 Se os camelos passassem na sua casa, o que você deixaria? Comenta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #diadereis #portorico
+
+## 156 — Uma árvore de Natal que boia?
+- **Vídeo:** [videos/156-a-arvore-de-natal-que-flutua-no-rio/156-a-arvore-de-natal-que-flutua-no-rio.mp4](videos/156-a-arvore-de-natal-que-flutua-no-rio/156-a-arvore-de-natal-que-flutua-no-rio.mp4)
+- **Capa:** [videos/156-a-arvore-de-natal-que-flutua-no-rio/156-a-arvore-de-natal-que-flutua-no-rio-capa.jpg](videos/156-a-arvore-de-natal-que-flutua-no-rio/156-a-arvore-de-natal-que-flutua-no-rio-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/156-a-arvore-de-natal-que-flutua-no-rio.md](roteiros/156-a-arvore-de-natal-que-flutua-no-rio.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Rio tem uma árvore de Natal que boia 🎄🌊 Você já viu de perto? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #riodejaneiro #lagoa
