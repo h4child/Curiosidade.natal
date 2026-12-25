@@ -162,6 +162,10 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 150 | A cidade batizada na véspera de Natal? | Bethlehem, na Pensilvânia, nomeada na véspera de Natal de 1741 | 43,3 s | Revisado (sem aprovação) | Não |
 | 151 | O Natal começa na sauna? | Joulusauna, a sauna de Natal da Finlândia | 39,4 s | Revisado (sem aprovação) | Não |
 | 152 | Quem está atrás da máscara? | Julebukk, os mascarados que batem de porta em porta no Natal da Noruega | 45,5 s | Revisado (sem aprovação) | Não |
+| 157 | O cacto de Natal é brasileiro? | A flor-de-maio, o cacto de Natal nascido no Brasil | 53,2 s | Revisado (sem aprovação) | Não |
+| 158 | Queimar o diabo no Natal? | La Quema del Diablo, na Guatemala, em 7 de dezembro | 52,9 s | Revisado (sem aprovação) | Não |
+| 159 | Fogueiras para o Papai Noel? | Fogueiras de véspera de Natal no dique do Mississippi (Louisiana) | 52,6 s | Revisado (sem aprovação) | Não |
+| 160 | O Natal que tem nome de jogo? | Genna, o Natal etíope e o jogo de mesmo nome | 44,8 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2047,3 +2051,51 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Na Noruega, alguém mascarado pode bater na sua porta entre o Natal e o Ano-Novo 🎭🐐 Você abriria? Comenta aqui, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #noruega #julebukk
+
+## 157 — O cacto de Natal é brasileiro?
+- **Vídeo:** [videos/157-o-cacto-de-natal-e-brasileiro/157-o-cacto-de-natal-e-brasileiro.mp4](videos/157-o-cacto-de-natal-e-brasileiro/157-o-cacto-de-natal-e-brasileiro.mp4)
+- **Capa:** [videos/157-o-cacto-de-natal-e-brasileiro/157-o-cacto-de-natal-e-brasileiro-capa.jpg](videos/157-o-cacto-de-natal-e-brasileiro/157-o-cacto-de-natal-e-brasileiro-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/157-o-cacto-de-natal-e-brasileiro.md](roteiros/157-o-cacto-de-natal-e-brasileiro.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O famoso cacto de Natal nasceu nas serras do Brasil, e aqui a gente conhece por outro nome 🌵🌺 Você tem uma flor-de-maio em casa? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #cactodenatal #flordemaio #plantas
+
+## 158 — Queimar o diabo no Natal?
+- **Vídeo:** [videos/158-o-natal-da-guatemala-comeca-queimando-o-diabo/158-o-natal-da-guatemala-comeca-queimando-o-diabo.mp4](videos/158-o-natal-da-guatemala-comeca-queimando-o-diabo/158-o-natal-da-guatemala-comeca-queimando-o-diabo.mp4)
+- **Capa:** [videos/158-o-natal-da-guatemala-comeca-queimando-o-diabo/158-o-natal-da-guatemala-comeca-queimando-o-diabo-capa.jpg](videos/158-o-natal-da-guatemala-comeca-queimando-o-diabo/158-o-natal-da-guatemala-comeca-queimando-o-diabo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/158-o-natal-da-guatemala-comeca-queimando-o-diabo.md](roteiros/158-o-natal-da-guatemala-comeca-queimando-o-diabo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Guatemala tem gente que começa o Natal queimando o diabo 🔥😈 O que você queimaria, de brincadeira, antes do Natal? Escreve aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #guatemala #quemadeldiablo #tradicoes
+
+## 159 — Fogueiras para o Papai Noel?
+- **Vídeo:** [videos/159-fogueiras-gigantes-para-o-papai-noel/159-fogueiras-gigantes-para-o-papai-noel.mp4](videos/159-fogueiras-gigantes-para-o-papai-noel/159-fogueiras-gigantes-para-o-papai-noel.mp4)
+- **Capa:** [videos/159-fogueiras-gigantes-para-o-papai-noel/159-fogueiras-gigantes-para-o-papai-noel-capa.jpg](videos/159-fogueiras-gigantes-para-o-papai-noel/159-fogueiras-gigantes-para-o-papai-noel-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/159-fogueiras-gigantes-para-o-papai-noel.md](roteiros/159-fogueiras-gigantes-para-o-papai-noel.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Louisiana, a véspera de Natal ilumina a beira do Mississippi com fogueiras enormes 🔥🎅 Que formato você faria? Comenta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #louisiana #vesperadenatal #tradicoes
+
+## 160 — O Natal que tem nome de jogo?
+- **Vídeo:** [videos/160-o-jogo-que-tem-o-nome-do-natal/160-o-jogo-que-tem-o-nome-do-natal.mp4](videos/160-o-jogo-que-tem-o-nome-do-natal/160-o-jogo-que-tem-o-nome-do-natal.mp4)
+- **Capa:** [videos/160-o-jogo-que-tem-o-nome-do-natal/160-o-jogo-que-tem-o-nome-do-natal-capa.jpg](videos/160-o-jogo-que-tem-o-nome-do-natal/160-o-jogo-que-tem-o-nome-do-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/160-o-jogo-que-tem-o-nome-do-natal.md](roteiros/160-o-jogo-que-tem-o-nome-do-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em domínio público e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Etiópia, o Natal e um jogo têm o mesmo nome 🏑🎄 Você entraria nessa partida? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #etiopia #genna #tradicoes
