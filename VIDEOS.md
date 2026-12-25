@@ -194,6 +194,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 186 | A música de inverno escrita no calor | "The Christmas Song", escrita num dia quente de julho de 1945 (Tormé e Wells) | 44,2 s | Revisado (sem aprovação) | Não |
 | 187 | A batalha depois da paz de Natal | Tratado de Gante (24/12/1814) e a Batalha de Nova Orleans | 45,8 s | Revisado (sem aprovação) | Não |
 | 188 | A ameixa que não era ameixa | O "sugar plum" do Natal era um confeito de açúcar | 40,1 s | Revisado (sem aprovação) | Não |
+| 189 | A música de Natal feita quase na hora | "Feliz Navidad", de José Feliciano (1970): quase de improviso, top 10 dos EUA só 50 anos depois | 38,7 s | Revisado (sem aprovação) | Não |
+| 190 | O Natal que veio duas vezes | O Natal no calendário novo e no antigo, na Inglaterra de 1752 | 42,8 s | Revisado (sem aprovação) | Não |
+| 191 | O hit que esperou 36 anos | "Last Christmas", do Wham!, só chegou ao 1º lugar britânico em 2021 | 43,9 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2445,3 +2448,42 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 > A Fada do Quebra-Nozes leva o nome de um doce de ameixa... sem ameixa 🍬
 > Que doce não pode faltar no seu Natal? Comenta, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #quebranozes #docesdenatal
+
+## 189 — A música de Natal feita quase na hora
+- **Vídeo:** [videos/189-a-musica-de-natal-feita-quase-na-hora/189-a-musica-de-natal-feita-quase-na-hora.mp4](videos/189-a-musica-de-natal-feita-quase-na-hora/189-a-musica-de-natal-feita-quase-na-hora.mp4)
+- **Capa:** [videos/189-a-musica-de-natal-feita-quase-na-hora/189-a-musica-de-natal-feita-quase-na-hora-capa.jpg](videos/189-a-musica-de-natal-feita-quase-na-hora/189-a-musica-de-natal-feita-quase-na-hora-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/189-a-musica-de-natal-feita-quase-na-hora.md](roteiros/189-a-musica-de-natal-feita-quase-na-hora.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma das músicas de Natal mais famosas do mundo nasceu quase de improviso 🎸🎄
+> Qual música não pode faltar no seu Natal? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #musicadenatal #feliznavidad
+
+## 190 — O Natal que veio duas vezes
+- **Vídeo:** [videos/190-o-natal-que-veio-duas-vezes/190-o-natal-que-veio-duas-vezes.mp4](videos/190-o-natal-que-veio-duas-vezes/190-o-natal-que-veio-duas-vezes.mp4)
+- **Capa:** [videos/190-o-natal-que-veio-duas-vezes/190-o-natal-que-veio-duas-vezes-capa.jpg](videos/190-o-natal-que-veio-duas-vezes/190-o-natal-que-veio-duas-vezes-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/190-o-natal-que-veio-duas-vezes.md](roteiros/190-o-natal-que-veio-duas-vezes.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Em 1752, os ingleses dormiram no dia 2 e acordaram no dia 14 🗓️🎄
+> Você comemoraria o Natal duas vezes? Comenta, deixa sua curtida e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #historia #calendario
+
+## 191 — O hit que esperou 36 anos
+- **Vídeo:** [videos/191-o-hit-que-esperou-36-anos/191-o-hit-que-esperou-36-anos.mp4](videos/191-o-hit-que-esperou-36-anos/191-o-hit-que-esperou-36-anos.mp4)
+- **Capa:** [videos/191-o-hit-que-esperou-36-anos/191-o-hit-que-esperou-36-anos-capa.jpg](videos/191-o-hit-que-esperou-36-anos/191-o-hit-que-esperou-36-anos-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/191-o-hit-que-esperou-36-anos.md](roteiros/191-o-hit-que-esperou-36-anos.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Um dos maiores sucessos de Natal esperou 36 anos pelo 1º lugar 🎶🎄
+> Você ama ou já cansou dessa música? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #musicadenatal #lastchristmas
