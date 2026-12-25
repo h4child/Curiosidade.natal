@@ -166,6 +166,10 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 158 | Queimar o diabo no Natal? | La Quema del Diablo, na Guatemala, em 7 de dezembro | 52,9 s | Revisado (sem aprovação) | Não |
 | 159 | Fogueiras para o Papai Noel? | Fogueiras de véspera de Natal no dique do Mississippi (Louisiana) | 52,6 s | Revisado (sem aprovação) | Não |
 | 160 | O Natal que tem nome de jogo? | Genna, o Natal etíope e o jogo de mesmo nome | 44,8 s | Revisado (sem aprovação) | Não |
+| 161 | O bolo de Natal do Japão | O bolo branco com morangos que virou símbolo do Natal japonês (e a antiga gíria) | 51,1 s | Revisado (sem aprovação) | Não |
+| 162 | Junkanoo, o desfile da madrugada | Junkanoo, o desfile de Natal e Ano-Novo das Bahamas | 51,4 s | Revisado (sem aprovação) | Não |
+| 163 | Os meninos da carriça | Wren Boys: a tradição irlandesa do dia 26 de dezembro | 50,3 s | Revisado (sem aprovação) | Não |
+| 164 | Parrandas, a batalha de luzes | As Parrandas de Remedios, na véspera de Natal em Cuba | 50,4 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2099,3 +2103,51 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Na Etiópia, o Natal e um jogo têm o mesmo nome 🏑🎄 Você entraria nessa partida? Conta nos comentários, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #etiopia #genna #tradicoes
+
+## 161 — O bolo de Natal do Japão
+- **Vídeo:** [videos/161-o-bolo-de-natal-do-japao/161-o-bolo-de-natal-do-japao.mp4](videos/161-o-bolo-de-natal-do-japao/161-o-bolo-de-natal-do-japao.mp4)
+- **Capa:** [videos/161-o-bolo-de-natal-do-japao/161-o-bolo-de-natal-do-japao-capa.jpg](videos/161-o-bolo-de-natal-do-japao/161-o-bolo-de-natal-do-japao-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/161-o-bolo-de-natal-do-japao.md](roteiros/161-o-bolo-de-natal-do-japao.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Japão, o Natal tem um bolo branco coberto de morangos 🍰🎄 E na sua ceia, que doce não pode faltar? Conta aqui, deixa o like e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #japao #bolodenatal
+
+## 162 — Junkanoo, o desfile da madrugada
+- **Vídeo:** [videos/162-junkanoo-o-desfile-da-madrugada/162-junkanoo-o-desfile-da-madrugada.mp4](videos/162-junkanoo-o-desfile-da-madrugada/162-junkanoo-o-desfile-da-madrugada.mp4)
+- **Capa:** [videos/162-junkanoo-o-desfile-da-madrugada/162-junkanoo-o-desfile-da-madrugada-capa.jpg](videos/162-junkanoo-o-desfile-da-madrugada/162-junkanoo-o-desfile-da-madrugada-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/162-junkanoo-o-desfile-da-madrugada.md](roteiros/162-junkanoo-o-desfile-da-madrugada.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Deck the Halls" (domínio público) com tambores e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Nas Bahamas, o Natal desfila de madrugada 🥁🎭 Você acordaria para ver? Responde aqui, deixa o like e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #bahamas #junkanoo
+
+## 163 — Os meninos da carriça
+- **Vídeo:** [videos/163-os-meninos-da-carrica/163-os-meninos-da-carrica.mp4](videos/163-os-meninos-da-carrica/163-os-meninos-da-carrica.mp4)
+- **Capa:** [videos/163-os-meninos-da-carrica/163-os-meninos-da-carrica-capa.jpg](videos/163-os-meninos-da-carrica/163-os-meninos-da-carrica-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/163-os-meninos-da-carrica.md](roteiros/163-os-meninos-da-carrica.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** jiga original feita por código e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Irlanda, o dia 26 de dezembro tem gente vestida de palha atrás de um passarinho 🐦 Sua cidade tem alguma tradição assim? Conta aqui, deixa o like e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #irlanda #wrenday
+
+## 164 — Parrandas, a batalha de luzes
+- **Vídeo:** [videos/164-parrandas-a-batalha-de-luzes/164-parrandas-a-batalha-de-luzes.mp4](videos/164-parrandas-a-batalha-de-luzes/164-parrandas-a-batalha-de-luzes.mp4)
+- **Capa:** [videos/164-parrandas-a-batalha-de-luzes/164-parrandas-a-batalha-de-luzes-capa.jpg](videos/164-parrandas-a-batalha-de-luzes/164-parrandas-a-batalha-de-luzes-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/164-parrandas-a-batalha-de-luzes.md](roteiros/164-parrandas-a-batalha-de-luzes.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** ritmo original feito por código e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Em Cuba, a véspera de Natal vira uma batalha de luzes 🎆🐓🦅 Você torceria pelo galo ou pelo gavião? Comenta, deixa o like e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #cuba #parrandas
