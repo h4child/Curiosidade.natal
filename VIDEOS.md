@@ -73,7 +73,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 069 | As estrelas de Natal gigantes das Filipinas | Lanternas gigantes de Natal de San Fernando (Filipinas) | 45,4 s | 24/12/2026 | Não |
 | 063 | Um picles escondido na árvore? | O enfeite de picles (Christmas pickle) | 48,8 s | 24/12/2026 | Sim, 24/12/2026 21:17 |
 | 064 | Aranha na árvore de Natal dá sorte? | Teias de aranha na árvore (Ucrânia) e o pavuk de palha | 44,1 s | 24/12/2026 | Sim, 24/12/2026 21:35 |
-| 065 | Missa de Natal de patins? | Patinatas e missas de aguinaldo (Caracas, Venezuela) | 44,0 s | 24/12/2026 | Não |
+| 065 | Missa de Natal de patins? | Patinatas e missas de aguinaldo (Caracas, Venezuela) | 44,0 s | 24/12/2026 | Sim, 24/12/2026 21:48 |
 | 066 | Por que o 13º é de Natal? | O 13º salário, a "gratificação de Natal" (Lei 4.090, de 1962) | 59,9 s | 24/12/2026 | Não |
 | 070 | O ataque na noite de Natal | Washington atravessa o rio Delaware na noite de 25/12/1776 e ataca Trenton | 62,1 s | 24/12/2026 | Não |
 | 071 | O Natal com enxurrada de livros? | Jólabókaflóð, a enxurrada de livros de Natal da Islândia | 41,2 s | 24/12/2026 | Não |
