@@ -185,6 +185,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 177 | A árvore de Natal feita de latas | Astronautas da Skylab montam uma árvore de Natal com latas de comida (1973) | 46,1 s | Revisado (sem aprovação) | Não |
 | 178 | A pedra que sumiu no Natal | Estudantes escoceses levam a Pedra do Destino da Abadia de Westminster no Natal de 1950 | 46,8 s | Revisado (sem aprovação) | Não |
 | 179 | O Natal em que Chaplin partiu | Charlie Chaplin morre no Natal de 1977, e o caixão é roubado meses depois | 44,0 s | Revisado (sem aprovação) | Não |
+| 180 | As renas do Papai Noel são fêmeas? | As renas do Papai Noel provavelmente são fêmeas (galhada) | 38,5 s | Revisado (sem aprovação) | Não |
+| 181 | Um rei compôs este hino de Natal? | "Adeste Fideles" e a lenda do rei de Portugal | 44,6 s | Revisado (sem aprovação) | Não |
+| 182 | O presente de Natal que não serviu | "O Presente dos Magos", de O. Henry (1905) | 44,3 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2319,3 +2322,42 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 > Um dos maiores comediantes do cinema partiu num dia de Natal, e a história ainda teve um final inacreditável 🎬🎩
 > Qual filme faz você rir no Natal? Escreve aqui, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #chaplin #cinema
+
+## 180 — As renas do Papai Noel são fêmeas?
+- **Vídeo:** [videos/180-as-renas-do-papai-noel-sao-femeas/180-as-renas-do-papai-noel-sao-femeas.mp4](videos/180-as-renas-do-papai-noel-sao-femeas/180-as-renas-do-papai-noel-sao-femeas.mp4)
+- **Capa:** [videos/180-as-renas-do-papai-noel-sao-femeas/180-as-renas-do-papai-noel-sao-femeas-capa.jpg](videos/180-as-renas-do-papai-noel-sao-femeas/180-as-renas-do-papai-noel-sao-femeas-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/180-as-renas-do-papai-noel-sao-femeas.md](roteiros/180-as-renas-do-papai-noel-sao-femeas.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" (domínio público) em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> As renas do Papai Noel têm um segredo na cabeça 🦌
+> E você, imaginava o trenó puxado por meninas? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #renas #papainoel
+
+## 181 — Um rei compôs este hino de Natal?
+- **Vídeo:** [videos/181-a-musica-do-rei-de-portugal/181-a-musica-do-rei-de-portugal.mp4](videos/181-a-musica-do-rei-de-portugal/181-a-musica-do-rei-de-portugal.mp4)
+- **Capa:** [videos/181-a-musica-do-rei-de-portugal/181-a-musica-do-rei-de-portugal-capa.jpg](videos/181-a-musica-do-rei-de-portugal/181-a-musica-do-rei-de-portugal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/181-a-musica-do-rei-de-portugal.md](roteiros/181-a-musica-do-rei-de-portugal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música composta por código; efeitos feitos por código.
+- **Legenda para postar:**
+
+> Foi um rei de Portugal que compôs o Adeste Fideles? 👑🎶
+> Qual música não pode faltar no seu Natal? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #musicadenatal #adestefideles
+
+## 182 — O presente de Natal que não serviu
+- **Vídeo:** [videos/182-o-presente-que-nao-serviu/182-o-presente-que-nao-serviu.mp4](videos/182-o-presente-que-nao-serviu/182-o-presente-que-nao-serviu.mp4)
+- **Capa:** [videos/182-o-presente-que-nao-serviu/182-o-presente-que-nao-serviu-capa.jpg](videos/182-o-presente-que-nao-serviu/182-o-presente-que-nao-serviu-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/182-o-presente-que-nao-serviu.md](roteiros/182-o-presente-que-nao-serviu.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música composta por código; efeitos feitos por código.
+- **Legenda para postar:**
+
+> Dois presentes perfeitos, e nenhum servia: o conto de Natal de O. Henry 🎁
+> Qual presente mais marcou a sua vida? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #contodenatal #presente
