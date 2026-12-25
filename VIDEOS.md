@@ -179,6 +179,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 171 | O presente de Natal que sumiu em Marte | A sonda Beagle 2 devia pousar no Natal de 2003 e só foi achada em 2015 | 48,5 s | Revisado (sem aprovação) | Não |
 | 172 | O Natal do ciclone | O ciclone Tracy atinge Darwin no Natal de 1974 | 49,0 s | Revisado (sem aprovação) | Não |
 | 173 | O elefante que come árvore de Natal | Árvores de Natal não vendidas viram presente para animais em Berlim | 44,5 s | Revisado (sem aprovação) | Não |
+| 174 | Um país onde o Natal tem outro nome? | No Uruguai, o 25 de dezembro é oficialmente o Dia da Família (lei de 1919) | 42,9 s | Revisado (sem aprovação) | Não |
+| 175 | O presente de Natal que era amargo | O que é a mirra, um dos presentes dos magos | 41,2 s | Revisado (sem aprovação) | Não |
+| 176 | A gemada que virou revolta | A Revolta da Gemada de West Point, Natal de 1826 | 43,0 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2235,3 +2238,42 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 > Em Berlim, árvore de Natal que não foi vendida vira presente para os elefantes do zoológico. 🐘🎄
 > E a sua árvore, o que acontece com ela depois do Natal? Comenta, curte e segue @curiosidade.natal!
 > #natal #curiosidades #elefante #animais #curiosidadesdenatal
+
+## 174 — Um país onde o Natal tem outro nome?
+- **Vídeo:** [videos/174-o-pais-onde-o-natal-tem-outro-nome/174-o-pais-onde-o-natal-tem-outro-nome.mp4](videos/174-o-pais-onde-o-natal-tem-outro-nome/174-o-pais-onde-o-natal-tem-outro-nome.mp4)
+- **Capa:** [videos/174-o-pais-onde-o-natal-tem-outro-nome/174-o-pais-onde-o-natal-tem-outro-nome-capa.jpg](videos/174-o-pais-onde-o-natal-tem-outro-nome/174-o-pais-onde-o-natal-tem-outro-nome-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/174-o-pais-onde-o-natal-tem-outro-nome.md](roteiros/174-o-pais-onde-o-natal-tem-outro-nome.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Noite Feliz" (domínio público) em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Uruguai, o 25 de dezembro é feriado, mas no calendário oficial se chama Dia da Família 🇺🇾🎄
+> E na sua casa, tem mais cara de Natal ou de Dia da Família? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #uruguai #diadafamilia
+
+## 175 — O presente de Natal que era amargo
+- **Vídeo:** [videos/175-a-mirra-o-presente-amargo/175-a-mirra-o-presente-amargo.mp4](videos/175-a-mirra-o-presente-amargo/175-a-mirra-o-presente-amargo.mp4)
+- **Capa:** [videos/175-a-mirra-o-presente-amargo/175-a-mirra-o-presente-amargo-capa.jpg](videos/175-a-mirra-o-presente-amargo/175-a-mirra-o-presente-amargo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/175-a-mirra-o-presente-amargo.md](roteiros/175-a-mirra-o-presente-amargo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Noite Feliz" (domínio público) em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Ouro todo mundo conhece. Mas você sabe o que é a mirra, o presente amargo dos magos? ✨🌿
+> Que presente você levaria para o bebê? Conta aqui, deixa o like e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #mirra #reismagos
+
+## 176 — A gemada que virou revolta
+- **Vídeo:** [videos/176-a-gemada-que-virou-revolta/176-a-gemada-que-virou-revolta.mp4](videos/176-a-gemada-que-virou-revolta/176-a-gemada-que-virou-revolta.mp4)
+- **Capa:** [videos/176-a-gemada-que-virou-revolta/176-a-gemada-que-virou-revolta-capa.jpg](videos/176-a-gemada-que-virou-revolta/176-a-gemada-que-virou-revolta-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/176-a-gemada-que-virou-revolta.md](roteiros/176-a-gemada-que-virou-revolta.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" (domínio público) em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma gemada de Natal terminou em quebra-quebra na academia militar de West Point, em 1826 🥛💥
+> E na sua ceia, que bebida não pode faltar? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #historia #westpoint
