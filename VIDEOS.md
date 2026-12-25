@@ -154,6 +154,10 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 154 | A casinha de Natal veio de uma bruxa? | Casinha de biscoito de gengibre e o conto de João e Maria | 51,3 s | Revisado (sem aprovação) | Não |
 | 155 | Capim debaixo da cama? | A véspera de Reis em Porto Rico e o capim para os camelos | 42,4 s | Revisado (sem aprovação) | Não |
 | 156 | Uma árvore de Natal que boia? | A árvore de Natal flutuante da Lagoa Rodrigo de Freitas, no Rio (desde 1996) | 52,0 s | Revisado (sem aprovação) | Não |
+| 145 | O navio das árvores de Natal | A escuna Rouse Simmons, que afundou no Lago Michigan em 1912 levando árvores para Chicago | 46,2 s | Revisado (sem aprovação) | Não |
+| 146 | A pirâmide de Natal que gira sozinha | A pirâmide de Natal dos Montes Metalíferos (Erzgebirge), que gira com o calor das velas | 42,8 s | Revisado (sem aprovação) | Não |
+| 147 | A Queima da Lapinha | A Queima da Lapinha no Dia de Reis, no Nordeste (Recife e Olinda) | 40,3 s | Revisado (sem aprovação) | Não |
+| 148 | A vela na janela na Irlanda | A vela acesa na janela na véspera de Natal, na Irlanda | 42,3 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1943,3 +1947,51 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > No Rio tem uma árvore de Natal que boia 🎄🌊 Você já viu de perto? Conta aqui, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #riodejaneiro #lagoa
+
+## 145 — O navio das árvores de Natal
+- **Vídeo:** [videos/145-o-navio-das-arvores-de-natal/145-o-navio-das-arvores-de-natal.mp4](videos/145-o-navio-das-arvores-de-natal/145-o-navio-das-arvores-de-natal.mp4)
+- **Capa:** [videos/145-o-navio-das-arvores-de-natal/145-o-navio-das-arvores-de-natal-capa.jpg](videos/145-o-navio-das-arvores-de-natal/145-o-navio-das-arvores-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/145-o-navio-das-arvores-de-natal.md](roteiros/145-o-navio-das-arvores-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Noite Feliz" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Um veleiro cheio de pinheiros saiu rumo a Chicago e nunca chegou 🌲⛵ Você já conhecia o navio das árvores de Natal? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #arvoredenatal #historia
+
+## 146 — A pirâmide de Natal que gira sozinha
+- **Vídeo:** [videos/146-a-piramide-de-natal-que-gira-sozinha/146-a-piramide-de-natal-que-gira-sozinha.mp4](videos/146-a-piramide-de-natal-que-gira-sozinha/146-a-piramide-de-natal-que-gira-sozinha.mp4)
+- **Capa:** [videos/146-a-piramide-de-natal-que-gira-sozinha/146-a-piramide-de-natal-que-gira-sozinha-capa.jpg](videos/146-a-piramide-de-natal-que-gira-sozinha/146-a-piramide-de-natal-que-gira-sozinha-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/146-a-piramide-de-natal-que-gira-sozinha.md](roteiros/146-a-piramide-de-natal-que-gira-sozinha.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "O Tannenbaum" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Sem pilha e sem tomada: é o calor das velas que faz essa pirâmide de Natal girar 🕯️🎄 Você teria uma em casa? Comenta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #alemanha #decoracaodenatal
+
+## 147 — A Queima da Lapinha
+- **Vídeo:** [videos/147-a-queima-da-lapinha/147-a-queima-da-lapinha.mp4](videos/147-a-queima-da-lapinha/147-a-queima-da-lapinha.mp4)
+- **Capa:** [videos/147-a-queima-da-lapinha/147-a-queima-da-lapinha-capa.jpg](videos/147-a-queima-da-lapinha/147-a-queima-da-lapinha-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/147-a-queima-da-lapinha.md](roteiros/147-a-queima-da-lapinha.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Nordeste, o ciclo do Natal se despede em volta do fogo 🔥⭐ Qual pedido você colocaria na lapinha? Escreve aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #diadereis #nordeste
+
+## 148 — A vela na janela na Irlanda
+- **Vídeo:** [videos/148-a-vela-na-janela-na-irlanda/148-a-vela-na-janela-na-irlanda.mp4](videos/148-a-vela-na-janela-na-irlanda/148-a-vela-na-janela-na-irlanda.mp4)
+- **Capa:** [videos/148-a-vela-na-janela-na-irlanda/148-a-vela-na-janela-na-irlanda-capa.jpg](videos/148-a-vela-na-janela-na-irlanda/148-a-vela-na-janela-na-irlanda-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/148-a-vela-na-janela-na-irlanda.md](roteiros/148-a-vela-na-janela-na-irlanda.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "The First Noel" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma vela na janela, na véspera de Natal, para dizer: aqui tem lugar 🕯️ Para quem você acenderia uma? Marca essa pessoa, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #irlanda #tradicaodenatal
