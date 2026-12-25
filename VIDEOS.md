@@ -158,6 +158,10 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 146 | A pirâmide de Natal que gira sozinha | A pirâmide de Natal dos Montes Metalíferos (Erzgebirge), que gira com o calor das velas | 42,8 s | Revisado (sem aprovação) | Não |
 | 147 | A Queima da Lapinha | A Queima da Lapinha no Dia de Reis, no Nordeste (Recife e Olinda) | 40,3 s | Revisado (sem aprovação) | Não |
 | 148 | A vela na janela na Irlanda | A vela acesa na janela na véspera de Natal, na Irlanda | 42,3 s | Revisado (sem aprovação) | Não |
+| 149 | A lareira que virou programa de TV? | Yule Log, a lareira transmitida pelo canal WPIX (Nova York, 1966) | 44,4 s | Revisado (sem aprovação) | Não |
+| 150 | A cidade batizada na véspera de Natal? | Bethlehem, na Pensilvânia, nomeada na véspera de Natal de 1741 | 43,3 s | Revisado (sem aprovação) | Não |
+| 151 | O Natal começa na sauna? | Joulusauna, a sauna de Natal da Finlândia | 39,4 s | Revisado (sem aprovação) | Não |
+| 152 | Quem está atrás da máscara? | Julebukk, os mascarados que batem de porta em porta no Natal da Noruega | 45,5 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -1995,3 +1999,51 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > Uma vela na janela, na véspera de Natal, para dizer: aqui tem lugar 🕯️ Para quem você acenderia uma? Marca essa pessoa, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #irlanda #tradicaodenatal
+
+## 149 — A lareira que virou programa de TV?
+- **Vídeo:** [videos/149-a-lareira-que-virou-programa-de-tv/149-a-lareira-que-virou-programa-de-tv.mp4](videos/149-a-lareira-que-virou-programa-de-tv/149-a-lareira-que-virou-programa-de-tv.mp4)
+- **Capa:** [videos/149-a-lareira-que-virou-programa-de-tv/149-a-lareira-que-virou-programa-de-tv-capa.jpg](videos/149-a-lareira-que-virou-programa-de-tv/149-a-lareira-que-virou-programa-de-tv-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/149-a-lareira-que-virou-programa-de-tv.md](roteiros/149-a-lareira-que-virou-programa-de-tv.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Deck the Halls" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma TV já passou horas mostrando só uma lareira acesa na véspera de Natal 🔥📺 Você deixaria ligada na sua ceia? Comenta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #lareira #historiadatv
+
+## 150 — A cidade batizada na véspera de Natal?
+- **Vídeo:** [videos/150-a-cidade-batizada-na-vespera-de-natal/150-a-cidade-batizada-na-vespera-de-natal.mp4](videos/150-a-cidade-batizada-na-vespera-de-natal/150-a-cidade-batizada-na-vespera-de-natal.mp4)
+- **Capa:** [videos/150-a-cidade-batizada-na-vespera-de-natal/150-a-cidade-batizada-na-vespera-de-natal-capa.jpg](videos/150-a-cidade-batizada-na-vespera-de-natal/150-a-cidade-batizada-na-vespera-de-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/150-a-cidade-batizada-na-vespera-de-natal.md](roteiros/150-a-cidade-batizada-na-vespera-de-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "O Come, All Ye Faithful" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma cidade ganhou o nome numa noite de Natal, depois de um hino cantado num estábulo ✨ Que nome de Natal você daria para a sua? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #belem #historia
+
+## 151 — O Natal começa na sauna?
+- **Vídeo:** [videos/151-o-natal-comeca-na-sauna/151-o-natal-comeca-na-sauna.mp4](videos/151-o-natal-comeca-na-sauna/151-o-natal-comeca-na-sauna.mp4)
+- **Capa:** [videos/151-o-natal-comeca-na-sauna/151-o-natal-comeca-na-sauna-capa.jpg](videos/151-o-natal-comeca-na-sauna/151-o-natal-comeca-na-sauna-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/151-o-natal-comeca-na-sauna.md](roteiros/151-o-natal-comeca-na-sauna.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "Jingle Bells" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Finlândia, o Natal de muita gente começa numa sauna 🧖‍♂️🎄 Você começaria o seu assim? Conta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #finlandia #sauna
+
+## 152 — Quem está atrás da máscara?
+- **Vídeo:** [videos/152-quem-esta-atras-da-mascara/152-quem-esta-atras-da-mascara.mp4](videos/152-quem-esta-atras-da-mascara/152-quem-esta-atras-da-mascara.mp4)
+- **Capa:** [videos/152-quem-esta-atras-da-mascara/152-quem-esta-atras-da-mascara-capa.jpg](videos/152-quem-esta-atras-da-mascara/152-quem-esta-atras-da-mascara-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/152-quem-esta-atras-da-mascara.md](roteiros/152-quem-esta-atras-da-mascara.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D no estilo StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** "We Wish You a Merry Christmas" e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na Noruega, alguém mascarado pode bater na sua porta entre o Natal e o Ano-Novo 🎭🐐 Você abriria? Comenta aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #noruega #julebukk
