@@ -28,14 +28,43 @@ Os vídeos são feitos pelo Claude Code em um ambiente na nuvem (Linux, sem plac
 6. **Prévia.** Tirar fotos de alguns instantes para conferir enquadramento e texto antes do render completo.
 7. **Áudio.** Criar música e efeitos por código, baixar a música quando a voz fala e conferir o volume e o pico.
 8. **Render.** O Chromium desenha a 30 quadros por segundo e o FFmpeg monta o vídeo. O trabalho é dividido em blocos que rodam em paralelo.
-9. **Montagem.** Juntar os blocos com o áudio e gerar a capa (primeiro quadro).
+9. **Montagem.** Juntar os blocos com o áudio e gerar a capa (um quadro com o título).
 10. **Revisão.** Passar pelo checklist da seção 12 do [ROTEIRO-MESTRE.md](ROTEIRO-MESTRE.md) e corrigir o que precisar.
 11. **Guardar.** Enviar para a `main` o vídeo, a capa e o roteiro, e atualizar o `VIDEOS.md`.
 12. **Publicar.** Um agendamento pega o próximo reel da fila (coluna "Publicado no Instagram" do `VIDEOS.md`), em ordem de número.
 
-## Formato final
+## Qualidade dos vídeos
 
-1080 × 1920 (9:16), 30 quadros por segundo, MP4 com vídeo H.264 e áudio AAC 48 kHz.
+Padrão atual de entrega, desde 24/12/2026. Os vídeos mais antigos foram entregues com menos compressão (arquivos maiores).
+
+| Item | Valor |
+|------|-------|
+| Resolução | 1080 × 1920 (9:16) |
+| Quadros por segundo | 30 |
+| Vídeo | H.264, `yuv420p`, `crf 27`, `maxrate 3M`, `bufsize 6M`, preset `medium` |
+| Áudio | AAC 160 kbps, 48 kHz |
+| Volume | alvo de -14 LUFS, pico -1,5 dB |
+| Tamanho | em geral 9 a 15 MB para cerca de 45 segundos |
+| Render 3D | `s=1` (sem suavização extra) e sem desfoque de movimento |
+
+Visual: cenas 3D com câmera contínua, personagens e cenário com luz, legendas palavra por palavra, música e efeitos. O título da capa fica na tela nos primeiros 2,4 segundos (fonte DejaVu Sans Bold).
+
+## Como renderizar rápido
+
+Medido em máquina na nuvem com 4 núcleos, sem placa de vídeo:
+
+1. **Usar sempre `--q "s=1"`.** Sem informar o `s`, o motor usa 1.5, que é cerca de 2 vezes mais lento.
+2. **Não usar desfoque de movimento** (`mb` no `--q`), que deixa o render muito mais lento.
+3. **Dividir em blocos de 8 segundos (240 quadros) e rodar 4 ao mesmo tempo.**
+4. **Guardar os blocos prontos**, para não recomeçar do zero se algo parar.
+5. **Conferir com fotos e com `tools/framecheck.mjs` e `--camcheck` antes** do render completo.
+
+| O que | Tempo aproximado |
+|-------|------------------|
+| Render de 1 vídeo de 45 s com `s=1` | 20 minutos |
+| Render de 3 vídeos com `s=1` | 55 a 65 minutos |
+| Pesquisa, roteiro e cenas de 3 vídeos | 40 minutos ou mais |
+| Rodada completa de 3 vídeos | cerca de 2 horas |
 
 ## Como gerar um vídeo
 
@@ -56,17 +85,17 @@ STICKVIRAL_ZIP=/caminho/STICKVIRAL-original.zip scripts/setup.sh
 node tools/render.mjs episodes/NNN-titulo/index.html --q "s=1" --stills "0.5,3,8" --dir qc/NNN
 
 # 4. Render de um trecho (--t0 e --t1 em segundos)
-node tools/render.mjs episodes/NNN-titulo/index.html --q "s=1.5" --out bloco0.mp4 --t0 0 --t1 8
+node tools/render.mjs episodes/NNN-titulo/index.html --q "s=1" --out bloco0.mp4 --t0 0 --t1 8
 
 # 5. Juntar os blocos (listados em lista.txt) com o áudio mixado
 ffmpeg -f concat -safe 0 -i lista.txt -i mix.wav -map 0:v -map 1:a \
-  -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart final.mp4
+  -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 \
+  -c:v libx264 -preset medium -crf 27 -maxrate 3M -bufsize 6M -pix_fmt yuv420p -r 30 \
+  -c:a aac -b:a 160k -shortest -movflags +faststart final.mp4
 
-# 6. Capa
-ffmpeg -i final.mp4 -frames:v 1 -q:v 2 capa.jpg
+# 6. Capa (um quadro em que o título aparece)
+ffmpeg -ss 1.6 -i final.mp4 -frames:v 1 -q:v 3 capa.jpg
 ```
-
-O `s` é o nível de suavização da imagem: `s=1` é mais rápido e `s=1.5` é mais bonito. Sem placa de vídeo, o render leva cerca de 15 minutos por vídeo com `s=1` e 35 a 40 minutos com `s=1.5`, com blocos em paralelo.
 
 ## O que está e o que não está neste repositório
 
