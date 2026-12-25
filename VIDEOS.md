@@ -100,7 +100,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 098 | Achou uma fava no bolo? | Bolo-rei: a fava, o brinde e a tradição de pagar o próximo bolo | 44,4 s | 24/12/2026 | Sim, 25/12/2026 18:17 |
 | 099 | A cabana que criou a terra do Papai Noel? | Rovaniemi e a cabana feita para Eleanor Roosevelt (1950) | 48,1 s | 24/12/2026 | Sim, 25/12/2026 18:35 |
 | 100 | Boi e burro não estão no Evangelho? | O boi e o burro do presépio: Evangelhos, Isaías 1:3 e a tradição | 54,4 s | Revisado (sem aprovação) | Sim, 25/12/2026 18:48 |
-| 101 | Natal era noite de fantasmas? | Histórias de fantasma na véspera de Natal na Inglaterra vitoriana | 58,9 s | Revisado (sem aprovação) | Não |
+| 101 | Natal era noite de fantasmas? | Histórias de fantasma na véspera de Natal na Inglaterra vitoriana | 58,9 s | Revisado (sem aprovação) | Sim, 25/12/2026 19:02 |
 | 102 | Código secreto na música de Natal? | "Os Doze Dias de Natal" e o mito do código secreto | 54,1 s | Revisado (sem aprovação) | Não |
 | 087 | Um boneco fazendo cocô no presépio? | O caganer, o boneco do presépio catalão | 50,3 s | 24/12/2026 | Sim, 25/12/2026 14:36 |
 | 088 | O gato que come quem não ganha roupa | O Gato de Natal da Islândia (Jólakötturinn) | 47,6 s | 24/12/2026 | Sim, 25/12/2026 14:48 |
