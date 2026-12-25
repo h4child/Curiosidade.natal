@@ -197,6 +197,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 189 | A música de Natal feita quase na hora | "Feliz Navidad", de José Feliciano (1970): quase de improviso, top 10 dos EUA só 50 anos depois | 38,7 s | Revisado (sem aprovação) | Não |
 | 190 | O Natal que veio duas vezes | O Natal no calendário novo e no antigo, na Inglaterra de 1752 | 42,8 s | Revisado (sem aprovação) | Não |
 | 191 | O hit que esperou 36 anos | "Last Christmas", do Wham!, só chegou ao 1º lugar britânico em 2021 | 43,9 s | Revisado (sem aprovação) | Não |
+| 192 | O Papai Noel já fazia mágica em 1898? | O filme britânico "Santa Claus" (1898) e o truque da dupla exposição | 39,9 s | Revisado (sem aprovação) | Não |
+| 193 | Uma árvore de Natal no céu? | O Aglomerado da Árvore de Natal (NGC 2264), estrelas na constelação do Unicórnio | 42,9 s | Revisado (sem aprovação) | Não |
+| 194 | Os sinos de Natal em plena guerra | O poema "Christmas Bells", de Longfellow, escrito durante a Guerra Civil dos EUA | 42,2 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2487,3 +2490,42 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 > Um dos maiores sucessos de Natal esperou 36 anos pelo 1º lugar 🎶🎄
 > Você ama ou já cansou dessa música? Comenta, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #musicadenatal #lastchristmas
+
+## 192 — O Papai Noel já fazia mágica em 1898?
+- **Vídeo:** [videos/192-o-papai-noel-ja-fazia-magica-em-1898/192-o-papai-noel-ja-fazia-magica-em-1898.mp4](videos/192-o-papai-noel-ja-fazia-magica-em-1898/192-o-papai-noel-ja-fazia-magica-em-1898.mp4)
+- **Capa:** [videos/192-o-papai-noel-ja-fazia-magica-em-1898/192-o-papai-noel-ja-fazia-magica-em-1898-capa.jpg](videos/192-o-papai-noel-ja-fazia-magica-em-1898/192-o-papai-noel-ja-fazia-magica-em-1898-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/192-o-papai-noel-ja-fazia-magica-em-1898.md](roteiros/192-o-papai-noel-ja-fazia-magica-em-1898.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Em 1898 o Papai Noel já descia pela chaminé no cinema, com um truque de câmera 🎥🎅
+> Qual filme não pode faltar no seu Natal? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #cinema #papainoel
+
+## 193 — Uma árvore de Natal no céu?
+- **Vídeo:** [videos/193-uma-arvore-de-natal-no-ceu/193-uma-arvore-de-natal-no-ceu.mp4](videos/193-uma-arvore-de-natal-no-ceu/193-uma-arvore-de-natal-no-ceu.mp4)
+- **Capa:** [videos/193-uma-arvore-de-natal-no-ceu/193-uma-arvore-de-natal-no-ceu-capa.jpg](videos/193-uma-arvore-de-natal-no-ceu/193-uma-arvore-de-natal-no-ceu-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/193-uma-arvore-de-natal-no-ceu.md](roteiros/193-uma-arvore-de-natal-no-ceu.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Existe uma árvore de Natal feita de estrelas, e a luz dela viaja há mais de 2 mil anos ✨🎄
+> Que enfeite você colocaria numa árvore do espaço? Responde, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #astronomia #espaco
+
+## 194 — Os sinos de Natal em plena guerra
+- **Vídeo:** [videos/194-os-sinos-de-natal-em-plena-guerra/194-os-sinos-de-natal-em-plena-guerra.mp4](videos/194-os-sinos-de-natal-em-plena-guerra/194-os-sinos-de-natal-em-plena-guerra.mp4)
+- **Capa:** [videos/194-os-sinos-de-natal-em-plena-guerra/194-os-sinos-de-natal-em-plena-guerra-capa.jpg](videos/194-os-sinos-de-natal-em-plena-guerra/194-os-sinos-de-natal-em-plena-guerra-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/194-os-sinos-de-natal-em-plena-guerra.md](roteiros/194-os-sinos-de-natal-em-plena-guerra.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Um poeta em dor ouviu os sinos de Natal e duvidou da paz. A resposta virou canção 🔔🕊️
+> O que te dá esperança neste Natal? Escreve aqui, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #historia #sinosdenatal
