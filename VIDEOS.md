@@ -2203,7 +2203,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 - **Roteiro, cenas e fontes:** [roteiros/171-a-sonda-que-sumiu-no-natal.md](roteiros/171-a-sonda-que-sumiu-no-natal.md)
 - **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
 - **Voz:** narração `pf_dora` (Kokoro).
-- **Som:** melodia natalina de domínio público em caixinha de música e efeitos feitos por código.
+- **Som:** "Noite Feliz" (domínio público) em caixinha de música e efeitos feitos por código.
 - **Legenda para postar:**
 
 > No Natal de 2003, a sonda britânica Beagle 2 devia pousar em Marte e dar sinal. Silêncio... até 2015. 🔴
