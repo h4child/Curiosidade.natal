@@ -188,6 +188,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 180 | As renas do Papai Noel são fêmeas? | As renas do Papai Noel provavelmente são fêmeas (galhada) | 38,5 s | Revisado (sem aprovação) | Não |
 | 181 | Um rei compôs este hino de Natal? | "Adeste Fideles" e a lenda do rei de Portugal | 44,6 s | Revisado (sem aprovação) | Não |
 | 182 | O presente de Natal que não serviu | "O Presente dos Magos", de O. Henry (1905) | 44,3 s | Revisado (sem aprovação) | Não |
+| 183 | O menor cartão de Natal do mundo | Cartão de 15 x 20 micrômetros feito no Laboratório Nacional de Física do Reino Unido (2017) | 42,0 s | Revisado (sem aprovação) | Não |
+| 184 | Jesus nasceu antes de Cristo? | O cálculo de Dionísio, o Pequeno, e a data da morte do rei Herodes | 39,0 s | Revisado (sem aprovação) | Não |
+| 185 | Um presente para Titã | A sonda Huygens se solta da Cassini no Natal de 2004 e pousa em Titã | 40,6 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2361,3 +2364,42 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 > Dois presentes perfeitos, e nenhum servia: o conto de Natal de O. Henry 🎁
 > Qual presente mais marcou a sua vida? Conta nos comentários, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #contodenatal #presente
+
+## 183 — O menor cartão de Natal do mundo
+- **Vídeo:** [videos/183-o-menor-cartao-de-natal-do-mundo/183-o-menor-cartao-de-natal-do-mundo.mp4](videos/183-o-menor-cartao-de-natal-do-mundo/183-o-menor-cartao-de-natal-do-mundo.mp4)
+- **Capa:** [videos/183-o-menor-cartao-de-natal-do-mundo/183-o-menor-cartao-de-natal-do-mundo-capa.jpg](videos/183-o-menor-cartao-de-natal-do-mundo/183-o-menor-cartao-de-natal-do-mundo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/183-o-menor-cartao-de-natal-do-mundo.md](roteiros/183-o-menor-cartao-de-natal-do-mundo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O menor cartão de Natal do mundo cabe mais de 200 milhões de vezes num selo 🔬🎄
+> Se coubesse só uma palavra no seu cartão, qual seria? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #ciencia #cartaodenatal
+
+## 184 — Jesus nasceu antes de Cristo?
+- **Vídeo:** [videos/184-jesus-nasceu-antes-de-cristo/184-jesus-nasceu-antes-de-cristo.mp4](videos/184-jesus-nasceu-antes-de-cristo/184-jesus-nasceu-antes-de-cristo.mp4)
+- **Capa:** [videos/184-jesus-nasceu-antes-de-cristo/184-jesus-nasceu-antes-de-cristo-capa.jpg](videos/184-jesus-nasceu-antes-de-cristo/184-jesus-nasceu-antes-de-cristo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/184-jesus-nasceu-antes-de-cristo.md](roteiros/184-jesus-nasceu-antes-de-cristo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Será que Jesus nasceu antes de Cristo? A resposta está numa conta feita séculos depois 📜⭐
+> Você já sabia dessa? Conta aqui, deixa sua curtida e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #historia #jesus
+
+## 185 — Um presente para Titã
+- **Vídeo:** [videos/185-um-presente-para-tita/185-um-presente-para-tita.mp4](videos/185-um-presente-para-tita/185-um-presente-para-tita.mp4)
+- **Capa:** [videos/185-um-presente-para-tita/185-um-presente-para-tita-capa.jpg](videos/185-um-presente-para-tita/185-um-presente-para-tita-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/185-um-presente-para-tita.md](roteiros/185-um-presente-para-tita.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música (domínio público) e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Natal de 2004, uma sonda se soltou perto de Saturno rumo a uma lua que ninguém tinha tocado 🪐🎁
+> Para qual planeta você mandaria um presente? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #espaco #saturno
