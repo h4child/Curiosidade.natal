@@ -126,9 +126,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 118 | O código do Papai Noel é uma risada? | H0H 0H0, o código postal do Papai Noel no Canadá | 42,8 s | Revisado (sem aprovação) | Sim, 26/12/2026 04:26 |
 | 119 | A feira de Natal que vendia carne? | Striezelmarkt de Dresden: a feira de Natal citada desde 1434 | 45,7 s | Revisado (sem aprovação) | Sim, 26/12/2026 04:27 |
 | 120 | A caçada de Natal que virou contagem de aves | A contagem de aves de Natal que substituiu uma caçada (Frank Chapman, 1900) | 51,3 s | Revisado (sem aprovação) | Sim, 26/12/2026 04:27 |
-| 121 | O Brasil quis trocar o Papai Noel? | Vovô Índio, o "Papai Noel brasileiro" dos anos 1930 | 48,3 s | Revisado (sem aprovação) | Não |
-| 122 | Existe escola de Papai Noel? | A escola de Papai Noel de Charles W. Howard (1937) | 48,5 s | Revisado (sem aprovação) | Não |
-| 123 | O globo de neve veio de uma lâmpada? | O globo de neve de Erwin Perzy (Viena, por volta de 1900) | 48,6 s | Revisado (sem aprovação) | Não |
+| 121 | O Brasil quis trocar o Papai Noel? | Vovô Índio, o "Papai Noel brasileiro" dos anos 1930 | 48,3 s | Revisado (sem aprovação) | Sim, 26/12/2026 09:38 |
+| 122 | Existe escola de Papai Noel? | A escola de Papai Noel de Charles W. Howard (1937) | 48,5 s | Revisado (sem aprovação) | Sim, 26/12/2026 09:41 |
+| 123 | O globo de neve veio de uma lâmpada? | O globo de neve de Erwin Perzy (Viena, por volta de 1900) | 48,6 s | Revisado (sem aprovação) | Sim, 26/12/2026 09:42 |
 | 124 | Árvore de Natal de 750 metros? | A árvore de luzes de Gubbio, no monte Ingino (Itália, desde 1981) | 47,2 s | Revisado (sem aprovação) | Não |
 | 125 | Essa tradição nasceu num galpão? | A Festa das Nove Lições e Canções (Truro, 1880) | 51,3 s | Revisado (sem aprovação) | Não |
 | 126 | Natal com torcida de cor? | O Pastoril do Nordeste: cordão azul e cordão encarnado | 46,3 s | Revisado (sem aprovação) | Não |
