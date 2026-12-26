@@ -118,7 +118,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 107 | Natal na água gelada? | A Peter Pan Cup, corrida de natação de Natal no lago Serpentine (Londres) | 54,4 s | Revisado (sem aprovação) | Sim, 25/12/2026 20:48 |
 | 108 | Papai Noel surfista? | Os Surfing Santas de Cocoa Beach, na Flórida | 48,8 s | Revisado (sem aprovação) | Sim, 25/12/2026 21:02 |
 | 109 | Ceia de Natal no gelo? | O Natal de 1908 de Shackleton no platô da Antártida | 52,7 s | Revisado (sem aprovação) | Sim, 25/12/2026 21:16 |
-| 110 | Natal consertando o Hubble? | A missão STS-103, que consertou o Hubble no Natal de 1999 | 52,1 s | Revisado (sem aprovação) | Não |
+| 110 | Natal consertando o Hubble? | A missão STS-103, que consertou o Hubble no Natal de 1999 | 52,1 s | Revisado (sem aprovação) | Sim, 25/12/2026 21:35 |
 | 114 | O papel de presente nasceu de um imprevisto? | Folhas de forro de envelope vendidas como papel de presente (Kansas City, 1917) | 47,6 s | Revisado (sem aprovação) | Não |
 | 115 | No Havaí, o Natal soa assim? | "Mele Kalikimaka", o Feliz Natal do Havaí, e a canção de 1949 | 44,6 s | Revisado (sem aprovação) | Não |
 | 116 | Hit de Natal esperou 25 anos? | "All I Want for Christmas Is You": do lançamento (1994) ao 1º lugar da Hot 100 (2019) | 48,7 s | Revisado (sem aprovação) | Não |
