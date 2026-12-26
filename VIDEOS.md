@@ -119,13 +119,13 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 108 | Papai Noel surfista? | Os Surfing Santas de Cocoa Beach, na Flórida | 48,8 s | Revisado (sem aprovação) | Sim, 25/12/2026 21:02 |
 | 109 | Ceia de Natal no gelo? | O Natal de 1908 de Shackleton no platô da Antártida | 52,7 s | Revisado (sem aprovação) | Sim, 25/12/2026 21:16 |
 | 110 | Natal consertando o Hubble? | A missão STS-103, que consertou o Hubble no Natal de 1999 | 52,1 s | Revisado (sem aprovação) | Sim, 25/12/2026 21:35 |
-| 114 | O papel de presente nasceu de um imprevisto? | Folhas de forro de envelope vendidas como papel de presente (Kansas City, 1917) | 47,6 s | Revisado (sem aprovação) | Não |
-| 115 | No Havaí, o Natal soa assim? | "Mele Kalikimaka", o Feliz Natal do Havaí, e a canção de 1949 | 44,6 s | Revisado (sem aprovação) | Não |
-| 116 | Hit de Natal esperou 25 anos? | "All I Want for Christmas Is You": do lançamento (1994) ao 1º lugar da Hot 100 (2019) | 48,7 s | Revisado (sem aprovação) | Não |
-| 117 | Essa música não era de Natal? | "Carol of the Bells": o canto ucraniano de Ano-Novo "Shchedryk" (Leontovych, 1916) | 50,8 s | Revisado (sem aprovação) | Não |
-| 118 | O código do Papai Noel é uma risada? | H0H 0H0, o código postal do Papai Noel no Canadá | 42,8 s | Revisado (sem aprovação) | Não |
-| 119 | A feira de Natal que vendia carne? | Striezelmarkt de Dresden: a feira de Natal citada desde 1434 | 45,7 s | Revisado (sem aprovação) | Não |
-| 120 | A caçada de Natal que virou contagem de aves | A contagem de aves de Natal que substituiu uma caçada (Frank Chapman, 1900) | 51,3 s | Revisado (sem aprovação) | Não |
+| 114 | O papel de presente nasceu de um imprevisto? | Folhas de forro de envelope vendidas como papel de presente (Kansas City, 1917) | 47,6 s | Revisado (sem aprovação) | Sim, 26/12/2026 04:20 |
+| 115 | No Havaí, o Natal soa assim? | "Mele Kalikimaka", o Feliz Natal do Havaí, e a canção de 1949 | 44,6 s | Revisado (sem aprovação) | Sim, 26/12/2026 04:21 |
+| 116 | Hit de Natal esperou 25 anos? | "All I Want for Christmas Is You": do lançamento (1994) ao 1º lugar da Hot 100 (2019) | 48,7 s | Revisado (sem aprovação) | Sim, 26/12/2026 04:23 |
+| 117 | Essa música não era de Natal? | "Carol of the Bells": o canto ucraniano de Ano-Novo "Shchedryk" (Leontovych, 1916) | 50,8 s | Revisado (sem aprovação) | Sim, 26/12/2026 04:25 |
+| 118 | O código do Papai Noel é uma risada? | H0H 0H0, o código postal do Papai Noel no Canadá | 42,8 s | Revisado (sem aprovação) | Sim, 26/12/2026 04:26 |
+| 119 | A feira de Natal que vendia carne? | Striezelmarkt de Dresden: a feira de Natal citada desde 1434 | 45,7 s | Revisado (sem aprovação) | Sim, 26/12/2026 04:27 |
+| 120 | A caçada de Natal que virou contagem de aves | A contagem de aves de Natal que substituiu uma caçada (Frank Chapman, 1900) | 51,3 s | Revisado (sem aprovação) | Sim, 26/12/2026 04:27 |
 | 121 | O Brasil quis trocar o Papai Noel? | Vovô Índio, o "Papai Noel brasileiro" dos anos 1930 | 48,3 s | Revisado (sem aprovação) | Não |
 | 122 | Existe escola de Papai Noel? | A escola de Papai Noel de Charles W. Howard (1937) | 48,5 s | Revisado (sem aprovação) | Não |
 | 123 | O globo de neve veio de uma lâmpada? | O globo de neve de Erwin Perzy (Viena, por volta de 1900) | 48,6 s | Revisado (sem aprovação) | Não |
