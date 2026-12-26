@@ -112,8 +112,8 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 104 | Quando desmontar a árvore de Natal? | O Dia de Reis, a Candelária e quando desmontar a árvore | 46,1 s | 24/12/2026 | Sim, 25/12/2026 19:48 |
 | 105 | O bom rei Venceslau não era rei? | A canção Good King Wenceslas e o duque Venceslau da Boêmia | 51,3 s | 24/12/2026 | Sim, 25/12/2026 20:16 |
 | 111 | Onde o Natal chega primeiro? | Kiritimati, onde o Natal chega primeiro | 54,5 s | Revisado (sem aprovação) | Sim, 25/12/2026 21:48 |
-| 112 | O filme de Natal que foi um fracasso? | A Felicidade Não se Compra (1946): do fracasso à tradição | 59,6 s | Revisado (sem aprovação) | Não |
-| 113 | O chocotone nasceu no Brasil? | O Chocottone, criado no Brasil em 1978 | 52,6 s | Revisado (sem aprovação) | Não |
+| 112 | O filme de Natal que foi um fracasso? | A Felicidade Não se Compra (1946): do fracasso à tradição | 59,6 s | Revisado (sem aprovação) | Sim, 26/12/2026 04:14 |
+| 113 | O chocotone nasceu no Brasil? | O Chocottone, criado no Brasil em 1978 | 52,6 s | Revisado (sem aprovação) | Sim, 26/12/2026 04:17 |
 | 106 | Regata de Natal começa no dia 26? | A regata Sydney–Hobart, que larga no Boxing Day desde 1945 | 55,3 s | Revisado (sem aprovação) | Sim, 25/12/2026 20:36 |
 | 107 | Natal na água gelada? | A Peter Pan Cup, corrida de natação de Natal no lago Serpentine (Londres) | 54,4 s | Revisado (sem aprovação) | Sim, 25/12/2026 20:48 |
 | 108 | Papai Noel surfista? | Os Surfing Santas de Cocoa Beach, na Flórida | 48,8 s | Revisado (sem aprovação) | Sim, 25/12/2026 21:02 |
