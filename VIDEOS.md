@@ -132,11 +132,11 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 124 | Árvore de Natal de 750 metros? | A árvore de luzes de Gubbio, no monte Ingino (Itália, desde 1981) | 47,2 s | Revisado (sem aprovação) | Sim, 26/12/2026 10:52 |
 | 125 | Essa tradição nasceu num galpão? | A Festa das Nove Lições e Canções (Truro, 1880) | 51,3 s | Revisado (sem aprovação) | Sim, 26/12/2026 10:55 |
 | 126 | Natal com torcida de cor? | O Pastoril do Nordeste: cordão azul e cordão encarnado | 46,3 s | Revisado (sem aprovação) | Sim, 26/12/2026 10:55 |
-| 127 | O Natal que se planta? | O trigo de Santa Bárbara, plantado em 4/12 para o Natal (Provença e Líbano) | 48,8 s | Revisado (sem aprovação) | Não |
-| 128 | Natal com coração partido? | O Tannenbaum: a canção do pinheiro já falou de um amor infiel | 50,6 s | Revisado (sem aprovação) | Não |
-| 129 | Por que um passarinho no Natal? | O robin nos cartões de Natal e a lenda dos carteiros de vermelho (Inglaterra vitoriana) | 50,8 s | Revisado (sem aprovação) | Não |
-| 130 | Presentes que caem do céu? | Operation Christmas Drop: presentes de paraquedas no Pacífico desde 1952 | 52,1 s | Revisado (sem aprovação) | Não |
-| 131 | A árvore do Vaticano é tão nova? | A árvore de Natal da Praça de São Pedro, desde 1982 | 45,0 s | Revisado (sem aprovação) | Não |
+| 127 | O Natal que se planta? | O trigo de Santa Bárbara, plantado em 4/12 para o Natal (Provença e Líbano) | 48,8 s | Revisado (sem aprovação) | Sim, 26/12/2026 12:39 |
+| 128 | Natal com coração partido? | O Tannenbaum: a canção do pinheiro já falou de um amor infiel | 50,6 s | Revisado (sem aprovação) | Sim, 26/12/2026 12:39 |
+| 129 | Por que um passarinho no Natal? | O robin nos cartões de Natal e a lenda dos carteiros de vermelho (Inglaterra vitoriana) | 50,8 s | Revisado (sem aprovação) | Sim, 26/12/2026 12:42 |
+| 130 | Presentes que caem do céu? | Operation Christmas Drop: presentes de paraquedas no Pacífico desde 1952 | 52,1 s | Revisado (sem aprovação) | Sim, 26/12/2026 12:43 |
+| 131 | A árvore do Vaticano é tão nova? | A árvore de Natal da Praça de São Pedro, desde 1982 | 45,0 s | Revisado (sem aprovação) | Sim, 26/12/2026 12:44 |
 | 132 | Queimaram o Papai Noel? | O Papai Noel queimado em frente à catedral de Dijon (França, 1951) | 52 s | Revisado (sem aprovação) | Não |
 | 133 | Um prato vazio na ceia? | Wigilia: o lugar para o visitante inesperado (Polônia) | 47,2 s | Revisado (sem aprovação) | Não |
 | 134 | O Natal começa com fogo? | Noche de las Velitas, 7 de dezembro (Colômbia) | 48,4 s | Revisado (sem aprovação) | Não |
