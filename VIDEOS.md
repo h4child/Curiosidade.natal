@@ -129,9 +129,9 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 121 | O Brasil quis trocar o Papai Noel? | Vovô Índio, o "Papai Noel brasileiro" dos anos 1930 | 48,3 s | Revisado (sem aprovação) | Sim, 26/12/2026 09:38 |
 | 122 | Existe escola de Papai Noel? | A escola de Papai Noel de Charles W. Howard (1937) | 48,5 s | Revisado (sem aprovação) | Sim, 26/12/2026 09:41 |
 | 123 | O globo de neve veio de uma lâmpada? | O globo de neve de Erwin Perzy (Viena, por volta de 1900) | 48,6 s | Revisado (sem aprovação) | Sim, 26/12/2026 09:42 |
-| 124 | Árvore de Natal de 750 metros? | A árvore de luzes de Gubbio, no monte Ingino (Itália, desde 1981) | 47,2 s | Revisado (sem aprovação) | Não |
-| 125 | Essa tradição nasceu num galpão? | A Festa das Nove Lições e Canções (Truro, 1880) | 51,3 s | Revisado (sem aprovação) | Não |
-| 126 | Natal com torcida de cor? | O Pastoril do Nordeste: cordão azul e cordão encarnado | 46,3 s | Revisado (sem aprovação) | Não |
+| 124 | Árvore de Natal de 750 metros? | A árvore de luzes de Gubbio, no monte Ingino (Itália, desde 1981) | 47,2 s | Revisado (sem aprovação) | Sim, 26/12/2026 10:52 |
+| 125 | Essa tradição nasceu num galpão? | A Festa das Nove Lições e Canções (Truro, 1880) | 51,3 s | Revisado (sem aprovação) | Sim, 26/12/2026 10:55 |
+| 126 | Natal com torcida de cor? | O Pastoril do Nordeste: cordão azul e cordão encarnado | 46,3 s | Revisado (sem aprovação) | Sim, 26/12/2026 10:55 |
 | 127 | O Natal que se planta? | O trigo de Santa Bárbara, plantado em 4/12 para o Natal (Provença e Líbano) | 48,8 s | Revisado (sem aprovação) | Não |
 | 128 | Natal com coração partido? | O Tannenbaum: a canção do pinheiro já falou de um amor infiel | 50,6 s | Revisado (sem aprovação) | Não |
 | 129 | Por que um passarinho no Natal? | O robin nos cartões de Natal e a lenda dos carteiros de vermelho (Inglaterra vitoriana) | 50,8 s | Revisado (sem aprovação) | Não |
