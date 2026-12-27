@@ -69,6 +69,13 @@ A legenda troca a cada 0,3 a 0,6 s, com 1 a 3 palavras, sempre na mesma altura (
 - Mãos encostam em alguma coisa: alavanca, tubo, volante. Nunca braços soltos.
 - Movimento secundário: tira do capacete, fumaça, fones, gotas de suor.
 
+### Atuação de acordo com o perigo (retorno de 27/12/2026, vídeo da panela em chamas)
+No 288 os bonecos ficaram calmos demais: "você" com cara orgulhosa e o vizinho sorrindo com a panela pegando fogo, os dois parados perto das chamas, sem fumaça nem alarme. Nos próximos:
+- Quem está em perigo mostra medo ou esforço até se salvar. Cara calma, orgulhosa ou sorrindo só no alívio.
+- O ambiente reage (fumaça, alarme, água subindo, tremor, luz) e a ameaça cresce ao longo do vídeo.
+- Suspense antes da virada: câmera mais nervosa, bordas escuras pulsando, batida de coração, perto de um segundo de quase silêncio.
+- Antes de renderizar, rever a folha de contato perguntando em cada quadro: a cara e o corpo combinam com o que está acontecendo?
+
 ## 6. Luz, cor e cenário
 
 - **Duas cores em choque:** céu roxo e ferro laranja; cabine azul e alarme rosa; noite azul e ônibus vermelho.
