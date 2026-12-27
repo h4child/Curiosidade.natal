@@ -170,11 +170,11 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 162 | Junkanoo, o desfile da madrugada | Junkanoo, o desfile de Natal e Ano-Novo das Bahamas | 51,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:59 |
 | 163 | Os meninos da carriça | Wren Boys: a tradição irlandesa do dia 26 de dezembro | 50,3 s | Revisado (sem aprovação) | Sim, 27/12/2026 15:38 |
 | 164 | Parrandas, a batalha de luzes | As Parrandas de Remedios, na véspera de Natal em Cuba | 50,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 15:38 |
-| 165 | Um cometa de presente de Natal? | O cometa de Halley reaparece no Natal de 1758, como previsto | 52,0 s | Revisado (sem aprovação) | Não |
-| 166 | A bandeira que caiu no Natal? | A bandeira soviética desce do Kremlin em 25/12/1991 | 43,5 s | Revisado (sem aprovação) | Não |
-| 167 | A Web já funcionava no Natal de 1990? | O navegador da World Wide Web já podia ser demonstrado no Natal de 1990 (CERN) | 45,1 s | Revisado (sem aprovação) | Não |
-| 168 | A 1ª mensagem de texto foi Feliz Natal | Primeiro SMS da história: "Merry Christmas" (1992) | 52,6 s | Revisado (sem aprovação) | Não |
-| 169 | A coroação de Natal que acabou em fogo | Coroação de Guilherme, o Conquistador, no Natal de 1066 | 49,0 s | Revisado (sem aprovação) | Não |
+| 165 | Um cometa de presente de Natal? | O cometa de Halley reaparece no Natal de 1758, como previsto | 52,0 s | Revisado (sem aprovação) | Sim, 27/12/2026 18:11 |
+| 166 | A bandeira que caiu no Natal? | A bandeira soviética desce do Kremlin em 25/12/1991 | 43,5 s | Revisado (sem aprovação) | Sim, 27/12/2026 18:11 |
+| 167 | A Web já funcionava no Natal de 1990? | O navegador da World Wide Web já podia ser demonstrado no Natal de 1990 (CERN) | 45,1 s | Revisado (sem aprovação) | Sim, 27/12/2026 18:11 |
+| 168 | A 1ª mensagem de texto foi Feliz Natal | Primeiro SMS da história: "Merry Christmas" (1992) | 52,6 s | Revisado (sem aprovação) | Sim, 27/12/2026 18:11 |
+| 169 | A coroação de Natal que acabou em fogo | Coroação de Guilherme, o Conquistador, no Natal de 1066 | 49,0 s | Revisado (sem aprovação) | Sim, 27/12/2026 18:11 |
 | 170 | A nau de Colombo que virou forte no Natal | A Santa María encalha no Natal de 1492 e vira o forte La Navidad | 58,1 s | Revisado (sem aprovação) | Não |
 | 171 | O presente de Natal que sumiu em Marte | A sonda Beagle 2 devia pousar no Natal de 2003 e só foi achada em 2015 | 48,5 s | Revisado (sem aprovação) | Não |
 | 172 | O Natal do ciclone | O ciclone Tracy atinge Darwin no Natal de 1974 | 49,0 s | Revisado (sem aprovação) | Não |
@@ -2219,6 +2219,42 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 
 > No Natal de 1990, o primeiro navegador da Web já funcionava 💻🎄 Qual foi o primeiro site que você abriu? Conta aqui, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #tecnologia #internet
+
+## 168 — A 1ª mensagem de texto foi Feliz Natal
+- **Vídeo:** [videos/168-a-primeira-mensagem-de-texto-foi-feliz-natal/168-a-primeira-mensagem-de-texto-foi-feliz-natal.mp4](videos/168-a-primeira-mensagem-de-texto-foi-feliz-natal/168-a-primeira-mensagem-de-texto-foi-feliz-natal.mp4)
+- **Capa:** [videos/168-a-primeira-mensagem-de-texto-foi-feliz-natal/168-a-primeira-mensagem-de-texto-foi-feliz-natal-capa.jpg](videos/168-a-primeira-mensagem-de-texto-foi-feliz-natal/168-a-primeira-mensagem-de-texto-foi-feliz-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/168-a-primeira-mensagem-de-texto-foi-feliz-natal.md](roteiros/168-a-primeira-mensagem-de-texto-foi-feliz-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> A primeira mensagem de texto considerada da história foi um voto de Feliz Natal 📱🎄 Para quem você mandaria um agora? Conta nos comentários, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #sms #tecnologia #feliznatal
+
+## 169 — A coroação de Natal que acabou em fogo
+- **Vídeo:** [videos/169-a-coroacao-de-natal-que-acabou-em-fogo/169-a-coroacao-de-natal-que-acabou-em-fogo.mp4](videos/169-a-coroacao-de-natal-que-acabou-em-fogo/169-a-coroacao-de-natal-que-acabou-em-fogo.mp4)
+- **Capa:** [videos/169-a-coroacao-de-natal-que-acabou-em-fogo/169-a-coroacao-de-natal-que-acabou-em-fogo-capa.jpg](videos/169-a-coroacao-de-natal-que-acabou-em-fogo/169-a-coroacao-de-natal-que-acabou-em-fogo-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/169-a-coroacao-de-natal-que-acabou-em-fogo.md](roteiros/169-a-coroacao-de-natal-que-acabou-em-fogo.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Natal de 1066, uma coroação em Londres terminou com casas pegando fogo 👑🔥 Você ficaria na igreja ou sairia correndo? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #historia #inglaterra #idademedia
+
+## 170 — A nau de Colombo que virou forte no Natal
+- **Vídeo:** [videos/170-a-nau-de-colombo-que-virou-forte-no-natal/170-a-nau-de-colombo-que-virou-forte-no-natal.mp4](videos/170-a-nau-de-colombo-que-virou-forte-no-natal/170-a-nau-de-colombo-que-virou-forte-no-natal.mp4)
+- **Capa:** [videos/170-a-nau-de-colombo-que-virou-forte-no-natal/170-a-nau-de-colombo-que-virou-forte-no-natal-capa.jpg](videos/170-a-nau-de-colombo-que-virou-forte-no-natal/170-a-nau-de-colombo-que-virou-forte-no-natal-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/170-a-nau-de-colombo-que-virou-forte-no-natal.md](roteiros/170-a-nau-de-colombo-que-virou-forte-no-natal.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** melodia em caixinha de música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> No Natal de 1492, a principal nau de Colombo encalhou e a madeira virou um forte chamado Natal ⛵🎄 Você já conhecia essa história? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #historia #colombo #navegacoes
 
 ## 171 — O presente de Natal que sumiu em Marte
 - **Vídeo:** [videos/171-a-sonda-que-sumiu-no-natal/171-a-sonda-que-sumiu-no-natal.mp4](videos/171-a-sonda-que-sumiu-no-natal/171-a-sonda-que-sumiu-no-natal.mp4)
