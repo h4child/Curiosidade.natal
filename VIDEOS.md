@@ -137,30 +137,30 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 129 | Por que um passarinho no Natal? | O robin nos cartões de Natal e a lenda dos carteiros de vermelho (Inglaterra vitoriana) | 50,8 s | Revisado (sem aprovação) | Sim, 26/12/2026 12:42 |
 | 130 | Presentes que caem do céu? | Operation Christmas Drop: presentes de paraquedas no Pacífico desde 1952 | 52,1 s | Revisado (sem aprovação) | Sim, 26/12/2026 12:43 |
 | 131 | A árvore do Vaticano é tão nova? | A árvore de Natal da Praça de São Pedro, desde 1982 | 45,0 s | Revisado (sem aprovação) | Sim, 26/12/2026 12:44 |
-| 132 | Queimaram o Papai Noel? | O Papai Noel queimado em frente à catedral de Dijon (França, 1951) | 52 s | Revisado (sem aprovação) | Não |
-| 133 | Um prato vazio na ceia? | Wigilia: o lugar para o visitante inesperado (Polônia) | 47,2 s | Revisado (sem aprovação) | Não |
-| 134 | O Natal começa com fogo? | Noche de las Velitas, 7 de dezembro (Colômbia) | 48,4 s | Revisado (sem aprovação) | Não |
-| 139 | A árvore de Natal que fica vermelha? | A pōhutukawa, árvore de Natal da Nova Zelândia | 52,7 s | Revisado (sem aprovação) | Não |
-| 140 | O Papai Noel russo tem neta? | Ded Moroz, o Avô Gelo, e a neta Snegurochka | 55,0 s | Revisado (sem aprovação) | Não |
-| 141 | Presente de Natal que se come? | A hallaca, prato de Natal da Venezuela | 51,0 s | Revisado (sem aprovação) | Não |
-| 135 | Foi um vendedor de vinhos? | "O Holy Night": a letra de um comerciante de vinhos (Cantique de Noël, 1847) | 53,4 s | Revisado (sem aprovação) | Não |
-| 136 | A rainha sem coroa no Natal? | A gravura da árvore da rainha Vitória, copiada nos EUA sem coroa (1850) | 51,9 s | Revisado (sem aprovação) | Não |
-| 137 | Não é o Papai Noel? | Christkind: quem entrega presentes em partes da Alemanha | 55,0 s | Revisado (sem aprovação) | Não |
-| 138 | A cidade do Papai Noel existe? | Santa Claus, Indiana: a cidade que não pôde se chamar Santa Fé (1856) | 53,8 s | Revisado (sem aprovação) | Não |
-| 142 | O Natal é declarado em voz alta? | A Declaração da Paz de Natal, lida ao meio-dia de 24/12 em Turku (Finlândia) | 58,9 s | Revisado (sem aprovação) | Não |
-| 143 | Presépio ou castelo? | As szopki de Cracóvia e o concurso de presépios desde 1937 | 57,8 s | Revisado (sem aprovação) | Não |
-| 144 | Natal com barco na Grécia? | Karavaki: o barco de Natal enfeitado na Grécia | 47,9 s | Revisado (sem aprovação) | Não |
+| 132 | Queimaram o Papai Noel? | O Papai Noel queimado em frente à catedral de Dijon (França, 1951) | 52 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:28 |
+| 133 | Um prato vazio na ceia? | Wigilia: o lugar para o visitante inesperado (Polônia) | 47,2 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:28 |
+| 134 | O Natal começa com fogo? | Noche de las Velitas, 7 de dezembro (Colômbia) | 48,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:29 |
+| 139 | A árvore de Natal que fica vermelha? | A pōhutukawa, árvore de Natal da Nova Zelândia | 52,7 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:35 |
+| 140 | O Papai Noel russo tem neta? | Ded Moroz, o Avô Gelo, e a neta Snegurochka | 55,0 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:35 |
+| 141 | Presente de Natal que se come? | A hallaca, prato de Natal da Venezuela | 51,0 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:36 |
+| 135 | Foi um vendedor de vinhos? | "O Holy Night": a letra de um comerciante de vinhos (Cantique de Noël, 1847) | 53,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:31 |
+| 136 | A rainha sem coroa no Natal? | A gravura da árvore da rainha Vitória, copiada nos EUA sem coroa (1850) | 51,9 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:31 |
+| 137 | Não é o Papai Noel? | Christkind: quem entrega presentes em partes da Alemanha | 55,0 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:33 |
+| 138 | A cidade do Papai Noel existe? | Santa Claus, Indiana: a cidade que não pôde se chamar Santa Fé (1856) | 53,8 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:34 |
+| 142 | O Natal é declarado em voz alta? | A Declaração da Paz de Natal, lida ao meio-dia de 24/12 em Turku (Finlândia) | 58,9 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:38 |
+| 143 | Presépio ou castelo? | As szopki de Cracóvia e o concurso de presépios desde 1937 | 57,8 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:39 |
+| 144 | Natal com barco na Grécia? | Karavaki: o barco de Natal enfeitado na Grécia | 47,9 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:40 |
 | 153 | A ceia de Natal com sete peixes? | Festa dos Sete Peixes, a véspera de Natal dos ítalo-americanos | 48,0 s | Revisado (sem aprovação) | Não |
 | 154 | A casinha de Natal veio de uma bruxa? | Casinha de biscoito de gengibre e o conto de João e Maria | 51,3 s | Revisado (sem aprovação) | Não |
 | 155 | Capim debaixo da cama? | A véspera de Reis em Porto Rico e o capim para os camelos | 42,4 s | Revisado (sem aprovação) | Não |
 | 156 | Uma árvore de Natal que boia? | A árvore de Natal flutuante da Lagoa Rodrigo de Freitas, no Rio (desde 1996) | 52,0 s | Revisado (sem aprovação) | Não |
-| 145 | O navio das árvores de Natal | A escuna Rouse Simmons, que afundou no Lago Michigan em 1912 levando árvores para Chicago | 46,2 s | Revisado (sem aprovação) | Não |
-| 146 | A pirâmide de Natal que gira sozinha | A pirâmide de Natal dos Montes Metalíferos (Erzgebirge), que gira com o calor das velas | 42,8 s | Revisado (sem aprovação) | Não |
-| 147 | A Queima da Lapinha | A Queima da Lapinha no Dia de Reis, no Nordeste (Recife e Olinda) | 40,3 s | Revisado (sem aprovação) | Não |
-| 148 | A vela na janela na Irlanda | A vela acesa na janela na véspera de Natal, na Irlanda | 42,3 s | Revisado (sem aprovação) | Não |
-| 149 | A lareira que virou programa de TV? | Yule Log, a lareira transmitida pelo canal WPIX (Nova York, 1966) | 44,4 s | Revisado (sem aprovação) | Não |
-| 150 | A cidade batizada na véspera de Natal? | Bethlehem, na Pensilvânia, nomeada na véspera de Natal de 1741 | 43,3 s | Revisado (sem aprovação) | Não |
-| 151 | O Natal começa na sauna? | Joulusauna, a sauna de Natal da Finlândia | 39,4 s | Revisado (sem aprovação) | Não |
+| 145 | O navio das árvores de Natal | A escuna Rouse Simmons, que afundou no Lago Michigan em 1912 levando árvores para Chicago | 46,2 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:41 |
+| 146 | A pirâmide de Natal que gira sozinha | A pirâmide de Natal dos Montes Metalíferos (Erzgebirge), que gira com o calor das velas | 42,8 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:42 |
+| 147 | A Queima da Lapinha | A Queima da Lapinha no Dia de Reis, no Nordeste (Recife e Olinda) | 40,3 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:43 |
+| 148 | A vela na janela na Irlanda | A vela acesa na janela na véspera de Natal, na Irlanda | 42,3 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:43 |
+| 149 | A lareira que virou programa de TV? | Yule Log, a lareira transmitida pelo canal WPIX (Nova York, 1966) | 44,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:44 |
+| 150 | A cidade batizada na véspera de Natal? | Bethlehem, na Pensilvânia, nomeada na véspera de Natal de 1741 | 43,3 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:45 |
+| 151 | O Natal começa na sauna? | Joulusauna, a sauna de Natal da Finlândia | 39,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:46 |
 | 152 | Quem está atrás da máscara? | Julebukk, os mascarados que batem de porta em porta no Natal da Noruega | 45,5 s | Revisado (sem aprovação) | Não |
 | 157 | O cacto de Natal é brasileiro? | A flor-de-maio, o cacto de Natal nascido no Brasil | 53,2 s | Revisado (sem aprovação) | Não |
 | 158 | Queimar o diabo no Natal? | La Quema del Diablo, na Guatemala, em 7 de dezembro | 52,9 s | Revisado (sem aprovação) | Não |
