@@ -1,5 +1,7 @@
 # Como os vídeos são criados
 
+> **Leia antes: [RELATORIO-VIDEOS-VIVOS.md](RELATORIO-VIDEOS-VIVOS.md)** (27/12/2026). É o padrão de direção, ritmo, câmera e som dos próximos vídeos, e vale onde contradiz este guia.
+
 Guia de como cada reel do **curiosidade.natal** é gerado e quais tecnologias são usadas.
 
 Os vídeos são feitos pelo Claude Code em um ambiente na nuvem (Linux, sem placa de vídeo). Nenhum vídeo é filmado nem gerado por IA de imagem ou vídeo: as cenas 3D são programadas em código, fotografadas quadro a quadro e juntadas com o áudio.
