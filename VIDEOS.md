@@ -150,7 +150,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 142 | O Natal é declarado em voz alta? | A Declaração da Paz de Natal, lida ao meio-dia de 24/12 em Turku (Finlândia) | 58,9 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:38 |
 | 143 | Presépio ou castelo? | As szopki de Cracóvia e o concurso de presépios desde 1937 | 57,8 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:39 |
 | 144 | Natal com barco na Grécia? | Karavaki: o barco de Natal enfeitado na Grécia | 47,9 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:40 |
-| 153 | A ceia de Natal com sete peixes? | Festa dos Sete Peixes, a véspera de Natal dos ítalo-americanos | 48,0 s | Revisado (sem aprovação) | Não |
+| 153 | A ceia de Natal com sete peixes? | Festa dos Sete Peixes, a véspera de Natal dos ítalo-americanos | 48,0 s | Revisado (sem aprovação) | Sim, 27/12/2026 10:54 |
 | 154 | A casinha de Natal veio de uma bruxa? | Casinha de biscoito de gengibre e o conto de João e Maria | 51,3 s | Revisado (sem aprovação) | Não |
 | 155 | Capim debaixo da cama? | A véspera de Reis em Porto Rico e o capim para os camelos | 42,4 s | Revisado (sem aprovação) | Não |
 | 156 | Uma árvore de Natal que boia? | A árvore de Natal flutuante da Lagoa Rodrigo de Freitas, no Rio (desde 1996) | 52,0 s | Revisado (sem aprovação) | Não |
@@ -161,7 +161,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 149 | A lareira que virou programa de TV? | Yule Log, a lareira transmitida pelo canal WPIX (Nova York, 1966) | 44,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:44 |
 | 150 | A cidade batizada na véspera de Natal? | Bethlehem, na Pensilvânia, nomeada na véspera de Natal de 1741 | 43,3 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:45 |
 | 151 | O Natal começa na sauna? | Joulusauna, a sauna de Natal da Finlândia | 39,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:46 |
-| 152 | Quem está atrás da máscara? | Julebukk, os mascarados que batem de porta em porta no Natal da Noruega | 45,5 s | Revisado (sem aprovação) | Não |
+| 152 | Quem está atrás da máscara? | Julebukk, os mascarados que batem de porta em porta no Natal da Noruega | 45,5 s | Revisado (sem aprovação) | Sim, 27/12/2026 10:53 |
 | 157 | O cacto de Natal é brasileiro? | A flor-de-maio, o cacto de Natal nascido no Brasil | 53,2 s | Revisado (sem aprovação) | Não |
 | 158 | Queimar o diabo no Natal? | La Quema del Diablo, na Guatemala, em 7 de dezembro | 52,9 s | Revisado (sem aprovação) | Não |
 | 159 | Fogueiras para o Papai Noel? | Fogueiras de véspera de Natal no dique do Mississippi (Louisiana) | 52,6 s | Revisado (sem aprovação) | Não |
