@@ -175,11 +175,11 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 167 | A Web já funcionava no Natal de 1990? | O navegador da World Wide Web já podia ser demonstrado no Natal de 1990 (CERN) | 45,1 s | Revisado (sem aprovação) | Sim, 27/12/2026 18:11 |
 | 168 | A 1ª mensagem de texto foi Feliz Natal | Primeiro SMS da história: "Merry Christmas" (1992) | 52,6 s | Revisado (sem aprovação) | Sim, 27/12/2026 18:11 |
 | 169 | A coroação de Natal que acabou em fogo | Coroação de Guilherme, o Conquistador, no Natal de 1066 | 49,0 s | Revisado (sem aprovação) | Sim, 27/12/2026 18:11 |
-| 170 | A nau de Colombo que virou forte no Natal | A Santa María encalha no Natal de 1492 e vira o forte La Navidad | 58,1 s | Revisado (sem aprovação) | Não |
-| 171 | O presente de Natal que sumiu em Marte | A sonda Beagle 2 devia pousar no Natal de 2003 e só foi achada em 2015 | 48,5 s | Revisado (sem aprovação) | Não |
-| 172 | O Natal do ciclone | O ciclone Tracy atinge Darwin no Natal de 1974 | 49,0 s | Revisado (sem aprovação) | Não |
-| 173 | O elefante que come árvore de Natal | Árvores de Natal não vendidas viram presente para animais em Berlim | 44,5 s | Revisado (sem aprovação) | Não |
-| 174 | Um país onde o Natal tem outro nome? | No Uruguai, o 25 de dezembro é oficialmente o Dia da Família (lei de 1919) | 42,9 s | Revisado (sem aprovação) | Não |
+| 170 | A nau de Colombo que virou forte no Natal | A Santa María encalha no Natal de 1492 e vira o forte La Navidad | 58,1 s | Revisado (sem aprovação) | Sim, 27/12/2026 20:07 |
+| 171 | O presente de Natal que sumiu em Marte | A sonda Beagle 2 devia pousar no Natal de 2003 e só foi achada em 2015 | 48,5 s | Revisado (sem aprovação) | Sim, 27/12/2026 20:07 |
+| 172 | O Natal do ciclone | O ciclone Tracy atinge Darwin no Natal de 1974 | 49,0 s | Revisado (sem aprovação) | Sim, 27/12/2026 20:07 |
+| 173 | O elefante que come árvore de Natal | Árvores de Natal não vendidas viram presente para animais em Berlim | 44,5 s | Revisado (sem aprovação) | Sim, 27/12/2026 20:07 |
+| 174 | Um país onde o Natal tem outro nome? | No Uruguai, o 25 de dezembro é oficialmente o Dia da Família (lei de 1919) | 42,9 s | Revisado (sem aprovação) | Sim, 27/12/2026 20:07 |
 | 175 | O presente de Natal que era amargo | O que é a mirra, um dos presentes dos magos | 41,2 s | Revisado (sem aprovação) | Não |
 | 176 | A gemada que virou revolta | A Revolta da Gemada de West Point, Natal de 1826 | 43,0 s | Revisado (sem aprovação) | Não |
 | 177 | A árvore de Natal feita de latas | Astronautas da Skylab montam uma árvore de Natal com latas de comida (1973) | 46,1 s | Revisado (sem aprovação) | Não |
