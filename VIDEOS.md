@@ -168,8 +168,8 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 160 | O Natal que tem nome de jogo? | Genna, o Natal etíope e o jogo de mesmo nome | 44,8 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:17 |
 | 161 | O bolo de Natal do Japão | O bolo branco com morangos que virou símbolo do Natal japonês (e a antiga gíria) | 51,1 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:59 |
 | 162 | Junkanoo, o desfile da madrugada | Junkanoo, o desfile de Natal e Ano-Novo das Bahamas | 51,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:59 |
-| 163 | Os meninos da carriça | Wren Boys: a tradição irlandesa do dia 26 de dezembro | 50,3 s | Revisado (sem aprovação) | Não |
-| 164 | Parrandas, a batalha de luzes | As Parrandas de Remedios, na véspera de Natal em Cuba | 50,4 s | Revisado (sem aprovação) | Não |
+| 163 | Os meninos da carriça | Wren Boys: a tradição irlandesa do dia 26 de dezembro | 50,3 s | Revisado (sem aprovação) | Sim, 27/12/2026 15:38 |
+| 164 | Parrandas, a batalha de luzes | As Parrandas de Remedios, na véspera de Natal em Cuba | 50,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 15:38 |
 | 165 | Um cometa de presente de Natal? | O cometa de Halley reaparece no Natal de 1758, como previsto | 52,0 s | Revisado (sem aprovação) | Não |
 | 166 | A bandeira que caiu no Natal? | A bandeira soviética desce do Kremlin em 25/12/1991 | 43,5 s | Revisado (sem aprovação) | Não |
 | 167 | A Web já funcionava no Natal de 1990? | O navegador da World Wide Web já podia ser demonstrado no Natal de 1990 (CERN) | 45,1 s | Revisado (sem aprovação) | Não |
