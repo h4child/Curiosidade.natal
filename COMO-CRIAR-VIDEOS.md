@@ -1,105 +1,116 @@
 # Como os vídeos são criados
 
-> **Leia antes: [RELATORIO-VIDEOS-VIVOS.md](RELATORIO-VIDEOS-VIVOS.md)** (27/12/2026). É o padrão de direção, ritmo, câmera e som dos próximos vídeos, e vale onde contradiz este guia.
+Guia atualizado em 27/12/2026. Descreve como são feitos os reels **"vivos e focados"**, o padrão atual do canal.
 
-Guia de como cada reel do **curiosidade.natal** é gerado e quais tecnologias são usadas.
+> Direção, ritmo, câmera e som estão detalhados no [RELATORIO-VIDEOS-VIVOS.md](RELATORIO-VIDEOS-VIVOS.md). Regras do canal: [ROTEIRO-MESTRE.md](ROTEIRO-MESTRE.md) e [CLAUDE.md](CLAUDE.md).
 
-Os vídeos são feitos pelo Claude Code em um ambiente na nuvem (Linux, sem placa de vídeo). Nenhum vídeo é filmado nem gerado por IA de imagem ou vídeo: as cenas 3D são programadas em código, fotografadas quadro a quadro e juntadas com o áudio.
+Os vídeos são feitos pelo Claude Code em um computador na nuvem (Linux, 4 núcleos, sem placa de vídeo). Nada é filmado nem gerado por IA de imagem ou vídeo: cada cena 3D é programada em código, fotografada quadro a quadro e juntada com o áudio.
 
 ## Tecnologias
 
 | Para quê | Tecnologia |
 |----------|------------|
-| Produção (pesquisa, roteiro, código das cenas, revisão) | Claude Code (Anthropic) |
-| Motor e método dos vídeos | Skill StickViral (licenciada, **não está neste repositório**) |
-| Cenas 3D | [Three.js](https://threejs.org/) 0.170 (JavaScript, WebGL) |
-| Desenhar os quadros | Chromium controlado por [puppeteer-core](https://pptr.dev/), com WebGL por software (SwiftShader) |
-| Narração | [Kokoro-82M](https://github.com/thewh1teagle/kokoro-onnx) (grátis, Apache-2.0), voz `pf_dora`, velocidade 1.08 |
-| Música e efeitos | Gerados por código em Python (NumPy); melodias de domínio público |
-| Tratamento de áudio | SciPy, SoundFile, pyloudnorm (volume em torno de -14 LUFS) |
-| Montagem e exportação | FFmpeg (H.264 + AAC) |
-| Publicação no Instagram | Conector Windsor.ai |
+| Pesquisa, roteiro, código das cenas e revisão | Claude Code (Anthropic) |
+| Motor dos vídeos | Skill StickViral (licenciada, **não está neste repositório**) |
+| Cenas 3D | [Three.js](https://threejs.org/) 0.170 em JavaScript |
+| Desenhar os quadros | Chromium controlado por puppeteer, com WebGL por software |
+| Fotos 360° e texturas | [Poly Haven](https://polyhaven.com/), domínio público (CC0) |
+| Narração | edge-tts `pt-BR-AntonioNeural` (`voz.py` de cada episódio), com tempo real de cada palavra |
+| Música e efeitos | Sintetizados em Python (NumPy, SciPy), sem amostras de terceiros |
+| Montagem | FFmpeg (H.264 + AAC) |
+
+## A fórmula de cada vídeo
+
+- **Gancho com "você"** nos primeiros segundos: algo que parece errado ou impossível ("Aposto que você erra isto").
+- **Um rival** grita o que todo mundo pensaria, e a resposta vem com dado.
+- **Dupla fixa:** "você" (boné verde) e o rival (bigode), com expressões exageradas e reação ao perigo.
+- **Câmera que nunca para**, troca de plano a cada 2 a 4 segundos e rosto grande.
+- **Dado grande na tela** (contador, número, etiqueta) no momento em que é falado.
+- **Suspense:** música em tom menor que cresce, quase silêncio curto antes da virada.
+- **Final que emenda no começo** (o vídeo recomeça sem perceber), com pedido de curtir, seguir e uma pergunta.
+- **Assunto diferente a cada vídeo:** ciência, segurança, história, matemática, animais, corpo, cérebro.
 
 ## Passo a passo
 
-1. **Tema.** Conferir o [VIDEOS.md](VIDEOS.md) para não repetir assunto nem número.
-2. **Pesquisa.** Levantar os fatos em fontes confiáveis e anotar os links. Separar fato, tradição e lenda.
-3. **Roteiro.** Escrever título da capa, narração (uma frase por cena, em geral 35 a 60 segundos), cenas, fontes e legenda para postar. Fica em `roteiros/NNN-titulo.md`.
-4. **Narração.** O Kokoro gera a voz (`vo.wav`) e os tempos de cada frase e palavra (`timeline.json`). Os tempos por palavra são estimados. Nomes estrangeiros e números são escritos do jeito que se falam só para a voz; a legenda mantém a grafia normal.
-5. **Cenas.** Programar em Three.js uma cena para a capa e uma para cada frase: cenário, objetos, personagens, câmera, luz e textos na tela. As legendas são desenhadas junto, sincronizadas pelo `timeline.json`.
-6. **Prévia.** Tirar fotos de alguns instantes para conferir enquadramento e texto antes do render completo.
-7. **Áudio.** Criar música e efeitos por código, baixar a música quando a voz fala e conferir o volume e o pico.
-8. **Render.** O Chromium desenha a 30 quadros por segundo e o FFmpeg monta o vídeo. O trabalho é dividido em blocos que rodam em paralelo.
-9. **Montagem.** Juntar os blocos com o áudio e gerar a capa (um quadro com o título).
-10. **Revisão.** Passar pelo checklist da seção 12 do [ROTEIRO-MESTRE.md](ROTEIRO-MESTRE.md) e corrigir o que precisar.
-11. **Guardar.** Enviar para a `main` o vídeo, a capa e o roteiro, e atualizar o `VIDEOS.md`.
-12. **Publicar.** Um agendamento pega o próximo reel da fila (coluna "Publicado no Instagram" do `VIDEOS.md`), em ordem de número.
+### 1. Tema e fatos
+Escolher um assunto que não repete o anterior (conferir o `INDICE.md` do repositório de vídeos, que também diz o próximo número livre). Pesquisar em fontes confiáveis, guardar os links e separar fato, estimativa e hipótese. Sem diálogo, número ou fonte inventados.
 
-## Qualidade dos vídeos
-
-Padrão atual de entrega, desde 24/12/2026. Os vídeos mais antigos foram entregues com menos compressão (arquivos maiores).
-
-| Item | Valor |
-|------|-------|
-| Resolução | 1080 × 1920 (9:16) |
-| Quadros por segundo | 30 |
-| Vídeo | H.264, `yuv420p`, `crf 27`, `maxrate 3M`, `bufsize 6M`, preset `medium` |
-| Áudio | AAC 160 kbps, 48 kHz |
-| Volume | alvo de -14 LUFS, pico -1,5 dB |
-| Tamanho | em geral 9 a 15 MB para cerca de 45 segundos |
-| Render 3D | `s=1` (sem suavização extra) e sem desfoque de movimento |
-
-Visual: cenas 3D com câmera contínua, personagens e cenário com luz, legendas palavra por palavra, música e efeitos. Capa alegre: título no centro (fonte DejaVu Sans Bold), sumindo em fade out entre 1,6 e 2,5 segundos.
-
-## Como renderizar rápido
-
-Medido em máquina na nuvem com 4 núcleos, sem placa de vídeo:
-
-1. **Usar sempre `--q "s=1"`.** Sem informar o `s`, o motor usa 1.5, que é cerca de 2 vezes mais lento.
-2. **Não usar desfoque de movimento** (`mb` no `--q`), que deixa o render muito mais lento.
-3. **Dividir em blocos de 8 segundos (240 quadros) e rodar 4 ao mesmo tempo.**
-4. **Guardar os blocos prontos**, para não recomeçar do zero se algo parar.
-5. **Conferir com fotos e com `tools/framecheck.mjs` e `--camcheck` antes** do render completo.
-
-| O que | Tempo aproximado |
-|-------|------------------|
-| Render de 1 vídeo de 45 s com `s=1` | 20 minutos |
-| Render de 3 vídeos com `s=1` | 55 a 65 minutos |
-| Pesquisa, roteiro e cenas de 3 vídeos | 40 minutos ou mais |
-| Rodada completa de 3 vídeos | cerca de 2 horas |
-
-## Como gerar um vídeo
-
-### Do jeito mais simples
-Pedir ao Claude Code, dentro deste projeto: *"Crie um vídeo sobre (tema)"*. Ele segue o [CLAUDE.md](CLAUDE.md) e o [ROTEIRO-MESTRE.md](ROTEIRO-MESTRE.md).
-
-### Os comandos por trás
-É preciso ter Linux, Node.js, Python 3, Chromium, FFmpeg e o arquivo da skill StickViral.
+### 2. Roteiro e voz
+`episodes/<nome>/roteiro.txt`, uma frase por linha, 18 a 20 frases (45 a 55 segundos). Linha do rival começa com `@R` (voz mais aguda). `legenda || fala` muda só a pronúncia. A última frase fica incompleta e emenda na primeira.
 
 ```bash
-# 1. Preparar o ambiente (skill, motor de vídeo, voz)
-STICKVIRAL_ZIP=/caminho/STICKVIRAL-original.zip scripts/setup.sh
-
-# 2. Narração (roteiro.txt com uma frase por linha)
-.venv/bin/python3 scripts/voz.py roteiro.txt episodes/NNN-titulo
-
-# 3. Depois de programar as cenas em episodes/NNN-titulo/: fotos de prévia
-node tools/render.mjs episodes/NNN-titulo/index.html --q "s=1" --stills "0.5,3,8" --dir qc/NNN
-
-# 4. Render de um trecho (--t0 e --t1 em segundos)
-node tools/render.mjs episodes/NNN-titulo/index.html --q "s=1" --out bloco0.mp4 --t0 0 --t1 8
-
-# 5. Juntar os blocos (listados em lista.txt) com o áudio mixado
-ffmpeg -f concat -safe 0 -i lista.txt -i mix.wav -map 0:v -map 1:a \
-  -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 \
-  -c:v libx264 -preset medium -crf 27 -maxrate 3M -bufsize 6M -pix_fmt yuv420p -r 30 \
-  -c:a aac -b:a 160k -shortest -movflags +faststart final.mp4
-
-# 6. Capa (um quadro em que o título aparece)
-ffmpeg -ss 1.6 -i final.mp4 -frames:v 1 -q:v 3 capa.jpg
+cd episodes/<nome> && ../../.venv/bin/python3 voz.py roteiro.txt .
 ```
 
-## Vídeos de história com bonecos atuando (método do loop de 27/12/2026)
+Gera `audio/vo.wav` e `timeline.json`. Os tempos de cada palavra comandam câmera, gestos, textos e efeitos.
+
+### 3. Cenário (`set_<tema>.js`)
+Um lugar 3D próprio do assunto, feito em código: foto 360° para a luz e o fundo, texturas reais no chão e nos objetos, materiais com reflexo e muita coisa em movimento (chuva, confete, peixes, folhas, luzes).
+
+### 4. Filme (`film.js`)
+- Lista de planos ligada ao número das palavras (`starts`), um caminho de câmera por plano.
+- Personagens do elenco, com expressões e gestos trocando conforme a fala.
+- Textos grandes desenhados por cima, na parte de cima da tela. Legendas palavra por palavra.
+- Título no centro que some por volta de 2,5 s. Ele não deve cobrir a legenda nem sair das bordas.
+
+### 5. Fotos de conferência
+Antes do render completo, fotografar vários instantes em baixa resolução e olhar um por um: enquadramento, texto cortado, personagem escondido, cena escura.
+
+```bash
+node tools/render.mjs episodes/<nome>/index.html --q "s=.25" --stills "0.3,3,8,12" --dir qc/<nome>
+scripts/vivos/sheet.sh qc/<nome> /tmp/folha.jpg 4
+```
+
+### 6. Som (`mix.py`)
+Música de suspense, ambiente do lugar e um efeito em cada acontecimento visível, com a voz sempre na frente. Saída em -14 LUFS e pouca energia abaixo de 120 Hz (o celular não toca e a voz perde volume). O som é medido por programa, não ouvido.
+
+```bash
+cd episodes/<nome> && ../../.venv/bin/python3 mix.py
+```
+
+### 7. Render
+12 partes, 4 ao mesmo tempo. Partes prontas são puladas, então para refazer um trecho basta apagar só a parte dele. Leva de 12 a 30 minutos por vídeo.
+
+```bash
+scripts/vivos/render.sh <nome> <duração> "s=.75&sm=1024&mb=1&mbmax=8&mbpx=55" 12 4
+```
+
+### 8. Arquivo final e medição
+
+```bash
+scripts/vivos/final.sh <nome> 0.3     # junta partes e áudio, tira a capa
+scripts/vivos/drift.sh <nome>         # leve tremor de câmera na mão
+.venv/bin/python3 scripts/analise/medir_ritmo.py out/<nome>/video.mp4
+```
+
+Metas: movimento mediano 5 ou mais, imagem parada 2% ou menos, cerca de 2 ataques de som por segundo, 1080×1920 a 30 quadros, 12 a 18 MB. Se o arquivo passar de 18 MB: `CRF=29 MR=2300k scripts/vivos/drift.sh <nome>`. Nem todo vídeo chega a 5 de movimento (os recentes ficaram entre 3 e 8); quando fica abaixo, isso é dito na entrega.
+
+### 9. Revisão
+Folha de quadros do vídeo pronto, conferência da capa e checklist da seção 12 do `ROTEIRO-MESTRE.md`.
+
+### 10. Guardar e entregar
+Escrever `legenda.txt`, `hashtags.txt` e `informacoes.txt` (com a lista `Fontes:` e as observações). O `pack.sh` cria a pasta `5-virais/NNN-titulo/` no repositório [curiosidade-min-videos](https://github.com/h4child/curiosidade-min-videos), acrescenta o comentário pronto com as fontes, atualiza o `INDICE.md` e envia para a `main`.
+
+```bash
+TEXTS=/tmp scripts/vivos/pack.sh NNN titulo-curto <nome> "Título" "0:52" "resumo para o índice"
+# textos em /tmp/packNNN/
+```
+
+**Publicação no Instagram:** pausada a pedido do Rodgger (27/12/2026). Só publicar quando ele pedir.
+
+## Como pedir um vídeo
+Dentro do projeto: *"Crie um vídeo sobre (tema)"* ou *"Entra no loop de fazer vídeos"* (faz um atrás do outro, cada um corrigindo o anterior, até mandar parar).
+
+## Preparar o ambiente
+Precisa de Linux, Node.js, Python 3, Chromium, FFmpeg e o zip da skill StickViral:
+
+```bash
+STICKVIRAL_ZIP=/caminho/STICKVIRAL-original.zip scripts/setup.sh
+```
+
+## Formato anterior: vídeos de história (25 a 27/12/2026)
+
+Usado nos fatos históricos (números 251 a 286). O loop atual usa o passo a passo acima.
 
 Padrão aprovado pelo Rodgger para os vídeos de fatos históricos (números 258 em diante em `5-virais/`): cada vídeo é um pequeno filme, com cenário e bonecos 3D atuando, 60 a 85 segundos, com assunto bem diferente do anterior (época, lugar e tipo de tema). Exemplos: Petrov, Apollo 11, Lei Áurea, Trégua de Natal, Muro de Berlim, Jenner, Polo Sul.
 
@@ -148,9 +159,9 @@ O zip do StickViral e os arquivos de `engine/`, `tools/` e `episodes/` não vão
 
 | Está aqui | Não está aqui |
 |-----------|---------------|
-| Vídeos e capas (`videos/`) | Skill StickViral e motor (a licença proíbe distribuir) |
-| Roteiros e fontes (`roteiros/`) | Código de cada episódio (`episodes/`), guardado nos arquivos privados do projeto |
-| Regras do canal (`ROTEIRO-MESTRE.md`, `CHANNEL.md`, `CLAUDE.md`) | Scripts da fila de publicação, também nos arquivos privados |
-| Preparação e voz (`scripts/`, `scripts/historia/`) | Modelo de voz (baixado pelo `setup.sh`) |
+| Regras e guias do canal | Skill StickViral e motor (a licença proíbe distribuir) |
+| Scripts próprios (`scripts/`, `scripts/vivos/`, `scripts/historia/`) | Código de cada episódio (`episodes/`), guardado nos arquivos privados do projeto |
+| Roteiros e vídeos antigos (`roteiros/`, `videos/`) | Elenco realista e `voz.py` dos episódios (arquivos privados) |
+| | Vídeos novos, que ficam em `curiosidade-min-videos` |
 
 Por isso, só com este repositório não dá para refazer um vídeo do zero: é preciso também a skill e os arquivos privados.
