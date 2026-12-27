@@ -153,7 +153,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 153 | A ceia de Natal com sete peixes? | Festa dos Sete Peixes, a véspera de Natal dos ítalo-americanos | 48,0 s | Revisado (sem aprovação) | Sim, 27/12/2026 10:54 |
 | 154 | A casinha de Natal veio de uma bruxa? | Casinha de biscoito de gengibre e o conto de João e Maria | 51,3 s | Revisado (sem aprovação) | Sim, 27/12/2026 12:09 |
 | 155 | Capim debaixo da cama? | A véspera de Reis em Porto Rico e o capim para os camelos | 42,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 12:09 |
-| 156 | Uma árvore de Natal que boia? | A árvore de Natal flutuante da Lagoa Rodrigo de Freitas, no Rio (desde 1996) | 52,0 s | Revisado (sem aprovação) | Não |
+| 156 | Uma árvore de Natal que boia? | A árvore de Natal flutuante da Lagoa Rodrigo de Freitas, no Rio (desde 1996) | 52,0 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:14 |
 | 145 | O navio das árvores de Natal | A escuna Rouse Simmons, que afundou no Lago Michigan em 1912 levando árvores para Chicago | 46,2 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:41 |
 | 146 | A pirâmide de Natal que gira sozinha | A pirâmide de Natal dos Montes Metalíferos (Erzgebirge), que gira com o calor das velas | 42,8 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:42 |
 | 147 | A Queima da Lapinha | A Queima da Lapinha no Dia de Reis, no Nordeste (Recife e Olinda) | 40,3 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:43 |
@@ -162,10 +162,10 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 150 | A cidade batizada na véspera de Natal? | Bethlehem, na Pensilvânia, nomeada na véspera de Natal de 1741 | 43,3 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:45 |
 | 151 | O Natal começa na sauna? | Joulusauna, a sauna de Natal da Finlândia | 39,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:46 |
 | 152 | Quem está atrás da máscara? | Julebukk, os mascarados que batem de porta em porta no Natal da Noruega | 45,5 s | Revisado (sem aprovação) | Sim, 27/12/2026 10:53 |
-| 157 | O cacto de Natal é brasileiro? | A flor-de-maio, o cacto de Natal nascido no Brasil | 53,2 s | Revisado (sem aprovação) | Não |
-| 158 | Queimar o diabo no Natal? | La Quema del Diablo, na Guatemala, em 7 de dezembro | 52,9 s | Revisado (sem aprovação) | Não |
-| 159 | Fogueiras para o Papai Noel? | Fogueiras de véspera de Natal no dique do Mississippi (Louisiana) | 52,6 s | Revisado (sem aprovação) | Não |
-| 160 | O Natal que tem nome de jogo? | Genna, o Natal etíope e o jogo de mesmo nome | 44,8 s | Revisado (sem aprovação) | Não |
+| 157 | O cacto de Natal é brasileiro? | A flor-de-maio, o cacto de Natal nascido no Brasil | 53,2 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:15 |
+| 158 | Queimar o diabo no Natal? | La Quema del Diablo, na Guatemala, em 7 de dezembro | 52,9 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:16 |
+| 159 | Fogueiras para o Papai Noel? | Fogueiras de véspera de Natal no dique do Mississippi (Louisiana) | 52,6 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:17 |
+| 160 | O Natal que tem nome de jogo? | Genna, o Natal etíope e o jogo de mesmo nome | 44,8 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:17 |
 | 161 | O bolo de Natal do Japão | O bolo branco com morangos que virou símbolo do Natal japonês (e a antiga gíria) | 51,1 s | Revisado (sem aprovação) | Não |
 | 162 | Junkanoo, o desfile da madrugada | Junkanoo, o desfile de Natal e Ano-Novo das Bahamas | 51,4 s | Revisado (sem aprovação) | Não |
 | 163 | Os meninos da carriça | Wren Boys: a tradição irlandesa do dia 26 de dezembro | 50,3 s | Revisado (sem aprovação) | Não |
