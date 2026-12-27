@@ -49,7 +49,7 @@ Padrão atual de entrega, desde 24/12/2026. Os vídeos mais antigos foram entreg
 | Tamanho | em geral 9 a 15 MB para cerca de 45 segundos |
 | Render 3D | `s=1` (sem suavização extra) e sem desfoque de movimento |
 
-Visual: cenas 3D com câmera contínua, personagens e cenário com luz, legendas palavra por palavra, música e efeitos. O título da capa fica na tela nos primeiros 2,4 segundos (fonte DejaVu Sans Bold).
+Visual: cenas 3D com câmera contínua, personagens e cenário com luz, legendas palavra por palavra, música e efeitos. Capa alegre: título no centro (fonte DejaVu Sans Bold), sumindo em fade out entre 1,6 e 2,5 segundos.
 
 ## Como renderizar rápido
 

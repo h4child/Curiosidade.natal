@@ -27,6 +27,13 @@ Requisitos obrigatórios:
 
 A capa precisa funcionar mesmo quando o vídeo estiver parado na grade do Instagram.
 
+Capa alegre (pedido de 27/12/2026, vale para os vídeos novos):
+
+- Cores vivas e claras, com um véu amarelo suave nos primeiros segundos.
+- Título grande no centro, em branco e amarelo com contorno azul.
+- O título (e o véu) somem em fade out entre 1,6 e 2,5 segundos, sem cortar de uma vez.
+- A `capa.jpg` é tirada em 1,0 s, com o título inteiro. Pronto em `scripts/historia/finish.py`.
+
 2. ABERTURA — PRENDER A ATENÇÃO
 
 Os primeiros segundos são fundamentais.
