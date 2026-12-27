@@ -151,8 +151,8 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 143 | Presépio ou castelo? | As szopki de Cracóvia e o concurso de presépios desde 1937 | 57,8 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:39 |
 | 144 | Natal com barco na Grécia? | Karavaki: o barco de Natal enfeitado na Grécia | 47,9 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:40 |
 | 153 | A ceia de Natal com sete peixes? | Festa dos Sete Peixes, a véspera de Natal dos ítalo-americanos | 48,0 s | Revisado (sem aprovação) | Sim, 27/12/2026 10:54 |
-| 154 | A casinha de Natal veio de uma bruxa? | Casinha de biscoito de gengibre e o conto de João e Maria | 51,3 s | Revisado (sem aprovação) | Não |
-| 155 | Capim debaixo da cama? | A véspera de Reis em Porto Rico e o capim para os camelos | 42,4 s | Revisado (sem aprovação) | Não |
+| 154 | A casinha de Natal veio de uma bruxa? | Casinha de biscoito de gengibre e o conto de João e Maria | 51,3 s | Revisado (sem aprovação) | Sim, 27/12/2026 12:09 |
+| 155 | Capim debaixo da cama? | A véspera de Reis em Porto Rico e o capim para os camelos | 42,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 12:09 |
 | 156 | Uma árvore de Natal que boia? | A árvore de Natal flutuante da Lagoa Rodrigo de Freitas, no Rio (desde 1996) | 52,0 s | Revisado (sem aprovação) | Não |
 | 145 | O navio das árvores de Natal | A escuna Rouse Simmons, que afundou no Lago Michigan em 1912 levando árvores para Chicago | 46,2 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:41 |
 | 146 | A pirâmide de Natal que gira sozinha | A pirâmide de Natal dos Montes Metalíferos (Erzgebirge), que gira com o calor das velas | 42,8 s | Revisado (sem aprovação) | Sim, 27/12/2026 00:42 |
