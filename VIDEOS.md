@@ -166,8 +166,8 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 158 | Queimar o diabo no Natal? | La Quema del Diablo, na Guatemala, em 7 de dezembro | 52,9 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:16 |
 | 159 | Fogueiras para o Papai Noel? | Fogueiras de véspera de Natal no dique do Mississippi (Louisiana) | 52,6 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:17 |
 | 160 | O Natal que tem nome de jogo? | Genna, o Natal etíope e o jogo de mesmo nome | 44,8 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:17 |
-| 161 | O bolo de Natal do Japão | O bolo branco com morangos que virou símbolo do Natal japonês (e a antiga gíria) | 51,1 s | Revisado (sem aprovação) | Não |
-| 162 | Junkanoo, o desfile da madrugada | Junkanoo, o desfile de Natal e Ano-Novo das Bahamas | 51,4 s | Revisado (sem aprovação) | Não |
+| 161 | O bolo de Natal do Japão | O bolo branco com morangos que virou símbolo do Natal japonês (e a antiga gíria) | 51,1 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:59 |
+| 162 | Junkanoo, o desfile da madrugada | Junkanoo, o desfile de Natal e Ano-Novo das Bahamas | 51,4 s | Revisado (sem aprovação) | Sim, 27/12/2026 13:59 |
 | 163 | Os meninos da carriça | Wren Boys: a tradição irlandesa do dia 26 de dezembro | 50,3 s | Revisado (sem aprovação) | Não |
 | 164 | Parrandas, a batalha de luzes | As Parrandas de Remedios, na véspera de Natal em Cuba | 50,4 s | Revisado (sem aprovação) | Não |
 | 165 | Um cometa de presente de Natal? | O cometa de Halley reaparece no Natal de 1758, como previsto | 52,0 s | Revisado (sem aprovação) | Não |
