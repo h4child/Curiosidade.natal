@@ -113,6 +113,18 @@ Padrão aprovado pelo Rodgger para os vídeos de fatos históricos (números 258
 9. **Conferência** com folha de contato do vídeo final e o checklist da seção 12 do `ROTEIRO-MESTRE.md`.
 10. **Subir:** pasta `5-virais/NNN-titulo/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes e avisos), commit só desses arquivos e no `INDICE.md`.
 
+### Mais detalhe, objetos mais reais e mais expressões (pedido de 27/12/2026)
+**O que o motor dá:**
+- *Objetos:* formas de Three.js (caixas, cilindros, esferas, `LatheGeometry` para vasos e ânforas, cones, extrusões), **texturas desenhadas em canvas** (tijolo, reboco com rachaduras, telhas, rocha, madeira, letreiros), luz com sombras, materiais com brilho (metal, água) e partículas (cinza, neve, fumaça, fogo). Para a cena parecer real, vestir cada construção com textura e detalhes: porta com verga, janelas com moldura, beiral e telhado, toldo, colunas com capitel e base, ânforas, fonte, carroça, tecidos coloridos. Variar a cor e a altura de cada prédio.
+- *Expressões:* mais de 20 rostos prontos (`calm, smile, grin, proud, smug, laugh, surprise, worry, scared, angry, yell, effort, strain, puff, tired, think, gulp`), olhar para um ponto (`lookAt`), piscar, suor, boca falando (`talkE`) e **troca de expressão ao longo do tempo** com `R6.exprTrack`. Em cada cena, cada personagem deve ter uma lista de expressões ligada aos momentos da narração (ex.: calmo, surpreso, preocupado, assustado, gritando, aliviado, rindo), não uma expressão fixa.
+- *Corpo:* andar, correr, apontar, braços para cima, gritar, acenar, inclinar o corpo, agachar.
+
+**O que o motor não dá (avisar quando for o caso):**
+- Modelos 3D importados e fotorrealismo: tudo é feito por código, em estilo de desenho/cartum; sem GPU e com render baixo (`s=.45`), o aspecto nunca é de foto.
+- Rostos realistas: o rosto é sempre um desenho frontal grande (olhos, sobrancelhas, boca), com variações de formato e expressão, mas não muda de estilo.
+- Figurino de época (só o elenco do motor); dizer na legenda que as cenas são ilustrativas.
+- Objetos com muitos detalhes finos (letras pequenas, mapas, rostos de moedas): usar cartões de texto.
+
 ### Técnicas de retenção usadas
 - Gancho nos 3 primeiros segundos e título grande na capa, que é o primeiro quadro.
 - Cartão de texto com um dado forte a cada 8 a 15 segundos (data, número, frase), para quem assiste sem som.
