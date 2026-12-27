@@ -97,6 +97,39 @@ ffmpeg -f concat -safe 0 -i lista.txt -i mix.wav -map 0:v -map 1:a \
 ffmpeg -ss 1.6 -i final.mp4 -frames:v 1 -q:v 3 capa.jpg
 ```
 
+## Vídeos de história com bonecos atuando (método do loop de 27/12/2026)
+
+Padrão aprovado pelo Rodgger para os vídeos de fatos históricos (números 258 em diante em `5-virais/`): cada vídeo é um pequeno filme, com cenário e bonecos 3D atuando, 60 a 85 segundos, com assunto bem diferente do anterior (época, lugar e tipo de tema). Exemplos: Petrov, Apollo 11, Lei Áurea, Trégua de Natal, Muro de Berlim, Jenner, Polo Sul.
+
+### Pipeline por episódio
+1. **Tema e fatos.** Conferir o `VIDEOS.md` e o `INDICE.md` do repositório de vídeos (próximo número livre). Pesquisar em fontes de peso (museus, arquivos, Britannica, OMS, governos, universidades) e separar fato, lenda e o que as fontes contam de formas diferentes. Quando as datas ou versões variam, dizer isso na legenda e na narração (ex.: "naquela noite", "as versões da frase variam"). Nunca inventar diálogo, número ou fonte.
+2. **Roteiro** (`episodes/<nome>/roteiro.txt`, uma frase por linha, 8 a 11 frases): gancho forte na linha 1 (pergunta, contraste ou número surpreendente, sem cumprimento); contexto; virada; consequência; conclusão que entrega o que o gancho prometeu; última linha com pergunta ligada ao tema e "Comenta uma palavra, curte e segue o canal". Números e nomes estrangeiros escritos como se falam.
+3. **Voz** (`scripts/historia/voz_intensa.py`): narrador edge-tts `pt-BR-AntonioNeural`, mais rápido (+16%) e grave (-4 Hz) para soar tenso. Gera `audio/vo.wav` e `timeline.json` (início de cada linha e de cada palavra). Os tempos de cada linha (`TL(i)`) dirigem câmera, cartões e efeitos.
+4. **Cena** (`episodes/<nome>/film.js`, a partir de `node tools/new-episode.mjs <nome>`): lugares 3D separados por posição (exterior na origem, interiores em x=6000 e x=6060), personagens do elenco do motor (`CAST`, `CAST_CIVIL`), câmera em splines que nunca fica parada, cartões de texto com data/número/frase importante, e a ação da narração acontecendo de verdade (correr, apontar, levantar a bandeira, canhões girando). Não há figurino de época: dizer na legenda que cenas e bonecos são ilustrativos.
+5. **Prévia** em baixa resolução: `node tools/render.mjs episodes/<nome>/index.html --q "s=.25" --stills "t1,t2,..." --dir qc/<nome>` e uma folha de contato com `ffmpeg hstack`. Conferir: personagens visíveis e dentro do quadro, câmera longe do rosto (2,5 m ou mais), cartões inteiros, sala interior iluminada.
+6. **Áudio** (`scripts/historia/mix_base.py` + eventos do episódio): efeitos 10 dB abaixo da voz (`out*.55*.316`), música que cresce com a tensão, batida de coração acelerando, riser antes dos momentos-chave, stinger no clímax e cerca de 1 s de quase silêncio antes dele, sinos e golpes graves nas viradas, voz sempre à frente (ducking). Alvo -14 LUFS.
+7. **Render** (`scripts/historia/render_partes.sh <nome> <duração>`): `s=.45`, 4 partes, 2 por vez; nunca lançar o mesmo render duas vezes (corrompe as partes). Cerca de 15 minutos para 65 s de vídeo.
+8. **Final** (`scripts/historia/finish.py <nome> "LINHA 1" "LINHA 2"`, rodar na raiz): junta as partes, escurece e põe o título grande nos primeiros 2,4 s, mixa o áudio e tira a `capa.jpg`. Arquivo leve (crf 28, 6 a 9 MB).
+9. **Conferência** com folha de contato do vídeo final e o checklist da seção 12 do `ROTEIRO-MESTRE.md`.
+10. **Subir:** pasta `5-virais/NNN-titulo/` com `video.mp4`, `capa.jpg`, `legenda.txt`, `hashtags.txt` e `informacoes.txt` (fontes e avisos), commit só desses arquivos e no `INDICE.md`.
+
+### Técnicas de retenção usadas
+- Gancho nos 3 primeiros segundos e título grande na capa, que é o primeiro quadro.
+- Cartão de texto com um dado forte a cada 8 a 15 segundos (data, número, frase), para quem assiste sem som.
+- Câmera sempre em movimento e troca de plano a cada 3 a 6 segundos.
+- Suspense: efeitos e música que sobem até o clímax, silêncio curto e só então a revelação.
+- Cada vídeo termina com uma pergunta ligada ao tema, e pede comentário, curtida e seguir.
+
+### Erros comuns e como evitar
+- Personagem invisível dentro de um interior: somar o deslocamento do cenário (`HX`) à posição do personagem.
+- Interior escuro ou preto: conferir o teste de qual lugar a câmera está (limites de x) e a intensidade das luzes pontuais (dezenas a centenas).
+- Cartão cortado: canvas 1536x768 desenhado com escala 0,66 e plano 10x5 a 13 m da câmera.
+- Corredor que sai do quadro: a câmera tem que seguir o grupo.
+- Cavalete, banco ou balcão alto escondendo o tronco: mantê-los baixos.
+
+### Direitos do motor
+O zip do StickViral e os arquivos de `engine/`, `tools/` e `episodes/` não vão para o GitHub (estão no `.gitignore`). Só os scripts de `scripts/historia/` (voz, mixagem base, render em partes e montagem final) e o resultado dos vídeos são versionados.
+
 ## O que está e o que não está neste repositório
 
 | Está aqui | Não está aqui |
@@ -104,6 +137,6 @@ ffmpeg -ss 1.6 -i final.mp4 -frames:v 1 -q:v 3 capa.jpg
 | Vídeos e capas (`videos/`) | Skill StickViral e motor (a licença proíbe distribuir) |
 | Roteiros e fontes (`roteiros/`) | Código de cada episódio (`episodes/`), guardado nos arquivos privados do projeto |
 | Regras do canal (`ROTEIRO-MESTRE.md`, `CHANNEL.md`, `CLAUDE.md`) | Scripts da fila de publicação, também nos arquivos privados |
-| Preparação e voz (`scripts/`) | Modelo de voz (baixado pelo `setup.sh`) |
+| Preparação e voz (`scripts/`, `scripts/historia/`) | Modelo de voz (baixado pelo `setup.sh`) |
 
 Por isso, só com este repositório não dá para refazer um vídeo do zero: é preciso também a skill e os arquivos privados.
