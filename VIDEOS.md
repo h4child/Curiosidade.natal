@@ -181,7 +181,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 173 | O elefante que come árvore de Natal | Árvores de Natal não vendidas viram presente para animais em Berlim | 44,5 s | Revisado (sem aprovação) | Sim, 27/12/2026 20:07 |
 | 174 | Um país onde o Natal tem outro nome? | No Uruguai, o 25 de dezembro é oficialmente o Dia da Família (lei de 1919) | 42,9 s | Revisado (sem aprovação) | Sim, 27/12/2026 20:07 |
 | 175 | O presente de Natal que era amargo | O que é a mirra, um dos presentes dos magos | 41,2 s | Revisado (sem aprovação) | Sim, 28/12/2026 07:06 |
-| 176 | A gemada que virou revolta | A Revolta da Gemada de West Point, Natal de 1826 | 43,0 s | Revisado (sem aprovação) | Não |
+| 176 | A gemada que virou revolta | A Revolta da Gemada de West Point, Natal de 1826 | 43,0 s | Revisado (sem aprovação) | Sim, 28/12/2026 09:19 |
 | 177 | A árvore de Natal feita de latas | Astronautas da Skylab montam uma árvore de Natal com latas de comida (1973) | 46,1 s | Revisado (sem aprovação) | Não |
 | 178 | A pedra que sumiu no Natal | Estudantes escoceses levam a Pedra do Destino da Abadia de Westminster no Natal de 1950 | 46,8 s | Revisado (sem aprovação) | Não |
 | 179 | O Natal em que Chaplin partiu | Charlie Chaplin morre no Natal de 1977, e o caixão é roubado meses depois | 44,0 s | Revisado (sem aprovação) | Não |
