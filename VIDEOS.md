@@ -197,7 +197,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 189 | A música de Natal feita quase na hora | "Feliz Navidad", de José Feliciano (1970): quase de improviso, top 10 dos EUA só 50 anos depois | 38,7 s | Revisado (sem aprovação) | Sim, 29/12/2026 18:42 |
 | 190 | O Natal que veio duas vezes | O Natal no calendário novo e no antigo, na Inglaterra de 1752 | 42,8 s | Revisado (sem aprovação) | Sim, 29/12/2026 19:02 |
 | 191 | O hit que esperou 36 anos | "Last Christmas", do Wham!, só chegou ao 1º lugar britânico em 2021 | 43,9 s | Revisado (sem aprovação) | Sim, 29/12/2026 19:22 |
-| 192 | O Papai Noel já fazia mágica em 1898? | O filme britânico "Santa Claus" (1898) e o truque da dupla exposição | 39,9 s | Revisado (sem aprovação) | Não |
+| 192 | O Papai Noel já fazia mágica em 1898? | O filme britânico "Santa Claus" (1898) e o truque da dupla exposição | 39,9 s | Revisado (sem aprovação) | Sim, 29/12/2026 19:42 |
 | 193 | Uma árvore de Natal no céu? | O Aglomerado da Árvore de Natal (NGC 2264), estrelas na constelação do Unicórnio | 42,9 s | Revisado (sem aprovação) | Não |
 | 194 | Os sinos de Natal em plena guerra | O poema "Christmas Bells", de Longfellow, escrito durante a Guerra Civil dos EUA | 42,2 s | Revisado (sem aprovação) | Não |
 | 195 | Uva-passa já foi jogo com fogo? | A uva-passa no Natal: fruta seca de inverno, o jogo snapdragon e a briga do arroz | 45,1 s | Revisado (sem aprovação) | Não |
