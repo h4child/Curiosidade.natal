@@ -189,7 +189,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 181 | Um rei compôs este hino de Natal? | "Adeste Fideles" e a lenda do rei de Portugal | 44,6 s | Revisado (sem aprovação) | Sim, 29/12/2026 14:02 |
 | 182 | O presente de Natal que não serviu | "O Presente dos Magos", de O. Henry (1905) | 44,3 s | Revisado (sem aprovação) | Sim, 29/12/2026 14:22 |
 | 183 | O menor cartão de Natal do mundo | Cartão de 15 x 20 micrômetros feito no Laboratório Nacional de Física do Reino Unido (2017) | 42,0 s | Revisado (sem aprovação) | Sim, 29/12/2026 14:43 |
-| 184 | Jesus nasceu antes de Cristo? | O cálculo de Dionísio, o Pequeno, e a data da morte do rei Herodes | 39,0 s | Revisado (sem aprovação) | Não |
+| 184 | Jesus nasceu antes de Cristo? | O cálculo de Dionísio, o Pequeno, e a data da morte do rei Herodes | 39,0 s | Revisado (sem aprovação) | Sim, 29/12/2026 15:02 |
 | 185 | Um presente para Titã | A sonda Huygens se solta da Cassini no Natal de 2004 e pousa em Titã | 40,6 s | Revisado (sem aprovação) | Não |
 | 186 | A música de inverno escrita no calor | "The Christmas Song", escrita num dia quente de julho de 1945 (Tormé e Wells) | 44,2 s | Revisado (sem aprovação) | Não |
 | 187 | A batalha depois da paz de Natal | Tratado de Gante (24/12/1814) e a Batalha de Nova Orleans | 45,8 s | Revisado (sem aprovação) | Não |
