@@ -202,6 +202,11 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 194 | Os sinos de Natal em plena guerra | O poema "Christmas Bells", de Longfellow, escrito durante a Guerra Civil dos EUA | 42,2 s | Revisado (sem aprovação) | Não |
 | 195 | Uva-passa já foi jogo com fogo? | A uva-passa no Natal: fruta seca de inverno, o jogo snapdragon e a briga do arroz | 45,1 s | Revisado (sem aprovação) | Não |
 | 196 | Uma coruja na árvore de Natal? | A coruja Rocky, achada no abeto do Rockefeller Center (2020) | 45,8 s | Revisado (sem aprovação) | Não |
+| 197 | Sua árvore pode pegar fogo? | Árvore de Natal seca pega fogo em segundos; por que regar | 37,0 s | Revisado (sem aprovação) | Não |
+| 198 | Panetone pro cachorro? | Uva-passa e chocolate do panetone fazem mal ao cachorro | 38,0 s | Revisado (sem aprovação) | Não |
+| 199 | Queimou uma e não apagou? | Como o atalho (shunt) mantém o pisca-pisca aceso | 39,9 s | Revisado (sem aprovação) | Não |
+| 200 | A rena muda a cor do olho? | Reflexo do olho da rena do Ártico: dourado no verão, azul no inverno | 39,7 s | Revisado (sem aprovação) | Não |
+| 201 | Não gire a rolha! | Como abrir o espumante da ceia sem machucar ninguém | 33,2 s | Revisado (sem aprovação) | Não |
 
 ## 001 — O "OVNI" de Natal dos astronautas
 - **Vídeo:** [videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4](videos/001-o-ovni-de-natal-dos-astronautas/001-o-ovni-de-natal-dos-astronautas.mp4)
@@ -2593,3 +2598,68 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 > Uma coruja viajou escondida na árvore de Natal mais famosa de Nova York 🦉🎄
 > Que nome você daria para ela? Comenta, curte e segue @curiosidade.natal!
 > #natal #curiosidades #curiosidadesdenatal #coruja #novayork
+
+## 197 — Sua árvore pode pegar fogo?
+- **Vídeo:** [videos/197-a-arvore-de-natal-que-vira-fogueira/197-a-arvore-de-natal-que-vira-fogueira.mp4](videos/197-a-arvore-de-natal-que-vira-fogueira/197-a-arvore-de-natal-que-vira-fogueira.mp4)
+- **Capa:** [videos/197-a-arvore-de-natal-que-vira-fogueira/197-a-arvore-de-natal-que-vira-fogueira-capa.jpg](videos/197-a-arvore-de-natal-que-vira-fogueira/197-a-arvore-de-natal-que-vira-fogueira-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/197-a-arvore-de-natal-que-vira-fogueira.md](roteiros/197-a-arvore-de-natal-que-vira-fogueira.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Árvore de Natal seca pega fogo em segundos 🔥🎄 A árvore regada é outra história.
+> A sua árvore natural já bebeu água hoje? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #arvoredenatal #seguranca
+
+## 198 — Panetone pro cachorro?
+- **Vídeo:** [videos/198-panetone-para-o-cachorro/198-panetone-para-o-cachorro.mp4](videos/198-panetone-para-o-cachorro/198-panetone-para-o-cachorro.mp4)
+- **Capa:** [videos/198-panetone-para-o-cachorro/198-panetone-para-o-cachorro-capa.jpg](videos/198-panetone-para-o-cachorro/198-panetone-para-o-cachorro-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/198-panetone-para-o-cachorro.md](roteiros/198-panetone-para-o-cachorro.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Aquele pedacinho de panetone pode acabar no veterinário 🐶🚫
+> Qual é o nome do seu cachorro? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #cachorro #panetone
+
+## 199 — Queimou uma e não apagou?
+- **Vídeo:** [videos/199-o-pisca-pisca-que-nao-apaga/199-o-pisca-pisca-que-nao-apaga.mp4](videos/199-o-pisca-pisca-que-nao-apaga/199-o-pisca-pisca-que-nao-apaga.mp4)
+- **Capa:** [videos/199-o-pisca-pisca-que-nao-apaga/199-o-pisca-pisca-que-nao-apaga-capa.jpg](videos/199-o-pisca-pisca-que-nao-apaga/199-o-pisca-pisca-que-nao-apaga-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/199-o-pisca-pisca-que-nao-apaga.md](roteiros/199-o-pisca-pisca-que-nao-apaga.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Uma lampadinha queimou e o resto continuou aceso: o segredo é um atalho escondido 💡
+> O seu pisca-pisca sobreviveu mais um Natal? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #piscapisca #ciencia
+
+## 200 — A rena muda a cor do olho?
+- **Vídeo:** [videos/200-a-rena-que-muda-a-cor-dos-olhos/200-a-rena-que-muda-a-cor-dos-olhos.mp4](videos/200-a-rena-que-muda-a-cor-dos-olhos/200-a-rena-que-muda-a-cor-dos-olhos.mp4)
+- **Capa:** [videos/200-a-rena-que-muda-a-cor-dos-olhos/200-a-rena-que-muda-a-cor-dos-olhos-capa.jpg](videos/200-a-rena-que-muda-a-cor-dos-olhos/200-a-rena-que-muda-a-cor-dos-olhos-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/200-a-rena-que-muda-a-cor-dos-olhos.md](roteiros/200-a-rena-que-muda-a-cor-dos-olhos.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> O reflexo do olho da rena do Ártico é dourado no verão e azul no inverno 🦌💙
+> De que cor você queria seus olhos neste Natal? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #renas #ciencia
+
+## 201 — Não gire a rolha!
+- **Vídeo:** [videos/201-nao-gire-a-rolha/201-nao-gire-a-rolha.mp4](videos/201-nao-gire-a-rolha/201-nao-gire-a-rolha.mp4)
+- **Capa:** [videos/201-nao-gire-a-rolha/201-nao-gire-a-rolha-capa.jpg](videos/201-nao-gire-a-rolha/201-nao-gire-a-rolha-capa.jpg)
+- **Roteiro, cenas e fontes:** [roteiros/201-nao-gire-a-rolha.md](roteiros/201-nao-gire-a-rolha.md)
+- **Formato:** 1080x1920, 30 FPS, MP4 (H.264 + AAC), 3D com o motor StickViral.
+- **Voz:** narração `pf_dora` (Kokoro).
+- **Som:** música e efeitos feitos por código.
+- **Legenda para postar:**
+
+> Na hora do espumante, quem gira é a garrafa 🍾
+> Na sua ceia, quem abre o espumante? Comenta, curte e segue @curiosidade.natal!
+> #natal #curiosidades #curiosidadesdenatal #ceiadenatal #seguranca
