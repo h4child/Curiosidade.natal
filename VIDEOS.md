@@ -192,7 +192,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 184 | Jesus nasceu antes de Cristo? | O cálculo de Dionísio, o Pequeno, e a data da morte do rei Herodes | 39,0 s | Revisado (sem aprovação) | Sim, 29/12/2026 15:02 |
 | 185 | Um presente para Titã | A sonda Huygens se solta da Cassini no Natal de 2004 e pousa em Titã | 40,6 s | Revisado (sem aprovação) | Sim, 29/12/2026 15:22 |
 | 186 | A música de inverno escrita no calor | "The Christmas Song", escrita num dia quente de julho de 1945 (Tormé e Wells) | 44,2 s | Revisado (sem aprovação) | Sim, 29/12/2026 17:02 |
-| 187 | A batalha depois da paz de Natal | Tratado de Gante (24/12/1814) e a Batalha de Nova Orleans | 45,8 s | Revisado (sem aprovação) | Não |
+| 187 | A batalha depois da paz de Natal | Tratado de Gante (24/12/1814) e a Batalha de Nova Orleans | 45,8 s | Revisado (sem aprovação) | Sim, 29/12/2026 17:22 |
 | 188 | A ameixa que não era ameixa | O "sugar plum" do Natal era um confeito de açúcar | 40,1 s | Revisado (sem aprovação) | Não |
 | 189 | A música de Natal feita quase na hora | "Feliz Navidad", de José Feliciano (1970): quase de improviso, top 10 dos EUA só 50 anos depois | 38,7 s | Revisado (sem aprovação) | Não |
 | 190 | O Natal que veio duas vezes | O Natal no calendário novo e no antigo, na Inglaterra de 1752 | 42,8 s | Revisado (sem aprovação) | Não |
