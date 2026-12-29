@@ -185,7 +185,7 @@ Nome dos arquivos: número em ordem crescente e título, sem acentos (`videos/NN
 | 177 | A árvore de Natal feita de latas | Astronautas da Skylab montam uma árvore de Natal com latas de comida (1973) | 46,1 s | Revisado (sem aprovação) | Sim, 28/12/2026 12:56 |
 | 178 | A pedra que sumiu no Natal | Estudantes escoceses levam a Pedra do Destino da Abadia de Westminster no Natal de 1950 | 46,8 s | Revisado (sem aprovação) | Sim, 28/12/2026 21:00 |
 | 179 | O Natal em que Chaplin partiu | Charlie Chaplin morre no Natal de 1977, e o caixão é roubado meses depois | 44,0 s | Revisado (sem aprovação) | Sim, 29/12/2026 13:22 |
-| 180 | As renas do Papai Noel são fêmeas? | As renas do Papai Noel provavelmente são fêmeas (galhada) | 38,5 s | Revisado (sem aprovação) | Não |
+| 180 | As renas do Papai Noel são fêmeas? | As renas do Papai Noel provavelmente são fêmeas (galhada) | 38,5 s | Revisado (sem aprovação) | Sim, 29/12/2026 13:42 |
 | 181 | Um rei compôs este hino de Natal? | "Adeste Fideles" e a lenda do rei de Portugal | 44,6 s | Revisado (sem aprovação) | Não |
 | 182 | O presente de Natal que não serviu | "O Presente dos Magos", de O. Henry (1905) | 44,3 s | Revisado (sem aprovação) | Não |
 | 183 | O menor cartão de Natal do mundo | Cartão de 15 x 20 micrômetros feito no Laboratório Nacional de Física do Reino Unido (2017) | 42,0 s | Revisado (sem aprovação) | Não |
